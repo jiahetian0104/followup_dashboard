@@ -118,6 +118,7 @@ BVD945-01-A,6-35 month,12-23 Month,12_23_month
 QHS933-01-A,6-35 month,Potential Participants,needs_review
 RSZ202-01-A,6-35 month,6-11 Month,6_11_month
 KRR544-01-A,6-35 month,12-23 Month,12_23_month
+CDL346-01-A,6-35 month,Wait until 2027 - 6-11 Month,needs_review
 NDG495-01-A,6-35 month,12-23 Month,12_23_month
 HHW537-01-A,6-35 month,12-23 Month,12_23_month
 XFH617-01-A,6-35 month,12-23 Month,12_23_month
@@ -143,7 +144,7 @@ GRM073-01-A,6-35 month,12-23 Month,12_23_month
 TLN478-01-A,6-35 month,6-11 Month,6_11_month
 GZR716-01-A,6-35 month,12-23 Month,12_23_month
 NJW296-01-A,6-35 month,Potential Participants,needs_review
-CPP633-01-A,6-35 month,6-11 Month,6_11_month
+CPP633-01-A,6-35 month,6-11 Month Complete,6_11_month
 PZJ271-01-A,6-35 month,6-11 Month Complete,6_11_month
 BWJ550-01-A,6-35 month,12-23 Month,12_23_month
 QJL577-01-A,6-35 month,12-23 Month,12_23_month
@@ -160,8 +161,9 @@ GJG046-01-A,6-35 month,Wait until 2027 - 6-11 Month,needs_review
 QQL383-01-A,6-35 month,12-23 Month,12_23_month
 NDG495-02-A,6-35 month,6-11 Month,6_11_month
 PHN877-02-A,6-35 month,12-23 Month,12_23_month
+KHN535-01-A,6-35 month,Wait until 2027 - 6-11 Month,needs_review
 JNW534-01-A,6-35 month,12-23 Month,12_23_month
-KGN694-01-A,6-35 month,6-11 Month,6_11_month
+KGN694-01-A,6-35 month,6-11 Month Complete,6_11_month
 RMH180-01-A,6-35 month,12-23 Month,12_23_month
 CYS167-01-A,6-35 month,12-23 Month,12_23_month
 NCG882-01-A,6-35 month,12-23 Month,12_23_month
@@ -192,6 +194,7 @@ GDN788-01-A,6-35 month,24-35 Month,24_35_month
 MFH557-01-A,6-35 month,Withdrawn,needs_review
 KJR619-01-A,6-35 month,12-23 Month,12_23_month
 MJX352-01-A,6-35 month,6-11 Month Complete,6_11_month
+QCD750-01-A,6-35 month,Wait until 2027 - 6-11 Month,needs_review
 LTS268-01-A,6-35 month,24-35 Month,24_35_month
 TTY851-01-A,6-35 month,12-23 Month,12_23_month
 ZMK813-01-A,6-35 month,12-23 Month,12_23_month
@@ -209,6 +212,7 @@ MMJ680-01-A,6-35 month,Potential Participants,needs_review
 CSS863-02-A,6-35 month,24-35 Month,24_35_month
 MXD932-01-A,6-35 month,Potential Participants,needs_review
 HZM174-01-A,6-35 month,Potential Participants,needs_review
+NNX593-01-A,6-35 month,Wait until 2027 - 6-11 Month,needs_review
 YXJ085-01-A,6-35 month,12-23 Month,12_23_month
 JWP930-02-A,6-35 month,Wait until 2027 - 6-11 Month,needs_review
 XPK044-01-A,6-35 month,12-23 Month,12_23_month
@@ -227,6 +231,7 @@ PYH842-01-A,6-35 month,ECHO 2 Refusal,needs_review
 PPF902-01-A,6-35 month,6-11 Month,6_11_month
 RRB727-01-A,6-35 month,12-23 Month,12_23_month
 NCY578-01-A,6-35 month,6-11 Month,6_11_month
+CBT926-01-A,6-35 month,Wait until 2027 - 6-11 Month,needs_review
 FKJ961-01-A,6-35 month,Potential Participants,needs_review
 WCN217-01-A,6-35 month,6-11 Month,6_11_month
 FNC855-01-A,6-35 month,12-23 Month,12_23_month
@@ -279,7 +284,7 @@ VZN005-01-A,6-35 month,ECHO 2 Refusal,needs_review
 BZW702-01-A,6-35 month,6-11 Month Complete,6_11_month
 WVK885-01-A,6-35 month,6-11 Month,6_11_month
 PGM615-01-A,6-35 month,12-23 Month,12_23_month
-LGZ547-01-A,6-35 month,6-11 Month,6_11_month
+LGZ547-01-A,6-35 month,6-11 Month Complete,6_11_month
 KWL832-01-A,6-35 month,Potential Participants,needs_review
 YSL869-01-A,6-35 month,Potential Participants,needs_review
 BLK940-01-A,6-35 month,12-23 Month,12_23_month
@@ -1127,7 +1132,7 @@ GJB876-01-A,3-20 year,3-5 Year,3_5yr
 VWP009-01-A,3-20 year,6-10 Year,6_10yr
 PFD674-01-A,3-20 year,3-5 Year,3_5yr
 VSD269-01-A,3-20 year,3-5 Year,3_5yr
-SQL850-01-A,3-20 year,Potential Participants,needs_review
+SQL850-01-A,3-20 year,ECHO 2 Refusal,needs_review
 WSP794-01-A,3-20 year,6-10 Year,6_10yr
 JFS363-01-A,3-20 year,3-5 Year,3_5yr
 JHZ012-01-A,3-20 year,11-17 Year,11_17yr

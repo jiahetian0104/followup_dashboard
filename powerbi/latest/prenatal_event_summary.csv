@@ -1,49 +1,49 @@
 site,event_code,Data Element Name,Participant Count,Completed in Report Year,Eligible Count,Eligible Complete Count,Eligible Complete in Report Year,Eligible Incomplete Count,Not Eligible Count,Eligibility Unknown Count,Completion Rate,report_year,report_as_of
-All Sites,actigraphy,Actigraphy,737,84,129,83,83,46,284,324,0.6434108527131783,2026,2026-11-23
-All Sites,cordblood,Cord Blood,737,2,,,,,0,737,,2026,2026-11-23
-All Sites,mmra,Maternal Medical Record Abstraction,737,0,,,,,0,737,,2026,2026-11-23
-All Sites,pn1_anthro,Prenatal 1 Anthro,737,128,129,128,128,1,284,324,0.9922480620155039,2026,2026-11-23
-All Sites,pn1_blood,Prenatal 1 Blood,737,91,129,90,90,39,284,324,0.6976744186046512,2026,2026-11-23
-All Sites,pn1_survey,Prenatal 1 Survey,737,110,129,110,110,19,284,324,0.8527131782945736,2026,2026-11-23
-All Sites,pn1_urine,Prenatal 1 Urine,737,111,129,111,111,18,284,324,0.8604651162790697,2026,2026-11-23
-All Sites,pn2_anthro,Prenatal 2 Anthro,737,112,146,97,97,49,267,324,0.6643835616438356,2026,2026-11-23
-All Sites,pn2_blood,Prenatal 2 Blood,737,101,146,86,86,60,267,324,0.589041095890411,2026,2026-11-23
-All Sites,pn2_survey,Prenatal 2 Survey,737,108,146,97,96,49,267,324,0.6643835616438356,2026,2026-11-23
-All Sites,pn2_urine,Prenatal 2 Urine,737,106,146,93,93,53,267,324,0.636986301369863,2026,2026-11-23
-All Sites,water,Water,737,65,119,61,60,58,294,324,0.5126050420168067,2026,2026-11-23
-Detroit,actigraphy,Actigraphy,216,27,46,26,26,20,79,91,0.5652173913043478,2026,2026-11-23
-Detroit,cordblood,Cord Blood,216,2,,,,,0,216,,2026,2026-11-23
-Detroit,mmra,Maternal Medical Record Abstraction,216,0,,,,,0,216,,2026,2026-11-23
-Detroit,pn1_anthro,Prenatal 1 Anthro,216,46,46,46,46,0,79,91,1,2026,2026-11-23
-Detroit,pn1_blood,Prenatal 1 Blood,216,21,46,20,20,26,79,91,0.43478260869565216,2026,2026-11-23
-Detroit,pn1_survey,Prenatal 1 Survey,216,36,46,36,36,10,79,91,0.782608695652174,2026,2026-11-23
-Detroit,pn1_urine,Prenatal 1 Urine,216,42,46,42,42,4,79,91,0.9130434782608695,2026,2026-11-23
-Detroit,pn2_anthro,Prenatal 2 Anthro,216,37,51,34,34,17,74,91,0.6666666666666666,2026,2026-11-23
-Detroit,pn2_blood,Prenatal 2 Blood,216,27,51,25,25,26,74,91,0.49019607843137253,2026,2026-11-23
-Detroit,pn2_survey,Prenatal 2 Survey,216,29,51,28,28,23,74,91,0.5490196078431373,2026,2026-11-23
-Detroit,pn2_urine,Prenatal 2 Urine,216,35,51,33,33,18,74,91,0.6470588235294118,2026,2026-11-23
-Detroit,water,Water,216,27,40,26,26,14,85,91,0.65,2026,2026-11-23
-Flint,actigraphy,Actigraphy,234,22,35,22,22,13,95,104,0.6285714285714286,2026,2026-11-23
-Flint,cordblood,Cord Blood,234,0,,,,,0,234,,2026,2026-11-23
-Flint,mmra,Maternal Medical Record Abstraction,234,0,,,,,0,234,,2026,2026-11-23
-Flint,pn1_anthro,Prenatal 1 Anthro,234,35,35,35,35,0,95,104,1,2026,2026-11-23
-Flint,pn1_blood,Prenatal 1 Blood,234,31,35,31,31,4,95,104,0.8857142857142857,2026,2026-11-23
-Flint,pn1_survey,Prenatal 1 Survey,234,29,35,29,29,6,95,104,0.8285714285714286,2026,2026-11-23
-Flint,pn1_urine,Prenatal 1 Urine,234,30,35,30,30,5,95,104,0.8571428571428571,2026,2026-11-23
-Flint,pn2_anthro,Prenatal 2 Anthro,234,27,45,23,23,22,85,104,0.5111111111111111,2026,2026-11-23
-Flint,pn2_blood,Prenatal 2 Blood,234,25,45,21,21,24,85,104,0.4666666666666667,2026,2026-11-23
-Flint,pn2_survey,Prenatal 2 Survey,234,31,45,29,28,16,85,104,0.6444444444444445,2026,2026-11-23
-Flint,pn2_urine,Prenatal 2 Urine,234,23,45,20,20,25,85,104,0.4444444444444444,2026,2026-11-23
-Flint,water,Water,234,7,31,8,7,23,99,104,0.25806451612903225,2026,2026-11-23
-Traverse City,actigraphy,Actigraphy,287,35,48,35,35,13,110,129,0.7291666666666666,2026,2026-11-23
-Traverse City,cordblood,Cord Blood,287,0,,,,,0,287,,2026,2026-11-23
-Traverse City,mmra,Maternal Medical Record Abstraction,287,0,,,,,0,287,,2026,2026-11-23
-Traverse City,pn1_anthro,Prenatal 1 Anthro,287,47,48,47,47,1,110,129,0.9791666666666666,2026,2026-11-23
-Traverse City,pn1_blood,Prenatal 1 Blood,287,39,48,39,39,9,110,129,0.8125,2026,2026-11-23
-Traverse City,pn1_survey,Prenatal 1 Survey,287,45,48,45,45,3,110,129,0.9375,2026,2026-11-23
-Traverse City,pn1_urine,Prenatal 1 Urine,287,39,48,39,39,9,110,129,0.8125,2026,2026-11-23
-Traverse City,pn2_anthro,Prenatal 2 Anthro,287,48,50,40,40,10,108,129,0.8,2026,2026-11-23
-Traverse City,pn2_blood,Prenatal 2 Blood,287,49,50,40,40,10,108,129,0.8,2026,2026-11-23
-Traverse City,pn2_survey,Prenatal 2 Survey,287,48,50,40,40,10,108,129,0.8,2026,2026-11-23
-Traverse City,pn2_urine,Prenatal 2 Urine,287,48,50,40,40,10,108,129,0.8,2026,2026-11-23
-Traverse City,water,Water,287,31,48,27,27,21,110,129,0.5625,2026,2026-11-23
+All Sites,actigraphy,Actigraphy,741,86,129,85,85,44,284,328,0.6589147286821705,2026,2026-11-30
+All Sites,cordblood,Cord Blood,741,1,,,,,0,741,,2026,2026-11-30
+All Sites,mmra,Maternal Medical Record Abstraction,741,0,,,,,0,741,,2026,2026-11-30
+All Sites,pn1_anthro,Prenatal 1 Anthro,741,128,129,128,128,1,284,328,0.9922480620155039,2026,2026-11-30
+All Sites,pn1_blood,Prenatal 1 Blood,741,91,129,90,90,39,284,328,0.6976744186046512,2026,2026-11-30
+All Sites,pn1_survey,Prenatal 1 Survey,741,114,129,114,114,15,284,328,0.8837209302325582,2026,2026-11-30
+All Sites,pn1_urine,Prenatal 1 Urine,741,112,129,112,112,17,284,328,0.8682170542635659,2026,2026-11-30
+All Sites,pn2_anthro,Prenatal 2 Anthro,741,114,146,99,99,47,267,328,0.678082191780822,2026,2026-11-30
+All Sites,pn2_blood,Prenatal 2 Blood,741,103,146,88,88,58,267,328,0.6027397260273972,2026,2026-11-30
+All Sites,pn2_survey,Prenatal 2 Survey,741,114,146,103,102,43,267,328,0.7054794520547946,2026,2026-11-30
+All Sites,pn2_urine,Prenatal 2 Urine,741,108,146,95,95,51,267,328,0.6506849315068494,2026,2026-11-30
+All Sites,water,Water,741,65,119,61,60,58,294,328,0.5126050420168067,2026,2026-11-30
+Detroit,actigraphy,Actigraphy,220,27,46,26,26,20,79,95,0.5652173913043478,2026,2026-11-30
+Detroit,cordblood,Cord Blood,220,1,,,,,0,220,,2026,2026-11-30
+Detroit,mmra,Maternal Medical Record Abstraction,220,0,,,,,0,220,,2026,2026-11-30
+Detroit,pn1_anthro,Prenatal 1 Anthro,220,46,46,46,46,0,79,95,1,2026,2026-11-30
+Detroit,pn1_blood,Prenatal 1 Blood,220,21,46,20,20,26,79,95,0.43478260869565216,2026,2026-11-30
+Detroit,pn1_survey,Prenatal 1 Survey,220,37,46,37,37,9,79,95,0.8043478260869565,2026,2026-11-30
+Detroit,pn1_urine,Prenatal 1 Urine,220,42,46,42,42,4,79,95,0.9130434782608695,2026,2026-11-30
+Detroit,pn2_anthro,Prenatal 2 Anthro,220,38,51,35,35,16,74,95,0.6862745098039216,2026,2026-11-30
+Detroit,pn2_blood,Prenatal 2 Blood,220,29,51,27,27,24,74,95,0.5294117647058824,2026,2026-11-30
+Detroit,pn2_survey,Prenatal 2 Survey,220,30,51,29,29,22,74,95,0.5686274509803921,2026,2026-11-30
+Detroit,pn2_urine,Prenatal 2 Urine,220,36,51,34,34,17,74,95,0.6666666666666666,2026,2026-11-30
+Detroit,water,Water,220,27,40,26,26,14,85,95,0.65,2026,2026-11-30
+Flint,actigraphy,Actigraphy,234,24,35,24,24,11,95,104,0.6857142857142857,2026,2026-11-30
+Flint,cordblood,Cord Blood,234,0,,,,,0,234,,2026,2026-11-30
+Flint,mmra,Maternal Medical Record Abstraction,234,0,,,,,0,234,,2026,2026-11-30
+Flint,pn1_anthro,Prenatal 1 Anthro,234,35,35,35,35,0,95,104,1,2026,2026-11-30
+Flint,pn1_blood,Prenatal 1 Blood,234,31,35,31,31,4,95,104,0.8857142857142857,2026,2026-11-30
+Flint,pn1_survey,Prenatal 1 Survey,234,31,35,31,31,4,95,104,0.8857142857142857,2026,2026-11-30
+Flint,pn1_urine,Prenatal 1 Urine,234,31,35,31,31,4,95,104,0.8857142857142857,2026,2026-11-30
+Flint,pn2_anthro,Prenatal 2 Anthro,234,28,45,24,24,21,85,104,0.5333333333333333,2026,2026-11-30
+Flint,pn2_blood,Prenatal 2 Blood,234,25,45,21,21,24,85,104,0.4666666666666667,2026,2026-11-30
+Flint,pn2_survey,Prenatal 2 Survey,234,35,45,33,32,12,85,104,0.7333333333333333,2026,2026-11-30
+Flint,pn2_urine,Prenatal 2 Urine,234,24,45,21,21,24,85,104,0.4666666666666667,2026,2026-11-30
+Flint,water,Water,234,7,31,8,7,23,99,104,0.25806451612903225,2026,2026-11-30
+Traverse City,actigraphy,Actigraphy,287,35,48,35,35,13,110,129,0.7291666666666666,2026,2026-11-30
+Traverse City,cordblood,Cord Blood,287,0,,,,,0,287,,2026,2026-11-30
+Traverse City,mmra,Maternal Medical Record Abstraction,287,0,,,,,0,287,,2026,2026-11-30
+Traverse City,pn1_anthro,Prenatal 1 Anthro,287,47,48,47,47,1,110,129,0.9791666666666666,2026,2026-11-30
+Traverse City,pn1_blood,Prenatal 1 Blood,287,39,48,39,39,9,110,129,0.8125,2026,2026-11-30
+Traverse City,pn1_survey,Prenatal 1 Survey,287,46,48,46,46,2,110,129,0.9583333333333334,2026,2026-11-30
+Traverse City,pn1_urine,Prenatal 1 Urine,287,39,48,39,39,9,110,129,0.8125,2026,2026-11-30
+Traverse City,pn2_anthro,Prenatal 2 Anthro,287,48,50,40,40,10,108,129,0.8,2026,2026-11-30
+Traverse City,pn2_blood,Prenatal 2 Blood,287,49,50,40,40,10,108,129,0.8,2026,2026-11-30
+Traverse City,pn2_survey,Prenatal 2 Survey,287,49,50,41,41,9,108,129,0.82,2026,2026-11-30
+Traverse City,pn2_urine,Prenatal 2 Urine,287,48,50,40,40,10,108,129,0.8,2026,2026-11-30
+Traverse City,water,Water,287,31,48,27,27,21,110,129,0.5625,2026,2026-11-30
