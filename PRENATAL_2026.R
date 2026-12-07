@@ -86,13 +86,14 @@ normalize_prenatal_ids <- function(data) {
   local <- toupper(trimws(data$customId_raw))
   global[!is.na(global) & global == ""] <- NA_character_
   local[!is.na(local) & local == ""] <- NA_character_
-  pattern <- "^([A-Z]{3}[0-9]{3}-[0-9]{2}-[0-9]+)\\s*\\(\\s*([0-9]+|\\*+)\\s*\\)$"
+  pattern <- "^([A-Z]{3}[0-9]{3}-[0-9]{2}-[A-Z0-9]+)\\s*\\(\\s*([0-9]+|\\*+|UNKNOWN)\\s*\\)$"
   # Ripple sometimes exports these two identifiers in the opposite columns.
-  # A masked PIN such as *** still identifies the ECHO column, but is not a usable PIN.
-  # Swap only when BOTH formats confirm the reversal; never infer from site alone.
+  # Masked/unknown PINs identify the ECHO column but cannot serve as numeric PINs.
+  # Recover an unambiguous local ID even when the ECHO value is malformed.
+  # Preserve that ECHO value unchanged; raw columns retain the original placement.
   local_pattern <- "^[0-9]{4}[PF][0-9]+$"
   data$id_swapped <- !is.na(global) & !is.na(local) &
-    grepl(local_pattern, global) & grepl(pattern, local, perl = TRUE)
+    grepl(local_pattern, global) & !grepl(local_pattern, local)
   original_global <- global
   global[data$id_swapped] <- local[data$id_swapped]
   local[data$id_swapped] <- original_global[data$id_swapped]
@@ -115,7 +116,8 @@ normalize_prenatal_ids <- function(data) {
   data$PIN <- NA_character_
   data$echo_id[valid_global] <- sub(pattern, "\\1", global[valid_global], perl = TRUE)
   data$PIN[valid_global] <- sub(pattern, "\\2", global[valid_global], perl = TRUE)
-  data$PIN[!is.na(data$PIN) & !grepl("^[0-9]+$", data$PIN)] <- NA_character_
+  data$PIN[!is.na(data$PIN) & data$PIN == "UNKNOWN"] <- "unknown"
+  data$PIN[!is.na(data$PIN) & grepl("^[*]+$", data$PIN)] <- NA_character_
   has_pin <- valid_global & !is.na(data$PIN)
   global[has_pin] <- paste0(data$echo_id[has_pin], " (", data$PIN[has_pin], ")")
   data$globalId <- global
@@ -265,7 +267,7 @@ build_prenatal_powerbi <- function(prenatal, followup, report_year, report_as_of
   # This key is for joins/counts only; it does not fabricate a globalId.
   add_participant_key <- function(tbl) {
     tbl %>% mutate(participant_key = case_when(
-      !is.na(echo_id) & !is.na(PIN) ~ paste0("global:", globalId),
+      !is.na(echo_id) & !is.na(PIN) & grepl("^[0-9]+$", PIN) ~ paste0("global:", globalId),
       !is.na(customId) & grepl("^[0-9]{4}[PF][0-9]+$", customId) ~ paste0("custom:", customId),
       TRUE ~ NA_character_
     ))
@@ -602,7 +604,7 @@ month0to5_definitions <- tibble::tribble(
 month0to5_participants <- study_0to5 %>%
   filter(!is.na(customId), grepl("^[0-9]{4}F[0-9]+$", customId)) %>%
   mutate(participant_key = case_when(
-    !is.na(echo_id) & !is.na(PIN) ~ paste0("global:", globalId),
+    !is.na(echo_id) & !is.na(PIN) & grepl("^[0-9]+$", PIN) ~ paste0("global:", globalId),
     !is.na(customId) & grepl("^[0-9]{4}[PF][0-9]+$", customId) ~ paste0("custom:", customId),
     TRUE ~ NA_character_
   )) %>%

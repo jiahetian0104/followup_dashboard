@@ -224,7 +224,7 @@ if (Sys.info()["sysname"] == "Windows") {
 # Construct file path
 pr_path <- file.path(
   BASE_PATH,
-  "Data/Reports/Participant Registration/ParticipantRegistration_Export_11302026.xlsx"
+  "Data/Reports/Participant Registration/ParticipantRegistration_Export_12072026.xlsx"
 )
 
 # Import data
@@ -373,7 +373,7 @@ call_lists <- list(
   
   # Nicole split
   nicole_23 = read_protected_excel(nicole_23_path, sheet = 1) %>%
-    filter(status_2026 == "3-5 Year"),
+    filter(status_2026 %in% c("3-5 Year", "24-35 Month")),
   nicole_34 = read_protected_excel(nicole_34_path, sheet = 1)
 )
 
@@ -716,6 +716,9 @@ staff_event_denominator_base <- staff_event_denominator_base %>%
       event_short == "child_survey" ~ 0,
       
       # ECHO 2 Re-Consent
+      staff == "Amy" & child_echo_id == "NKX909-01-A" &
+        event_short == "ECHO 2 Re-Consent" ~ 0,
+
       event_short == "ECHO 2 Re-Consent" &
         (
           statusId == "Potential Participants" |
