@@ -621,6 +621,22 @@ staff_assignment_main <- bind_rows(
 ) %>%
   distinct()
 
+# Include Nicole's manual addition until the participant appears on a source call list.
+nicole_manual_assignment <- tibble(
+  child_echo_id = "LRS883-01-A",
+  status_2026_raw = "3-5 Year",
+  status_2026_std = "3-5 Year",
+  staff = "Nicole",
+  source_sheet = "nicole_manual"
+) %>%
+  anti_join(staff_assignment_main, by = "child_echo_id") %>%
+  left_join(
+    selected_data %>% distinct(child_echo_id, PIN),
+    by = "child_echo_id"
+  )
+
+staff_assignment_main <- bind_rows(staff_assignment_main, nicole_manual_assignment)
+
 staff_assignment_main %>%
   count(source_sheet, status_2026_raw, status_2026_std, sort = TRUE)
 
