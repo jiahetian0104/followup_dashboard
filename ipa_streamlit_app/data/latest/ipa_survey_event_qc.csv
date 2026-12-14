@@ -52,4 +52,5 @@ YMF346-01-A,12_23_month,6-35 month,TRUE,TRUE,2026-03-25,03/25/2026,event.12_23mo
 YMP799-01-A,12_23_month,6-35 month,TRUE,TRUE,2026-03-26,03/26/2026,event.12_23mo_ipa_complete.completedDate,,6-35 month,2026-04-06,Nicole,TRUE,Both complete,-11,,Both complete,TRUE,Completion date difference
 ZGQ068-01-A,3_5yr,3-20 year,TRUE,TRUE,2026-06-07,06/07/2026,event.2026_3_5yr_ipa_complete.completedDate,,3-20 year,2026-06-08,Jody,TRUE,Both complete,-1,,Both complete,TRUE,Completion date difference
 ZHX342-01-A,3_5yr,3-20 year,TRUE,TRUE,2026-04-22,04/22/2026,event.2026_3_5yr_ipa_complete.completedDate,,3-20 year,2026-10-07,Toye,TRUE,Both complete,-168,,Both complete,TRUE,Completion date difference
+ZKX281-01-A,3_5yr,3-20 year,TRUE,TRUE,2026-12-14,12/14/2026,event.2026_3_5yr_ipa_complete.completedDate,,,,,FALSE,Event only,,,Event only,TRUE,2026 event completion without a same-band completed survey
 ZVQ878-01-A,3_5yr,3-20 year,TRUE,TRUE,2026-08-05,08/05/2026,event.2026_3_5yr_ipa_complete.completedDate,,3-20 year,2026-08-06,Toye,TRUE,Both complete,-1,,Both complete,TRUE,Completion date difference

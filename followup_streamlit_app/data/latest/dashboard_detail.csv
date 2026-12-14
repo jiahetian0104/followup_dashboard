@@ -34,11 +34,11 @@ BCX189-01-A,120,6-10 Year,Amy,child_survey,03/06/2019,6-10 Year,2024-02-13T00:00
 BCX189-01-A,120,6-10 Year,Amy,ECHO 2 Re-Consent,03/06/2019,6-10 Year,2024-02-13T00:00:00Z,2025-02-12T00:00:00Z,TRUE,2026-05-15,2019-03-06,7,0,,
 BCX189-01-A,120,6-10 Year,Amy,ECHO 2 v3.01 Re-Consent,03/06/2019,6-10 Year,2024-02-13T00:00:00Z,2025-02-12T00:00:00Z,TRUE,2026-05-15,2019-03-06,7,0,,
 BCX189-01-A,120,6-10 Year,Amy,ipa_scheduled,03/06/2019,6-10 Year,2024-02-13T00:00:00Z,2025-02-12T00:00:00Z,TRUE,2026-05-15,2019-03-06,7,1,Incomplete,0
-BDM298-01-A,723,Potential Participants,Jo,caregiver_survey,08/22/2012,Potential Participants,,,,,2012-08-22,,1,,
-BDM298-01-A,723,Potential Participants,Jo,child_survey,08/22/2012,Potential Participants,,,,,2012-08-22,,0,,
-BDM298-01-A,723,Potential Participants,Jo,ECHO 2 Re-Consent,08/22/2012,Potential Participants,,,,,2012-08-22,,1,,
-BDM298-01-A,723,Potential Participants,Jo,ECHO 2 v3.01 Re-Consent,08/22/2012,Potential Participants,,,,,2012-08-22,,0,,
-BDM298-01-A,723,Potential Participants,Jo,ipa_scheduled,08/22/2012,Potential Participants,,,,,2012-08-22,,1,,
+BDM298-01-A,723,Potential Participants,Jo,caregiver_survey,08/22/2012,11-17 Year,,2026-12-09T00:00:00Z,TRUE,2026-12-10,2012-08-22,14,1,Complete,1
+BDM298-01-A,723,Potential Participants,Jo,child_survey,08/22/2012,11-17 Year,,2026-12-09T00:00:00Z,TRUE,2026-12-10,2012-08-22,14,1,Complete,1
+BDM298-01-A,723,Potential Participants,Jo,ECHO 2 Re-Consent,08/22/2012,11-17 Year,,2026-12-09T00:00:00Z,TRUE,2026-12-10,2012-08-22,14,1,Complete,1
+BDM298-01-A,723,Potential Participants,Jo,ECHO 2 v3.01 Re-Consent,08/22/2012,11-17 Year,,2026-12-09T00:00:00Z,TRUE,2026-12-10,2012-08-22,14,0,,
+BDM298-01-A,723,Potential Participants,Jo,ipa_scheduled,08/22/2012,11-17 Year,,2026-12-09T00:00:00Z,TRUE,2026-12-10,2012-08-22,14,1,Incomplete,0
 BDN943-01-A,657,Potential Participants,Toye,caregiver_survey,,,,,,,,,0,,
 BDN943-01-A,657,Potential Participants,Toye,child_survey,,,,,,,,,0,,
 BDN943-01-A,657,Potential Participants,Toye,ECHO 2 Re-Consent,,,,,,,,,0,,
@@ -64,11 +64,11 @@ BGN085-01-A,657,Potential Participants,Toye,child_survey,10/16/2018,Potential Pa
 BGN085-01-A,657,Potential Participants,Toye,ECHO 2 Re-Consent,10/16/2018,Potential Participants,,,,,2018-10-16,,1,,
 BGN085-01-A,657,Potential Participants,Toye,ECHO 2 v3.01 Re-Consent,10/16/2018,Potential Participants,,,,,2018-10-16,,0,,
 BGN085-01-A,657,Potential Participants,Toye,ipa_scheduled,10/16/2018,Potential Participants,,,,,2018-10-16,,1,,
-BGN675-01-A,822,Potential Participants,Toye,caregiver_survey,08/01/2016,6-10 Year,,2026-10-07T00:00:00Z,FALSE,,2016-08-01,,1,Incomplete,0
-BGN675-01-A,822,Potential Participants,Toye,child_survey,08/01/2016,6-10 Year,,2026-10-07T00:00:00Z,FALSE,,2016-08-01,,0,Incomplete,0
-BGN675-01-A,822,Potential Participants,Toye,ECHO 2 Re-Consent,08/01/2016,6-10 Year,,2026-10-07T00:00:00Z,FALSE,,2016-08-01,,1,Complete,1
-BGN675-01-A,822,Potential Participants,Toye,ECHO 2 v3.01 Re-Consent,08/01/2016,6-10 Year,,2026-10-07T00:00:00Z,FALSE,,2016-08-01,,0,,
-BGN675-01-A,822,Potential Participants,Toye,ipa_scheduled,08/01/2016,6-10 Year,,2026-10-07T00:00:00Z,FALSE,,2016-08-01,,1,Complete,1
+BGN675-01-A,822,Potential Participants,Toye,caregiver_survey,08/01/2016,6-10 Year,,2026-10-07T00:00:00Z,TRUE,2026-12-12,2016-08-01,10,1,Complete,1
+BGN675-01-A,822,Potential Participants,Toye,child_survey,08/01/2016,6-10 Year,,2026-10-07T00:00:00Z,TRUE,2026-12-12,2016-08-01,10,1,Complete,1
+BGN675-01-A,822,Potential Participants,Toye,ECHO 2 Re-Consent,08/01/2016,6-10 Year,,2026-10-07T00:00:00Z,TRUE,2026-12-12,2016-08-01,10,1,Complete,1
+BGN675-01-A,822,Potential Participants,Toye,ECHO 2 v3.01 Re-Consent,08/01/2016,6-10 Year,,2026-10-07T00:00:00Z,TRUE,2026-12-12,2016-08-01,10,0,,
+BGN675-01-A,822,Potential Participants,Toye,ipa_scheduled,08/01/2016,6-10 Year,,2026-10-07T00:00:00Z,TRUE,2026-12-12,2016-08-01,10,1,Complete,1
 BGT851-01-A,888,6-10 Year,Amy,caregiver_survey,03/13/2019,6-10 Year,2024-02-01T00:00:00Z,2025-02-12T00:00:00Z,TRUE,2026-05-27,2019-03-13,7,1,Complete,1
 BGT851-01-A,888,6-10 Year,Amy,child_survey,03/13/2019,6-10 Year,2024-02-01T00:00:00Z,2025-02-12T00:00:00Z,TRUE,2026-05-27,2019-03-13,7,0,Ineligible,1
 BGT851-01-A,888,6-10 Year,Amy,ECHO 2 Re-Consent,03/13/2019,6-10 Year,2024-02-01T00:00:00Z,2025-02-12T00:00:00Z,TRUE,2026-05-27,2019-03-13,7,0,,
@@ -134,11 +134,11 @@ BLK085-01-A,723,6-10 Year,Amy,child_survey,12/30/2018,6-10 Year,2024-04-03T00:00
 BLK085-01-A,723,6-10 Year,Amy,ECHO 2 Re-Consent,12/30/2018,6-10 Year,2024-04-03T00:00:00Z,2025-03-03T00:00:00Z,TRUE,2026-10-16,2018-12-30,7,0,,
 BLK085-01-A,723,6-10 Year,Amy,ECHO 2 v3.01 Re-Consent,12/30/2018,6-10 Year,2024-04-03T00:00:00Z,2025-03-03T00:00:00Z,TRUE,2026-10-16,2018-12-30,7,0,,
 BLK085-01-A,723,6-10 Year,Amy,ipa_scheduled,12/30/2018,6-10 Year,2024-04-03T00:00:00Z,2025-03-03T00:00:00Z,TRUE,2026-10-16,2018-12-30,7,1,Incomplete,0
-BLQ170-01-A,756,Potential Participants,Toye,caregiver_survey,05/26/2018,6-10 Year,,2026-12-05T00:00:00Z,FALSE,,2018-05-26,,1,Incomplete,0
-BLQ170-01-A,756,Potential Participants,Toye,child_survey,05/26/2018,6-10 Year,,2026-12-05T00:00:00Z,FALSE,,2018-05-26,,0,Incomplete,0
-BLQ170-01-A,756,Potential Participants,Toye,ECHO 2 Re-Consent,05/26/2018,6-10 Year,,2026-12-05T00:00:00Z,FALSE,,2018-05-26,,1,Complete,1
-BLQ170-01-A,756,Potential Participants,Toye,ECHO 2 v3.01 Re-Consent,05/26/2018,6-10 Year,,2026-12-05T00:00:00Z,FALSE,,2018-05-26,,0,,
-BLQ170-01-A,756,Potential Participants,Toye,ipa_scheduled,05/26/2018,6-10 Year,,2026-12-05T00:00:00Z,FALSE,,2018-05-26,,1,Incomplete,0
+BLQ170-01-A,756,Potential Participants,Toye,caregiver_survey,05/26/2018,6-10 Year,,2026-12-05T00:00:00Z,TRUE,2026-12-10,2018-05-26,8,1,Complete,1
+BLQ170-01-A,756,Potential Participants,Toye,child_survey,05/26/2018,6-10 Year,,2026-12-05T00:00:00Z,TRUE,2026-12-10,2018-05-26,8,1,Complete,1
+BLQ170-01-A,756,Potential Participants,Toye,ECHO 2 Re-Consent,05/26/2018,6-10 Year,,2026-12-05T00:00:00Z,TRUE,2026-12-10,2018-05-26,8,1,Complete,1
+BLQ170-01-A,756,Potential Participants,Toye,ECHO 2 v3.01 Re-Consent,05/26/2018,6-10 Year,,2026-12-05T00:00:00Z,TRUE,2026-12-10,2018-05-26,8,0,,
+BLQ170-01-A,756,Potential Participants,Toye,ipa_scheduled,05/26/2018,6-10 Year,,2026-12-05T00:00:00Z,TRUE,2026-12-10,2018-05-26,8,1,Incomplete,0
 BLQ684-01-A,186,3-5 Year,Nicole,caregiver_survey,11/16/2021,3-5 Year,2024-02-04T00:00:00Z,2025-04-16T00:00:00Z,TRUE,2026-06-15,2021-11-16,4,1,Complete,1
 BLQ684-01-A,186,3-5 Year,Nicole,child_survey,11/16/2021,3-5 Year,2024-02-04T00:00:00Z,2025-04-16T00:00:00Z,TRUE,2026-06-15,2021-11-16,4,0,,
 BLQ684-01-A,186,3-5 Year,Nicole,ECHO 2 Re-Consent,11/16/2021,3-5 Year,2024-02-04T00:00:00Z,2025-04-16T00:00:00Z,TRUE,2026-06-15,2021-11-16,4,0,,
@@ -179,11 +179,11 @@ BQJ031-01-A,558,Potential Participants,Jody,child_survey,02/09/2017,Potential Pa
 BQJ031-01-A,558,Potential Participants,Jody,ECHO 2 Re-Consent,02/09/2017,Potential Participants,,,,,2017-02-09,,1,,
 BQJ031-01-A,558,Potential Participants,Jody,ECHO 2 v3.01 Re-Consent,02/09/2017,Potential Participants,,,,,2017-02-09,,0,,
 BQJ031-01-A,558,Potential Participants,Jody,ipa_scheduled,02/09/2017,Potential Participants,,,,,2017-02-09,,1,,
-BQK029-01-A,822,Potential Participants,Nicole,caregiver_survey,05/28/2021,3-5 Year,,,FALSE,,2021-05-28,,1,Incomplete,0
-BQK029-01-A,822,Potential Participants,Nicole,child_survey,05/28/2021,3-5 Year,,,FALSE,,2021-05-28,,0,,
-BQK029-01-A,822,Potential Participants,Nicole,ECHO 2 Re-Consent,05/28/2021,3-5 Year,,,FALSE,,2021-05-28,,0,,
-BQK029-01-A,822,Potential Participants,Nicole,ECHO 2 v3.01 Re-Consent,05/28/2021,3-5 Year,,,FALSE,,2021-05-28,,0,,
-BQK029-01-A,822,Potential Participants,Nicole,ipa_scheduled,05/28/2021,3-5 Year,,,FALSE,,2021-05-28,,1,Incomplete,0
+BQK029-01-A,822,Potential Participants,Nicole,caregiver_survey,05/28/2021,3-5 Year,,2026-12-08T00:00:00Z,TRUE,2026-12-11,2021-05-28,5,1,Complete,1
+BQK029-01-A,822,Potential Participants,Nicole,child_survey,05/28/2021,3-5 Year,,2026-12-08T00:00:00Z,TRUE,2026-12-11,2021-05-28,5,0,,
+BQK029-01-A,822,Potential Participants,Nicole,ECHO 2 Re-Consent,05/28/2021,3-5 Year,,2026-12-08T00:00:00Z,TRUE,2026-12-11,2021-05-28,5,1,Complete,1
+BQK029-01-A,822,Potential Participants,Nicole,ECHO 2 v3.01 Re-Consent,05/28/2021,3-5 Year,,2026-12-08T00:00:00Z,TRUE,2026-12-11,2021-05-28,5,0,,
+BQK029-01-A,822,Potential Participants,Nicole,ipa_scheduled,05/28/2021,3-5 Year,,2026-12-08T00:00:00Z,TRUE,2026-12-11,2021-05-28,5,1,Incomplete,0
 BQP847-01-A,251,6-10 Year,Amy,caregiver_survey,05/16/2020,6-10 Year,,2025-05-19T00:00:00Z,TRUE,2026-07-15,2020-05-16,6,1,Complete,1
 BQP847-01-A,251,6-10 Year,Amy,child_survey,05/16/2020,6-10 Year,,2025-05-19T00:00:00Z,TRUE,2026-07-15,2020-05-16,6,0,Ineligible,1
 BQP847-01-A,251,6-10 Year,Amy,ECHO 2 Re-Consent,05/16/2020,6-10 Year,,2025-05-19T00:00:00Z,TRUE,2026-07-15,2020-05-16,6,0,,
@@ -339,11 +339,11 @@ CCN848-01-A,789,11-17 Year,Jo,child_survey,08/30/2009,11-17 Year,,2024-05-27T00:
 CCN848-01-A,789,11-17 Year,Jo,ECHO 2 Re-Consent,08/30/2009,11-17 Year,,2024-05-27T00:00:00Z,FALSE,,2009-08-30,,0,,
 CCN848-01-A,789,11-17 Year,Jo,ECHO 2 v3.01 Re-Consent,08/30/2009,11-17 Year,,2024-05-27T00:00:00Z,FALSE,,2009-08-30,,0,,
 CCN848-01-A,789,11-17 Year,Jo,ipa_scheduled,08/30/2009,11-17 Year,,2024-05-27T00:00:00Z,FALSE,,2009-08-30,,1,Incomplete,0
-CCS971-01-A,855,3-5 Year,Nicole,caregiver_survey,04/09/2022,3-5 Year,,2024-07-11T00:00:00Z,FALSE,,2022-04-09,,1,Incomplete,0
-CCS971-01-A,855,3-5 Year,Nicole,child_survey,04/09/2022,3-5 Year,,2024-07-11T00:00:00Z,FALSE,,2022-04-09,,0,,
-CCS971-01-A,855,3-5 Year,Nicole,ECHO 2 Re-Consent,04/09/2022,3-5 Year,,2024-07-11T00:00:00Z,FALSE,,2022-04-09,,0,,
-CCS971-01-A,855,3-5 Year,Nicole,ECHO 2 v3.01 Re-Consent,04/09/2022,3-5 Year,,2024-07-11T00:00:00Z,FALSE,,2022-04-09,,0,,
-CCS971-01-A,855,3-5 Year,Nicole,ipa_scheduled,04/09/2022,3-5 Year,,2024-07-11T00:00:00Z,FALSE,,2022-04-09,,1,Incomplete,0
+CCS971-01-A,855,3-5 Year,Nicole,caregiver_survey,04/09/2022,3-5 Year,,2024-07-11T00:00:00Z,TRUE,2026-12-14,2022-04-09,4,1,Complete,1
+CCS971-01-A,855,3-5 Year,Nicole,child_survey,04/09/2022,3-5 Year,,2024-07-11T00:00:00Z,TRUE,2026-12-14,2022-04-09,4,0,,
+CCS971-01-A,855,3-5 Year,Nicole,ECHO 2 Re-Consent,04/09/2022,3-5 Year,,2024-07-11T00:00:00Z,TRUE,2026-12-14,2022-04-09,4,0,,
+CCS971-01-A,855,3-5 Year,Nicole,ECHO 2 v3.01 Re-Consent,04/09/2022,3-5 Year,,2024-07-11T00:00:00Z,TRUE,2026-12-14,2022-04-09,4,0,,
+CCS971-01-A,855,3-5 Year,Nicole,ipa_scheduled,04/09/2022,3-5 Year,,2024-07-11T00:00:00Z,TRUE,2026-12-14,2022-04-09,4,1,Incomplete,0
 CCX293-01-A,921,6-10 Year,Amy,caregiver_survey,10/07/2016,6-10 Year,,2024-07-16T00:00:00Z,TRUE,2026-05-04,2016-10-07,9,1,Complete,1
 CCX293-01-A,921,6-10 Year,Amy,child_survey,10/07/2016,6-10 Year,,2024-07-16T00:00:00Z,TRUE,2026-05-04,2016-10-07,9,1,Complete,1
 CCX293-01-A,921,6-10 Year,Amy,ECHO 2 Re-Consent,10/07/2016,6-10 Year,,2024-07-16T00:00:00Z,TRUE,2026-05-04,2016-10-07,9,0,,
@@ -364,21 +364,21 @@ CDK744-01-A,558,6-10 Year,Amy,child_survey,12/14/2018,6-10 Year,2024-04-08T00:00
 CDK744-01-A,558,6-10 Year,Amy,ECHO 2 Re-Consent,12/14/2018,6-10 Year,2024-04-08T00:00:00Z,2025-02-19T00:00:00Z,TRUE,2026-06-02,2018-12-14,7,0,,
 CDK744-01-A,558,6-10 Year,Amy,ECHO 2 v3.01 Re-Consent,12/14/2018,6-10 Year,2024-04-08T00:00:00Z,2025-02-19T00:00:00Z,TRUE,2026-06-02,2018-12-14,7,0,,
 CDK744-01-A,558,6-10 Year,Amy,ipa_scheduled,12/14/2018,6-10 Year,2024-04-08T00:00:00Z,2025-02-19T00:00:00Z,TRUE,2026-06-02,2018-12-14,7,1,Complete,1
-CDR435-01-A,690,Potential Participants,Jo,caregiver_survey,11/20/2009,Potential Participants,,,,,2009-11-20,,1,,
-CDR435-01-A,690,Potential Participants,Jo,child_survey,11/20/2009,Potential Participants,,,,,2009-11-20,,0,,
-CDR435-01-A,690,Potential Participants,Jo,ECHO 2 Re-Consent,11/20/2009,Potential Participants,,,,,2009-11-20,,1,,
-CDR435-01-A,690,Potential Participants,Jo,ECHO 2 v3.01 Re-Consent,11/20/2009,Potential Participants,,,,,2009-11-20,,0,,
-CDR435-01-A,690,Potential Participants,Jo,ipa_scheduled,11/20/2009,Potential Participants,,,,,2009-11-20,,1,,
+CDR435-01-A,690,Potential Participants,Jo,caregiver_survey,11/20/2009,11-17 Year,,2026-12-10T00:00:00Z,TRUE,2026-12-11,2009-11-20,17,1,Complete,1
+CDR435-01-A,690,Potential Participants,Jo,child_survey,11/20/2009,11-17 Year,,2026-12-10T00:00:00Z,TRUE,2026-12-11,2009-11-20,17,1,Complete,1
+CDR435-01-A,690,Potential Participants,Jo,ECHO 2 Re-Consent,11/20/2009,11-17 Year,,2026-12-10T00:00:00Z,TRUE,2026-12-11,2009-11-20,17,1,Complete,1
+CDR435-01-A,690,Potential Participants,Jo,ECHO 2 v3.01 Re-Consent,11/20/2009,11-17 Year,,2026-12-10T00:00:00Z,TRUE,2026-12-11,2009-11-20,17,0,,
+CDR435-01-A,690,Potential Participants,Jo,ipa_scheduled,11/20/2009,11-17 Year,,2026-12-10T00:00:00Z,TRUE,2026-12-11,2009-11-20,17,1,Incomplete,0
 CFD249-01-A,393,Potential Participants,Nicole,caregiver_survey,,,,,,,,,0,,
 CFD249-01-A,393,Potential Participants,Nicole,child_survey,,,,,,,,,0,,
 CFD249-01-A,393,Potential Participants,Nicole,ECHO 2 Re-Consent,,,,,,,,,0,,
 CFD249-01-A,393,Potential Participants,Nicole,ECHO 2 v3.01 Re-Consent,,,,,,,,,0,,
 CFD249-01-A,393,Potential Participants,Nicole,ipa_scheduled,,,,,,,,,0,,
-CFG515-01-A,360,6-10 Year,Amy,caregiver_survey,09/09/2017,6-10 Year,2024-03-20T00:00:00Z,2026-08-25T00:00:00Z,FALSE,,2017-09-09,,1,Incomplete,0
-CFG515-01-A,360,6-10 Year,Amy,child_survey,09/09/2017,6-10 Year,2024-03-20T00:00:00Z,2026-08-25T00:00:00Z,FALSE,,2017-09-09,,0,Incomplete,0
-CFG515-01-A,360,6-10 Year,Amy,ECHO 2 Re-Consent,09/09/2017,6-10 Year,2024-03-20T00:00:00Z,2026-08-25T00:00:00Z,FALSE,,2017-09-09,,0,,
-CFG515-01-A,360,6-10 Year,Amy,ECHO 2 v3.01 Re-Consent,09/09/2017,6-10 Year,2024-03-20T00:00:00Z,2026-08-25T00:00:00Z,FALSE,,2017-09-09,,1,Complete,1
-CFG515-01-A,360,6-10 Year,Amy,ipa_scheduled,09/09/2017,6-10 Year,2024-03-20T00:00:00Z,2026-08-25T00:00:00Z,FALSE,,2017-09-09,,1,Incomplete,0
+CFG515-01-A,360,6-10 Year,Amy,caregiver_survey,09/09/2017,6-10 Year,2024-03-20T00:00:00Z,2026-08-25T00:00:00Z,TRUE,2026-12-11,2017-09-09,9,1,Complete,1
+CFG515-01-A,360,6-10 Year,Amy,child_survey,09/09/2017,6-10 Year,2024-03-20T00:00:00Z,2026-08-25T00:00:00Z,TRUE,2026-12-11,2017-09-09,9,1,Complete,1
+CFG515-01-A,360,6-10 Year,Amy,ECHO 2 Re-Consent,09/09/2017,6-10 Year,2024-03-20T00:00:00Z,2026-08-25T00:00:00Z,TRUE,2026-12-11,2017-09-09,9,0,,
+CFG515-01-A,360,6-10 Year,Amy,ECHO 2 v3.01 Re-Consent,09/09/2017,6-10 Year,2024-03-20T00:00:00Z,2026-08-25T00:00:00Z,TRUE,2026-12-11,2017-09-09,9,1,Complete,1
+CFG515-01-A,360,6-10 Year,Amy,ipa_scheduled,09/09/2017,6-10 Year,2024-03-20T00:00:00Z,2026-08-25T00:00:00Z,TRUE,2026-12-11,2017-09-09,9,1,Incomplete,0
 CFH453-01-A,426,11-17 Year,Jo,caregiver_survey,06/26/2010,11-17 Year,,2024-07-25T00:00:00Z,TRUE,2026-04-05,2010-06-26,15,1,Complete,1
 CFH453-01-A,426,11-17 Year,Jo,child_survey,06/26/2010,11-17 Year,,2024-07-25T00:00:00Z,TRUE,2026-04-05,2010-06-26,15,1,Complete,1
 CFH453-01-A,426,11-17 Year,Jo,ECHO 2 Re-Consent,06/26/2010,11-17 Year,,2024-07-25T00:00:00Z,TRUE,2026-04-05,2010-06-26,15,0,,
@@ -539,11 +539,11 @@ CPN600-01-A,756,Potential Participants,Nicole,child_survey,,,,,,,,,0,,
 CPN600-01-A,756,Potential Participants,Nicole,ECHO 2 Re-Consent,,,,,,,,,0,,
 CPN600-01-A,756,Potential Participants,Nicole,ECHO 2 v3.01 Re-Consent,,,,,,,,,0,,
 CPN600-01-A,756,Potential Participants,Nicole,ipa_scheduled,,,,,,,,,0,,
-CPT099-01-A,350,Potential Participants,Jo,caregiver_survey,05/21/2012,11-17 Year,,2025-02-17T00:00:00Z,FALSE,,2012-05-21,,1,Incomplete,0
-CPT099-01-A,350,Potential Participants,Jo,child_survey,05/21/2012,11-17 Year,,2025-02-17T00:00:00Z,FALSE,,2012-05-21,,0,Incomplete,0
-CPT099-01-A,350,Potential Participants,Jo,ECHO 2 Re-Consent,05/21/2012,11-17 Year,,2025-02-17T00:00:00Z,FALSE,,2012-05-21,,0,,
-CPT099-01-A,350,Potential Participants,Jo,ECHO 2 v3.01 Re-Consent,05/21/2012,11-17 Year,,2025-02-17T00:00:00Z,FALSE,,2012-05-21,,0,,
-CPT099-01-A,350,Potential Participants,Jo,ipa_scheduled,05/21/2012,11-17 Year,,2025-02-17T00:00:00Z,FALSE,,2012-05-21,,1,Incomplete,0
+CPT099-01-A,350,Potential Participants,Jo,caregiver_survey,05/21/2012,11-17 Year,,2026-12-10T00:00:00Z,TRUE,2026-12-10,2012-05-21,14,1,Complete,1
+CPT099-01-A,350,Potential Participants,Jo,child_survey,05/21/2012,11-17 Year,,2026-12-10T00:00:00Z,TRUE,2026-12-10,2012-05-21,14,1,Complete,1
+CPT099-01-A,350,Potential Participants,Jo,ECHO 2 Re-Consent,05/21/2012,11-17 Year,,2026-12-10T00:00:00Z,TRUE,2026-12-10,2012-05-21,14,1,Complete,1
+CPT099-01-A,350,Potential Participants,Jo,ECHO 2 v3.01 Re-Consent,05/21/2012,11-17 Year,,2026-12-10T00:00:00Z,TRUE,2026-12-10,2012-05-21,14,0,,
+CPT099-01-A,350,Potential Participants,Jo,ipa_scheduled,05/21/2012,11-17 Year,,2026-12-10T00:00:00Z,TRUE,2026-12-10,2012-05-21,14,1,Incomplete,0
 CQP313-01-A,888,Potential Participants,Amy,caregiver_survey,01/17/2019,Potential Participants,,,,,2019-01-17,,1,,
 CQP313-01-A,888,Potential Participants,Amy,child_survey,01/17/2019,Potential Participants,,,,,2019-01-17,,0,,
 CQP313-01-A,888,Potential Participants,Amy,ECHO 2 Re-Consent,01/17/2019,Potential Participants,,,,,2019-01-17,,1,,
@@ -654,11 +654,11 @@ CVW352-01-A,383,Potential Participants,Toye,child_survey,09/14/2019,Potential Pa
 CVW352-01-A,383,Potential Participants,Toye,ECHO 2 Re-Consent,09/14/2019,Potential Participants,,,,,2019-09-14,,1,,
 CVW352-01-A,383,Potential Participants,Toye,ECHO 2 v3.01 Re-Consent,09/14/2019,Potential Participants,,,,,2019-09-14,,0,,
 CVW352-01-A,383,Potential Participants,Toye,ipa_scheduled,09/14/2019,Potential Participants,,,,,2019-09-14,,1,,
-CVW990-01-A,647,6-10 Year,Toye,caregiver_survey,08/13/2016,6-10 Year,,2024-08-26T00:00:00Z,FALSE,,2016-08-13,,1,Incomplete,0
-CVW990-01-A,647,6-10 Year,Toye,child_survey,08/13/2016,6-10 Year,,2024-08-26T00:00:00Z,FALSE,,2016-08-13,,0,Incomplete,0
-CVW990-01-A,647,6-10 Year,Toye,ECHO 2 Re-Consent,08/13/2016,6-10 Year,,2024-08-26T00:00:00Z,FALSE,,2016-08-13,,0,,
-CVW990-01-A,647,6-10 Year,Toye,ECHO 2 v3.01 Re-Consent,08/13/2016,6-10 Year,,2024-08-26T00:00:00Z,FALSE,,2016-08-13,,0,,
-CVW990-01-A,647,6-10 Year,Toye,ipa_scheduled,08/13/2016,6-10 Year,,2024-08-26T00:00:00Z,FALSE,,2016-08-13,,1,Incomplete,0
+CVW990-01-A,647,6-10 Year,Toye,caregiver_survey,08/13/2016,6-10 Year,,2024-08-26T00:00:00Z,TRUE,2026-12-11,2016-08-13,10,1,Complete,1
+CVW990-01-A,647,6-10 Year,Toye,child_survey,08/13/2016,6-10 Year,,2024-08-26T00:00:00Z,TRUE,2026-12-11,2016-08-13,10,1,Complete,1
+CVW990-01-A,647,6-10 Year,Toye,ECHO 2 Re-Consent,08/13/2016,6-10 Year,,2024-08-26T00:00:00Z,TRUE,2026-12-11,2016-08-13,10,0,,
+CVW990-01-A,647,6-10 Year,Toye,ECHO 2 v3.01 Re-Consent,08/13/2016,6-10 Year,,2024-08-26T00:00:00Z,TRUE,2026-12-11,2016-08-13,10,0,,
+CVW990-01-A,647,6-10 Year,Toye,ipa_scheduled,08/13/2016,6-10 Year,,2024-08-26T00:00:00Z,TRUE,2026-12-11,2016-08-13,10,1,Incomplete,0
 CVY327-01-A,515,Potential Participants,Toye,caregiver_survey,09/06/2018,Potential Participants,,,,,2018-09-06,,1,,
 CVY327-01-A,515,Potential Participants,Toye,child_survey,09/06/2018,Potential Participants,,,,,2018-09-06,,0,,
 CVY327-01-A,515,Potential Participants,Toye,ECHO 2 Re-Consent,09/06/2018,Potential Participants,,,,,2018-09-06,,1,,
@@ -724,11 +724,11 @@ DBH880-01-A,459,Potential Participants,Toye,child_survey,05/01/2018,Potential Pa
 DBH880-01-A,459,Potential Participants,Toye,ECHO 2 Re-Consent,05/01/2018,Potential Participants,,,,,2018-05-01,,1,,
 DBH880-01-A,459,Potential Participants,Toye,ECHO 2 v3.01 Re-Consent,05/01/2018,Potential Participants,,,,,2018-05-01,,0,,
 DBH880-01-A,459,Potential Participants,Toye,ipa_scheduled,05/01/2018,Potential Participants,,,,,2018-05-01,,1,,
-DBV304-01-A,624,3-5 Year,Nicole,caregiver_survey,01/12/2022,3-5 Year,2024-04-23T00:00:00Z,,FALSE,,2022-01-12,,1,Incomplete,0
-DBV304-01-A,624,3-5 Year,Nicole,child_survey,01/12/2022,3-5 Year,2024-04-23T00:00:00Z,,FALSE,,2022-01-12,,0,,
-DBV304-01-A,624,3-5 Year,Nicole,ECHO 2 Re-Consent,01/12/2022,3-5 Year,2024-04-23T00:00:00Z,,FALSE,,2022-01-12,,0,,
-DBV304-01-A,624,3-5 Year,Nicole,ECHO 2 v3.01 Re-Consent,01/12/2022,3-5 Year,2024-04-23T00:00:00Z,,FALSE,,2022-01-12,,1,Incomplete,0
-DBV304-01-A,624,3-5 Year,Nicole,ipa_scheduled,01/12/2022,3-5 Year,2024-04-23T00:00:00Z,,FALSE,,2022-01-12,,1,Incomplete,0
+DBV304-01-A,624,3-5 Year,Nicole,caregiver_survey,01/12/2022,3-5 Year,2024-04-23T00:00:00Z,2026-12-08T00:00:00Z,FALSE,,2022-01-12,,1,Incomplete,0
+DBV304-01-A,624,3-5 Year,Nicole,child_survey,01/12/2022,3-5 Year,2024-04-23T00:00:00Z,2026-12-08T00:00:00Z,FALSE,,2022-01-12,,0,,
+DBV304-01-A,624,3-5 Year,Nicole,ECHO 2 Re-Consent,01/12/2022,3-5 Year,2024-04-23T00:00:00Z,2026-12-08T00:00:00Z,FALSE,,2022-01-12,,0,,
+DBV304-01-A,624,3-5 Year,Nicole,ECHO 2 v3.01 Re-Consent,01/12/2022,3-5 Year,2024-04-23T00:00:00Z,2026-12-08T00:00:00Z,FALSE,,2022-01-12,,1,Complete,1
+DBV304-01-A,624,3-5 Year,Nicole,ipa_scheduled,01/12/2022,3-5 Year,2024-04-23T00:00:00Z,2026-12-08T00:00:00Z,FALSE,,2022-01-12,,1,Incomplete,0
 DCC035-01-A,163,6-10 Year,Toye,caregiver_survey,09/19/2019,6-10 Year,,2024-05-22T00:00:00Z,TRUE,2026-06-18,2019-09-19,6,1,Complete,1
 DCC035-01-A,163,6-10 Year,Toye,child_survey,09/19/2019,6-10 Year,,2024-05-22T00:00:00Z,TRUE,2026-06-18,2019-09-19,6,0,Ineligible,1
 DCC035-01-A,163,6-10 Year,Toye,ECHO 2 Re-Consent,09/19/2019,6-10 Year,,2024-05-22T00:00:00Z,TRUE,2026-06-18,2019-09-19,6,0,,
@@ -809,11 +809,11 @@ DHS152-01-A,756,Potential Participants,Nicole,child_survey,12/19/2022,3-5 Year,2
 DHS152-01-A,756,Potential Participants,Nicole,ECHO 2 Re-Consent,12/19/2022,3-5 Year,2024-01-29T00:00:00Z,,FALSE,,2022-12-19,,0,,
 DHS152-01-A,756,Potential Participants,Nicole,ECHO 2 v3.01 Re-Consent,12/19/2022,3-5 Year,2024-01-29T00:00:00Z,,FALSE,,2022-12-19,,1,Incomplete,0
 DHS152-01-A,756,Potential Participants,Nicole,ipa_scheduled,12/19/2022,3-5 Year,2024-01-29T00:00:00Z,,FALSE,,2022-12-19,,1,Incomplete,0
-DHX100-01-A,690,Potential Participants,Toye,caregiver_survey,06/21/2018,6-10 Year,,2026-12-01T00:00:00Z,FALSE,,2018-06-21,,1,Incomplete,0
-DHX100-01-A,690,Potential Participants,Toye,child_survey,06/21/2018,6-10 Year,,2026-12-01T00:00:00Z,FALSE,,2018-06-21,,0,Incomplete,0
-DHX100-01-A,690,Potential Participants,Toye,ECHO 2 Re-Consent,06/21/2018,6-10 Year,,2026-12-01T00:00:00Z,FALSE,,2018-06-21,,1,Complete,1
-DHX100-01-A,690,Potential Participants,Toye,ECHO 2 v3.01 Re-Consent,06/21/2018,6-10 Year,,2026-12-01T00:00:00Z,FALSE,,2018-06-21,,0,,
-DHX100-01-A,690,Potential Participants,Toye,ipa_scheduled,06/21/2018,6-10 Year,,2026-12-01T00:00:00Z,FALSE,,2018-06-21,,1,Incomplete,0
+DHX100-01-A,690,Potential Participants,Toye,caregiver_survey,06/21/2018,6-10 Year,,2026-12-01T00:00:00Z,TRUE,2026-12-10,2018-06-21,8,1,Complete,1
+DHX100-01-A,690,Potential Participants,Toye,child_survey,06/21/2018,6-10 Year,,2026-12-01T00:00:00Z,TRUE,2026-12-10,2018-06-21,8,1,Complete,1
+DHX100-01-A,690,Potential Participants,Toye,ECHO 2 Re-Consent,06/21/2018,6-10 Year,,2026-12-01T00:00:00Z,TRUE,2026-12-10,2018-06-21,8,1,Complete,1
+DHX100-01-A,690,Potential Participants,Toye,ECHO 2 v3.01 Re-Consent,06/21/2018,6-10 Year,,2026-12-01T00:00:00Z,TRUE,2026-12-10,2018-06-21,8,0,,
+DHX100-01-A,690,Potential Participants,Toye,ipa_scheduled,06/21/2018,6-10 Year,,2026-12-01T00:00:00Z,TRUE,2026-12-10,2018-06-21,8,1,Incomplete,0
 DJK313-01-A,525,6-10 Year,Toye,caregiver_survey,09/21/2016,6-10 Year,2024-02-13T00:00:00Z,2025-02-17T00:00:00Z,TRUE,2026-08-26,2016-09-21,9,1,Complete,1
 DJK313-01-A,525,6-10 Year,Toye,child_survey,09/21/2016,6-10 Year,2024-02-13T00:00:00Z,2025-02-17T00:00:00Z,TRUE,2026-08-26,2016-09-21,9,1,Complete,1
 DJK313-01-A,525,6-10 Year,Toye,ECHO 2 Re-Consent,09/21/2016,6-10 Year,2024-02-13T00:00:00Z,2025-02-17T00:00:00Z,TRUE,2026-08-26,2016-09-21,9,0,,
@@ -829,11 +829,11 @@ DJV276-01-A,152,Potential Participants,Toye,child_survey,10/02/2016,Potential Pa
 DJV276-01-A,152,Potential Participants,Toye,ECHO 2 Re-Consent,10/02/2016,Potential Participants,,,,,2016-10-02,,1,,
 DJV276-01-A,152,Potential Participants,Toye,ECHO 2 v3.01 Re-Consent,10/02/2016,Potential Participants,,,,,2016-10-02,,0,,
 DJV276-01-A,152,Potential Participants,Toye,ipa_scheduled,10/02/2016,Potential Participants,,,,,2016-10-02,,1,,
-DJW803-01-A,153,6-10 Year,Toye,caregiver_survey,10/21/2016,6-10 Year,,2024-09-17T00:00:00Z,FALSE,,2016-10-21,,1,Incomplete,0
-DJW803-01-A,153,6-10 Year,Toye,child_survey,10/21/2016,6-10 Year,,2024-09-17T00:00:00Z,FALSE,,2016-10-21,,0,Incomplete,0
-DJW803-01-A,153,6-10 Year,Toye,ECHO 2 Re-Consent,10/21/2016,6-10 Year,,2024-09-17T00:00:00Z,FALSE,,2016-10-21,,0,,
-DJW803-01-A,153,6-10 Year,Toye,ECHO 2 v3.01 Re-Consent,10/21/2016,6-10 Year,,2024-09-17T00:00:00Z,FALSE,,2016-10-21,,0,,
-DJW803-01-A,153,6-10 Year,Toye,ipa_scheduled,10/21/2016,6-10 Year,,2024-09-17T00:00:00Z,FALSE,,2016-10-21,,1,Incomplete,0
+DJW803-01-A,153,6-10 Year,Toye,caregiver_survey,10/21/2016,6-10 Year,,2024-09-17T00:00:00Z,TRUE,2026-12-14,2016-10-21,10,1,Complete,1
+DJW803-01-A,153,6-10 Year,Toye,child_survey,10/21/2016,6-10 Year,,2024-09-17T00:00:00Z,TRUE,2026-12-14,2016-10-21,10,1,Incomplete,0
+DJW803-01-A,153,6-10 Year,Toye,ECHO 2 Re-Consent,10/21/2016,6-10 Year,,2024-09-17T00:00:00Z,TRUE,2026-12-14,2016-10-21,10,0,,
+DJW803-01-A,153,6-10 Year,Toye,ECHO 2 v3.01 Re-Consent,10/21/2016,6-10 Year,,2024-09-17T00:00:00Z,TRUE,2026-12-14,2016-10-21,10,0,,
+DJW803-01-A,153,6-10 Year,Toye,ipa_scheduled,10/21/2016,6-10 Year,,2024-09-17T00:00:00Z,TRUE,2026-12-14,2016-10-21,10,1,Incomplete,0
 DKC244-01-A,393,11-17 Year,Jo,caregiver_survey,01/18/2012,11-17 Year,2024-04-24T00:00:00Z,2025-03-11T00:00:00Z,TRUE,2026-04-28,2012-01-18,14,1,Complete,1
 DKC244-01-A,393,11-17 Year,Jo,child_survey,01/18/2012,11-17 Year,2024-04-24T00:00:00Z,2025-03-11T00:00:00Z,TRUE,2026-04-28,2012-01-18,14,1,Complete,1
 DKC244-01-A,393,11-17 Year,Jo,ECHO 2 Re-Consent,01/18/2012,11-17 Year,2024-04-24T00:00:00Z,2025-03-11T00:00:00Z,TRUE,2026-04-28,2012-01-18,14,0,,
@@ -854,21 +854,21 @@ DKQ975-01-A,218,Potential Participants,Jo,child_survey,11/30/2012,Potential Part
 DKQ975-01-A,218,Potential Participants,Jo,ECHO 2 Re-Consent,11/30/2012,Potential Participants,,,,,2012-11-30,,1,,
 DKQ975-01-A,218,Potential Participants,Jo,ECHO 2 v3.01 Re-Consent,11/30/2012,Potential Participants,,,,,2012-11-30,,0,,
 DKQ975-01-A,218,Potential Participants,Jo,ipa_scheduled,11/30/2012,Potential Participants,,,,,2012-11-30,,1,,
-DKV284-01-A,152,Potential Participants,Toye,caregiver_survey,10/25/2019,6-10 Year,,2026-11-29T00:00:00Z,FALSE,,2019-10-25,,1,Incomplete,0
-DKV284-01-A,152,Potential Participants,Toye,child_survey,10/25/2019,6-10 Year,,2026-11-29T00:00:00Z,FALSE,,2019-10-25,,0,Incomplete,0
-DKV284-01-A,152,Potential Participants,Toye,ECHO 2 Re-Consent,10/25/2019,6-10 Year,,2026-11-29T00:00:00Z,FALSE,,2019-10-25,,1,Complete,1
-DKV284-01-A,152,Potential Participants,Toye,ECHO 2 v3.01 Re-Consent,10/25/2019,6-10 Year,,2026-11-29T00:00:00Z,FALSE,,2019-10-25,,0,,
-DKV284-01-A,152,Potential Participants,Toye,ipa_scheduled,10/25/2019,6-10 Year,,2026-11-29T00:00:00Z,FALSE,,2019-10-25,,1,Incomplete,0
+DKV284-01-A,152,Potential Participants,Toye,caregiver_survey,10/25/2019,6-10 Year,,2026-11-29T00:00:00Z,TRUE,2026-12-12,2019-10-25,7,1,Complete,1
+DKV284-01-A,152,Potential Participants,Toye,child_survey,10/25/2019,6-10 Year,,2026-11-29T00:00:00Z,TRUE,2026-12-12,2019-10-25,7,0,Ineligible,1
+DKV284-01-A,152,Potential Participants,Toye,ECHO 2 Re-Consent,10/25/2019,6-10 Year,,2026-11-29T00:00:00Z,TRUE,2026-12-12,2019-10-25,7,1,Complete,1
+DKV284-01-A,152,Potential Participants,Toye,ECHO 2 v3.01 Re-Consent,10/25/2019,6-10 Year,,2026-11-29T00:00:00Z,TRUE,2026-12-12,2019-10-25,7,0,,
+DKV284-01-A,152,Potential Participants,Toye,ipa_scheduled,10/25/2019,6-10 Year,,2026-11-29T00:00:00Z,TRUE,2026-12-12,2019-10-25,7,1,Incomplete,0
 DLC442-01-A,426,3-5 Year,Nicole,caregiver_survey,12/15/2022,3-5 Year,2024-02-02T00:00:00Z,2025-01-22T00:00:00Z,TRUE,2026-04-30,2022-12-15,3,1,Complete,1
 DLC442-01-A,426,3-5 Year,Nicole,child_survey,12/15/2022,3-5 Year,2024-02-02T00:00:00Z,2025-01-22T00:00:00Z,TRUE,2026-04-30,2022-12-15,3,0,,
 DLC442-01-A,426,3-5 Year,Nicole,ECHO 2 Re-Consent,12/15/2022,3-5 Year,2024-02-02T00:00:00Z,2025-01-22T00:00:00Z,TRUE,2026-04-30,2022-12-15,3,0,,
 DLC442-01-A,426,3-5 Year,Nicole,ECHO 2 v3.01 Re-Consent,12/15/2022,3-5 Year,2024-02-02T00:00:00Z,2025-01-22T00:00:00Z,TRUE,2026-04-30,2022-12-15,3,0,,
 DLC442-01-A,426,3-5 Year,Nicole,ipa_scheduled,12/15/2022,3-5 Year,2024-02-02T00:00:00Z,2025-01-22T00:00:00Z,TRUE,2026-04-30,2022-12-15,3,1,Complete,1
-DMJ547-01-A,888,Potential Participants,Amy,caregiver_survey,01/01/2019,Potential Participants,,,,,2019-01-01,,1,,
-DMJ547-01-A,888,Potential Participants,Amy,child_survey,01/01/2019,Potential Participants,,,,,2019-01-01,,0,,
-DMJ547-01-A,888,Potential Participants,Amy,ECHO 2 Re-Consent,01/01/2019,Potential Participants,,,,,2019-01-01,,1,,
-DMJ547-01-A,888,Potential Participants,Amy,ECHO 2 v3.01 Re-Consent,01/01/2019,Potential Participants,,,,,2019-01-01,,0,,
-DMJ547-01-A,888,Potential Participants,Amy,ipa_scheduled,01/01/2019,Potential Participants,,,,,2019-01-01,,1,,
+DMJ547-01-A,888,Potential Participants,Amy,caregiver_survey,01/01/2019,ECHO 2 Refusal,,,,,2019-01-01,,0,,
+DMJ547-01-A,888,Potential Participants,Amy,child_survey,01/01/2019,ECHO 2 Refusal,,,,,2019-01-01,,0,,
+DMJ547-01-A,888,Potential Participants,Amy,ECHO 2 Re-Consent,01/01/2019,ECHO 2 Refusal,,,,,2019-01-01,,0,,
+DMJ547-01-A,888,Potential Participants,Amy,ECHO 2 v3.01 Re-Consent,01/01/2019,ECHO 2 Refusal,,,,,2019-01-01,,0,,
+DMJ547-01-A,888,Potential Participants,Amy,ipa_scheduled,01/01/2019,ECHO 2 Refusal,,,,,2019-01-01,,0,,
 DMR727-01-M,560,Potential Participants,Toye,caregiver_survey,10/12/2018,Potential Participants,,,,,2018-10-12,,1,,
 DMR727-01-M,560,Potential Participants,Toye,child_survey,10/12/2018,Potential Participants,,,,,2018-10-12,,0,,
 DMR727-01-M,560,Potential Participants,Toye,ECHO 2 Re-Consent,10/12/2018,Potential Participants,,,,,2018-10-12,,1,,
@@ -954,21 +954,21 @@ DVB445-01-A,822,Potential Participants,Jo,child_survey,12/18/2014,Potential Part
 DVB445-01-A,822,Potential Participants,Jo,ECHO 2 Re-Consent,12/18/2014,Potential Participants,,,,,2014-12-18,,1,,
 DVB445-01-A,822,Potential Participants,Jo,ECHO 2 v3.01 Re-Consent,12/18/2014,Potential Participants,,,,,2014-12-18,,0,,
 DVB445-01-A,822,Potential Participants,Jo,ipa_scheduled,12/18/2014,Potential Participants,,,,,2014-12-18,,1,,
-DVD480-01-A,855,6-10 Year,Toye,caregiver_survey,05/02/2018,6-10 Year,2024-04-02T00:00:00Z,2025-02-25T00:00:00Z,FALSE,,2018-05-02,,1,Incomplete,0
-DVD480-01-A,855,6-10 Year,Toye,child_survey,05/02/2018,6-10 Year,2024-04-02T00:00:00Z,2025-02-25T00:00:00Z,FALSE,,2018-05-02,,0,Incomplete,0
-DVD480-01-A,855,6-10 Year,Toye,ECHO 2 Re-Consent,05/02/2018,6-10 Year,2024-04-02T00:00:00Z,2025-02-25T00:00:00Z,FALSE,,2018-05-02,,0,,
-DVD480-01-A,855,6-10 Year,Toye,ECHO 2 v3.01 Re-Consent,05/02/2018,6-10 Year,2024-04-02T00:00:00Z,2025-02-25T00:00:00Z,FALSE,,2018-05-02,,0,,
-DVD480-01-A,855,6-10 Year,Toye,ipa_scheduled,05/02/2018,6-10 Year,2024-04-02T00:00:00Z,2025-02-25T00:00:00Z,FALSE,,2018-05-02,,1,Complete,1
-DVH471-01-A,987,6-10 Year,Toye,caregiver_survey,01/11/2020,6-10 Year,2024-03-25T00:00:00Z,2025-03-12T00:00:00Z,FALSE,,2020-01-11,,1,Incomplete,0
-DVH471-01-A,987,6-10 Year,Toye,child_survey,01/11/2020,6-10 Year,2024-03-25T00:00:00Z,2025-03-12T00:00:00Z,FALSE,,2020-01-11,,0,Incomplete,0
-DVH471-01-A,987,6-10 Year,Toye,ECHO 2 Re-Consent,01/11/2020,6-10 Year,2024-03-25T00:00:00Z,2025-03-12T00:00:00Z,FALSE,,2020-01-11,,0,,
-DVH471-01-A,987,6-10 Year,Toye,ECHO 2 v3.01 Re-Consent,01/11/2020,6-10 Year,2024-03-25T00:00:00Z,2025-03-12T00:00:00Z,FALSE,,2020-01-11,,0,,
-DVH471-01-A,987,6-10 Year,Toye,ipa_scheduled,01/11/2020,6-10 Year,2024-03-25T00:00:00Z,2025-03-12T00:00:00Z,FALSE,,2020-01-11,,1,Incomplete,0
-DVX295-01-A,647,6-10 Year,Toye,caregiver_survey,09/25/2018,6-10 Year,,2024-06-07T00:00:00Z,FALSE,,2018-09-25,,1,Incomplete,0
-DVX295-01-A,647,6-10 Year,Toye,child_survey,09/25/2018,6-10 Year,,2024-06-07T00:00:00Z,FALSE,,2018-09-25,,0,Incomplete,0
-DVX295-01-A,647,6-10 Year,Toye,ECHO 2 Re-Consent,09/25/2018,6-10 Year,,2024-06-07T00:00:00Z,FALSE,,2018-09-25,,0,,
-DVX295-01-A,647,6-10 Year,Toye,ECHO 2 v3.01 Re-Consent,09/25/2018,6-10 Year,,2024-06-07T00:00:00Z,FALSE,,2018-09-25,,0,,
-DVX295-01-A,647,6-10 Year,Toye,ipa_scheduled,09/25/2018,6-10 Year,,2024-06-07T00:00:00Z,FALSE,,2018-09-25,,1,Incomplete,0
+DVD480-01-A,855,6-10 Year,Toye,caregiver_survey,05/02/2018,6-10 Year,2024-04-02T00:00:00Z,2025-02-25T00:00:00Z,TRUE,2026-12-12,2018-05-02,8,1,Complete,1
+DVD480-01-A,855,6-10 Year,Toye,child_survey,05/02/2018,6-10 Year,2024-04-02T00:00:00Z,2025-02-25T00:00:00Z,TRUE,2026-12-12,2018-05-02,8,1,Complete,1
+DVD480-01-A,855,6-10 Year,Toye,ECHO 2 Re-Consent,05/02/2018,6-10 Year,2024-04-02T00:00:00Z,2025-02-25T00:00:00Z,TRUE,2026-12-12,2018-05-02,8,0,,
+DVD480-01-A,855,6-10 Year,Toye,ECHO 2 v3.01 Re-Consent,05/02/2018,6-10 Year,2024-04-02T00:00:00Z,2025-02-25T00:00:00Z,TRUE,2026-12-12,2018-05-02,8,0,,
+DVD480-01-A,855,6-10 Year,Toye,ipa_scheduled,05/02/2018,6-10 Year,2024-04-02T00:00:00Z,2025-02-25T00:00:00Z,TRUE,2026-12-12,2018-05-02,8,1,Complete,1
+DVH471-01-A,987,6-10 Year,Toye,caregiver_survey,01/11/2020,6-10 Year,2024-03-25T00:00:00Z,2025-03-12T00:00:00Z,TRUE,2026-12-11,2020-01-11,6,1,Complete,1
+DVH471-01-A,987,6-10 Year,Toye,child_survey,01/11/2020,6-10 Year,2024-03-25T00:00:00Z,2025-03-12T00:00:00Z,TRUE,2026-12-11,2020-01-11,6,0,Ineligible,1
+DVH471-01-A,987,6-10 Year,Toye,ECHO 2 Re-Consent,01/11/2020,6-10 Year,2024-03-25T00:00:00Z,2025-03-12T00:00:00Z,TRUE,2026-12-11,2020-01-11,6,0,,
+DVH471-01-A,987,6-10 Year,Toye,ECHO 2 v3.01 Re-Consent,01/11/2020,6-10 Year,2024-03-25T00:00:00Z,2025-03-12T00:00:00Z,TRUE,2026-12-11,2020-01-11,6,0,,
+DVH471-01-A,987,6-10 Year,Toye,ipa_scheduled,01/11/2020,6-10 Year,2024-03-25T00:00:00Z,2025-03-12T00:00:00Z,TRUE,2026-12-11,2020-01-11,6,1,Incomplete,0
+DVX295-01-A,647,6-10 Year,Toye,caregiver_survey,09/25/2018,6-10 Year,,2024-06-07T00:00:00Z,TRUE,2026-12-13,2018-09-25,8,1,Complete,1
+DVX295-01-A,647,6-10 Year,Toye,child_survey,09/25/2018,6-10 Year,,2024-06-07T00:00:00Z,TRUE,2026-12-13,2018-09-25,8,1,Complete,1
+DVX295-01-A,647,6-10 Year,Toye,ECHO 2 Re-Consent,09/25/2018,6-10 Year,,2024-06-07T00:00:00Z,TRUE,2026-12-13,2018-09-25,8,0,,
+DVX295-01-A,647,6-10 Year,Toye,ECHO 2 v3.01 Re-Consent,09/25/2018,6-10 Year,,2024-06-07T00:00:00Z,TRUE,2026-12-13,2018-09-25,8,0,,
+DVX295-01-A,647,6-10 Year,Toye,ipa_scheduled,09/25/2018,6-10 Year,,2024-06-07T00:00:00Z,TRUE,2026-12-13,2018-09-25,8,1,Incomplete,0
 DVX363-01-A,515,Potential Participants,Amy,caregiver_survey,01/23/2019,Potential Participants,,,,,2019-01-23,,1,,
 DVX363-01-A,515,Potential Participants,Amy,child_survey,01/23/2019,Potential Participants,,,,,2019-01-23,,0,,
 DVX363-01-A,515,Potential Participants,Amy,ECHO 2 Re-Consent,01/23/2019,Potential Participants,,,,,2019-01-23,,1,,
@@ -1149,11 +1149,11 @@ FMB032-01-A,327,Potential Participants,Jo,child_survey,04/28/2012,Potential Part
 FMB032-01-A,327,Potential Participants,Jo,ECHO 2 Re-Consent,04/28/2012,Potential Participants,,,,,2012-04-28,,1,,
 FMB032-01-A,327,Potential Participants,Jo,ECHO 2 v3.01 Re-Consent,04/28/2012,Potential Participants,,,,,2012-04-28,,0,,
 FMB032-01-A,327,Potential Participants,Jo,ipa_scheduled,04/28/2012,Potential Participants,,,,,2012-04-28,,1,,
-FMC953-01-A,756,3-5 Year,Nicole,caregiver_survey,02/08/2022,Potential Participants,,,,,2022-02-08,,1,,
-FMC953-01-A,756,3-5 Year,Nicole,child_survey,02/08/2022,Potential Participants,,,,,2022-02-08,,0,,
-FMC953-01-A,756,3-5 Year,Nicole,ECHO 2 Re-Consent,02/08/2022,Potential Participants,,,,,2022-02-08,,1,,
-FMC953-01-A,756,3-5 Year,Nicole,ECHO 2 v3.01 Re-Consent,02/08/2022,Potential Participants,,,,,2022-02-08,,0,,
-FMC953-01-A,756,3-5 Year,Nicole,ipa_scheduled,02/08/2022,Potential Participants,,,,,2022-02-08,,1,,
+FMC953-01-A,756,3-5 Year,Nicole,caregiver_survey,02/08/2022,3-5 Year,,2026-12-08T00:00:00Z,TRUE,2026-12-14,2022-02-08,4,1,Complete,1
+FMC953-01-A,756,3-5 Year,Nicole,child_survey,02/08/2022,3-5 Year,,2026-12-08T00:00:00Z,TRUE,2026-12-14,2022-02-08,4,0,,
+FMC953-01-A,756,3-5 Year,Nicole,ECHO 2 Re-Consent,02/08/2022,3-5 Year,,2026-12-08T00:00:00Z,TRUE,2026-12-14,2022-02-08,4,1,Complete,1
+FMC953-01-A,756,3-5 Year,Nicole,ECHO 2 v3.01 Re-Consent,02/08/2022,3-5 Year,,2026-12-08T00:00:00Z,TRUE,2026-12-14,2022-02-08,4,0,,
+FMC953-01-A,756,3-5 Year,Nicole,ipa_scheduled,02/08/2022,3-5 Year,,2026-12-08T00:00:00Z,TRUE,2026-12-14,2022-02-08,4,1,Incomplete,0
 FNC054-01-A,525,Potential Participants,Nicole,caregiver_survey,,,,,,,,,0,,
 FNC054-01-A,525,Potential Participants,Nicole,child_survey,,,,,,,,,0,,
 FNC054-01-A,525,Potential Participants,Nicole,ECHO 2 Re-Consent,,,,,,,,,0,,
@@ -1199,11 +1199,11 @@ FRJ675-01-A,185,Potential Participants,Nicole,child_survey,,,,,,,,,0,,
 FRJ675-01-A,185,Potential Participants,Nicole,ECHO 2 Re-Consent,,,,,,,,,0,,
 FRJ675-01-A,185,Potential Participants,Nicole,ECHO 2 v3.01 Re-Consent,,,,,,,,,0,,
 FRJ675-01-A,185,Potential Participants,Nicole,ipa_scheduled,,,,,,,,,0,,
-FSP032-01-A,987,6-10 Year,Toye,caregiver_survey,07/16/2019,6-10 Year,,2024-10-02T00:00:00Z,FALSE,,2019-07-16,,1,Incomplete,0
-FSP032-01-A,987,6-10 Year,Toye,child_survey,07/16/2019,6-10 Year,,2024-10-02T00:00:00Z,FALSE,,2019-07-16,,0,Incomplete,0
-FSP032-01-A,987,6-10 Year,Toye,ECHO 2 Re-Consent,07/16/2019,6-10 Year,,2024-10-02T00:00:00Z,FALSE,,2019-07-16,,0,,
-FSP032-01-A,987,6-10 Year,Toye,ECHO 2 v3.01 Re-Consent,07/16/2019,6-10 Year,,2024-10-02T00:00:00Z,FALSE,,2019-07-16,,0,,
-FSP032-01-A,987,6-10 Year,Toye,ipa_scheduled,07/16/2019,6-10 Year,,2024-10-02T00:00:00Z,FALSE,,2019-07-16,,1,Incomplete,0
+FSP032-01-A,987,6-10 Year,Toye,caregiver_survey,07/16/2019,6-10 Year,,2024-10-02T00:00:00Z,TRUE,2026-12-11,2019-07-16,7,1,Complete,1
+FSP032-01-A,987,6-10 Year,Toye,child_survey,07/16/2019,6-10 Year,,2024-10-02T00:00:00Z,TRUE,2026-12-11,2019-07-16,7,0,Ineligible,1
+FSP032-01-A,987,6-10 Year,Toye,ECHO 2 Re-Consent,07/16/2019,6-10 Year,,2024-10-02T00:00:00Z,TRUE,2026-12-11,2019-07-16,7,0,,
+FSP032-01-A,987,6-10 Year,Toye,ECHO 2 v3.01 Re-Consent,07/16/2019,6-10 Year,,2024-10-02T00:00:00Z,TRUE,2026-12-11,2019-07-16,7,0,,
+FSP032-01-A,987,6-10 Year,Toye,ipa_scheduled,07/16/2019,6-10 Year,,2024-10-02T00:00:00Z,TRUE,2026-12-11,2019-07-16,7,1,Incomplete,0
 FSP644-01-A,284,11-17 Year,Jo,caregiver_survey,04/28/2015,11-17 Year,,2024-08-28T00:00:00Z,FALSE,,2015-04-28,,1,Incomplete,0
 FSP644-01-A,284,11-17 Year,Jo,child_survey,04/28/2015,11-17 Year,,2024-08-28T00:00:00Z,FALSE,,2015-04-28,,0,Incomplete,0
 FSP644-01-A,284,11-17 Year,Jo,ECHO 2 Re-Consent,04/28/2015,11-17 Year,,2024-08-28T00:00:00Z,FALSE,,2015-04-28,,0,,
@@ -1239,16 +1239,16 @@ FVG572-01-A,186,Potential Participants,Nicole,child_survey,09/08/2021,Potential 
 FVG572-01-A,186,Potential Participants,Nicole,ECHO 2 Re-Consent,09/08/2021,Potential Participants,,,,,2021-09-08,,1,,
 FVG572-01-A,186,Potential Participants,Nicole,ECHO 2 v3.01 Re-Consent,09/08/2021,Potential Participants,,,,,2021-09-08,,0,,
 FVG572-01-A,186,Potential Participants,Nicole,ipa_scheduled,09/08/2021,Potential Participants,,,,,2021-09-08,,1,,
-FVG772-01-A,152,Potential Participants,Nicole,caregiver_survey,05/14/2022,Potential Participants,,,,,2022-05-14,,1,,
-FVG772-01-A,152,Potential Participants,Nicole,child_survey,05/14/2022,Potential Participants,,,,,2022-05-14,,0,,
-FVG772-01-A,152,Potential Participants,Nicole,ECHO 2 Re-Consent,05/14/2022,Potential Participants,,,,,2022-05-14,,1,,
-FVG772-01-A,152,Potential Participants,Nicole,ECHO 2 v3.01 Re-Consent,05/14/2022,Potential Participants,,,,,2022-05-14,,0,,
-FVG772-01-A,152,Potential Participants,Nicole,ipa_scheduled,05/14/2022,Potential Participants,,,,,2022-05-14,,1,,
-FVG772-01-N,594,Potential Participants,Nicole,caregiver_survey,05/14/2022,Potential Participants,,,,,2022-05-14,,1,,
-FVG772-01-N,594,Potential Participants,Nicole,child_survey,05/14/2022,Potential Participants,,,,,2022-05-14,,0,,
-FVG772-01-N,594,Potential Participants,Nicole,ECHO 2 Re-Consent,05/14/2022,Potential Participants,,,,,2022-05-14,,1,,
-FVG772-01-N,594,Potential Participants,Nicole,ECHO 2 v3.01 Re-Consent,05/14/2022,Potential Participants,,,,,2022-05-14,,0,,
-FVG772-01-N,594,Potential Participants,Nicole,ipa_scheduled,05/14/2022,Potential Participants,,,,,2022-05-14,,1,,
+FVG772-01-A,152,Potential Participants,Nicole,caregiver_survey,05/14/2022,3-5 Year,,2026-12-10T00:00:00Z,TRUE,2026-12-14,2022-05-14,4,1,Complete,1
+FVG772-01-A,152,Potential Participants,Nicole,child_survey,05/14/2022,3-5 Year,,2026-12-10T00:00:00Z,TRUE,2026-12-14,2022-05-14,4,0,,
+FVG772-01-A,152,Potential Participants,Nicole,ECHO 2 Re-Consent,05/14/2022,3-5 Year,,2026-12-10T00:00:00Z,TRUE,2026-12-14,2022-05-14,4,1,Complete,1
+FVG772-01-A,152,Potential Participants,Nicole,ECHO 2 v3.01 Re-Consent,05/14/2022,3-5 Year,,2026-12-10T00:00:00Z,TRUE,2026-12-14,2022-05-14,4,0,,
+FVG772-01-A,152,Potential Participants,Nicole,ipa_scheduled,05/14/2022,3-5 Year,,2026-12-10T00:00:00Z,TRUE,2026-12-14,2022-05-14,4,1,Incomplete,0
+FVG772-01-N,594,Potential Participants,Nicole,caregiver_survey,05/14/2022,3-5 Year,,2026-12-10T00:00:00Z,TRUE,2026-12-14,2022-05-14,4,1,Complete,1
+FVG772-01-N,594,Potential Participants,Nicole,child_survey,05/14/2022,3-5 Year,,2026-12-10T00:00:00Z,TRUE,2026-12-14,2022-05-14,4,0,,
+FVG772-01-N,594,Potential Participants,Nicole,ECHO 2 Re-Consent,05/14/2022,3-5 Year,,2026-12-10T00:00:00Z,TRUE,2026-12-14,2022-05-14,4,1,Complete,1
+FVG772-01-N,594,Potential Participants,Nicole,ECHO 2 v3.01 Re-Consent,05/14/2022,3-5 Year,,2026-12-10T00:00:00Z,TRUE,2026-12-14,2022-05-14,4,0,,
+FVG772-01-N,594,Potential Participants,Nicole,ipa_scheduled,05/14/2022,3-5 Year,,2026-12-10T00:00:00Z,TRUE,2026-12-14,2022-05-14,4,1,Incomplete,0
 FVJ218-01-A,186,6-10 Year,Toye,caregiver_survey,08/11/2018,6-10 Year,2024-03-07T00:00:00Z,2026-10-07T00:00:00Z,TRUE,2026-10-08,2018-08-11,8,1,Complete,1
 FVJ218-01-A,186,6-10 Year,Toye,child_survey,08/11/2018,6-10 Year,2024-03-07T00:00:00Z,2026-10-07T00:00:00Z,TRUE,2026-10-08,2018-08-11,8,1,Complete,1
 FVJ218-01-A,186,6-10 Year,Toye,ECHO 2 Re-Consent,08/11/2018,6-10 Year,2024-03-07T00:00:00Z,2026-10-07T00:00:00Z,TRUE,2026-10-08,2018-08-11,8,0,,
@@ -1274,11 +1274,11 @@ FWL830-01-A,185,6-10 Year,Toye,child_survey,08/08/2019,6-10 Year,2024-02-06T00:0
 FWL830-01-A,185,6-10 Year,Toye,ECHO 2 Re-Consent,08/08/2019,6-10 Year,2024-02-06T00:00:00Z,2025-02-04T00:00:00Z,TRUE,2026-06-15,2019-08-08,6,0,,
 FWL830-01-A,185,6-10 Year,Toye,ECHO 2 v3.01 Re-Consent,08/08/2019,6-10 Year,2024-02-06T00:00:00Z,2025-02-04T00:00:00Z,TRUE,2026-06-15,2019-08-08,6,0,,
 FWL830-01-A,185,6-10 Year,Toye,ipa_scheduled,08/08/2019,6-10 Year,2024-02-06T00:00:00Z,2025-02-04T00:00:00Z,TRUE,2026-06-15,2019-08-08,6,1,Complete,1
-FWT291-01-A,482,3-5 Year,Nicole,caregiver_survey,10/15/2022,3-5 Year,2024-02-11T00:00:00Z,,FALSE,,2022-10-15,,1,Incomplete,0
-FWT291-01-A,482,3-5 Year,Nicole,child_survey,10/15/2022,3-5 Year,2024-02-11T00:00:00Z,,FALSE,,2022-10-15,,0,,
-FWT291-01-A,482,3-5 Year,Nicole,ECHO 2 Re-Consent,10/15/2022,3-5 Year,2024-02-11T00:00:00Z,,FALSE,,2022-10-15,,0,,
-FWT291-01-A,482,3-5 Year,Nicole,ECHO 2 v3.01 Re-Consent,10/15/2022,3-5 Year,2024-02-11T00:00:00Z,,FALSE,,2022-10-15,,1,Incomplete,0
-FWT291-01-A,482,3-5 Year,Nicole,ipa_scheduled,10/15/2022,3-5 Year,2024-02-11T00:00:00Z,,FALSE,,2022-10-15,,1,Incomplete,0
+FWT291-01-A,482,3-5 Year,Nicole,caregiver_survey,10/15/2022,3-5 Year,2024-02-11T00:00:00Z,2026-12-11T00:00:00Z,TRUE,2026-12-14,2022-10-15,4,1,Complete,1
+FWT291-01-A,482,3-5 Year,Nicole,child_survey,10/15/2022,3-5 Year,2024-02-11T00:00:00Z,2026-12-11T00:00:00Z,TRUE,2026-12-14,2022-10-15,4,0,,
+FWT291-01-A,482,3-5 Year,Nicole,ECHO 2 Re-Consent,10/15/2022,3-5 Year,2024-02-11T00:00:00Z,2026-12-11T00:00:00Z,TRUE,2026-12-14,2022-10-15,4,0,,
+FWT291-01-A,482,3-5 Year,Nicole,ECHO 2 v3.01 Re-Consent,10/15/2022,3-5 Year,2024-02-11T00:00:00Z,2026-12-11T00:00:00Z,TRUE,2026-12-14,2022-10-15,4,1,Complete,1
+FWT291-01-A,482,3-5 Year,Nicole,ipa_scheduled,10/15/2022,3-5 Year,2024-02-11T00:00:00Z,2026-12-11T00:00:00Z,TRUE,2026-12-14,2022-10-15,4,1,Incomplete,0
 FWV853-01-A,680,6-10 Year,Amy,caregiver_survey,04/22/2019,6-10 Year,,2024-11-12T00:00:00Z,FALSE,,2019-04-22,,1,Incomplete,0
 FWV853-01-A,680,6-10 Year,Amy,child_survey,04/22/2019,6-10 Year,,2024-11-12T00:00:00Z,FALSE,,2019-04-22,,0,Incomplete,0
 FWV853-01-A,680,6-10 Year,Amy,ECHO 2 Re-Consent,04/22/2019,6-10 Year,,2024-11-12T00:00:00Z,FALSE,,2019-04-22,,0,,
@@ -1359,11 +1359,11 @@ GBC514-01-A,195,6-10 Year,Toye,child_survey,02/22/2019,6-10 Year,2024-02-13T00:0
 GBC514-01-A,195,6-10 Year,Toye,ECHO 2 Re-Consent,02/22/2019,6-10 Year,2024-02-13T00:00:00Z,,FALSE,,2019-02-22,,0,,
 GBC514-01-A,195,6-10 Year,Toye,ECHO 2 v3.01 Re-Consent,02/22/2019,6-10 Year,2024-02-13T00:00:00Z,,FALSE,,2019-02-22,,1,Incomplete,0
 GBC514-01-A,195,6-10 Year,Toye,ipa_scheduled,02/22/2019,6-10 Year,2024-02-13T00:00:00Z,,FALSE,,2019-02-22,,1,Incomplete,0
-GBN737-01-A,789,Potential Participants,Toye,caregiver_survey,04/05/2018,Potential Participants,,,,,2018-04-05,,1,,
-GBN737-01-A,789,Potential Participants,Toye,child_survey,04/05/2018,Potential Participants,,,,,2018-04-05,,0,,
-GBN737-01-A,789,Potential Participants,Toye,ECHO 2 Re-Consent,04/05/2018,Potential Participants,,,,,2018-04-05,,1,,
-GBN737-01-A,789,Potential Participants,Toye,ECHO 2 v3.01 Re-Consent,04/05/2018,Potential Participants,,,,,2018-04-05,,0,,
-GBN737-01-A,789,Potential Participants,Toye,ipa_scheduled,04/05/2018,Potential Participants,,,,,2018-04-05,,1,,
+GBN737-01-A,789,Potential Participants,Toye,caregiver_survey,04/05/2018,6-10 Year,,2026-12-12T00:00:00Z,FALSE,,2018-04-05,,1,Incomplete,0
+GBN737-01-A,789,Potential Participants,Toye,child_survey,04/05/2018,6-10 Year,,2026-12-12T00:00:00Z,FALSE,,2018-04-05,,0,Incomplete,0
+GBN737-01-A,789,Potential Participants,Toye,ECHO 2 Re-Consent,04/05/2018,6-10 Year,,2026-12-12T00:00:00Z,FALSE,,2018-04-05,,1,Complete,1
+GBN737-01-A,789,Potential Participants,Toye,ECHO 2 v3.01 Re-Consent,04/05/2018,6-10 Year,,2026-12-12T00:00:00Z,FALSE,,2018-04-05,,0,,
+GBN737-01-A,789,Potential Participants,Toye,ipa_scheduled,04/05/2018,6-10 Year,,2026-12-12T00:00:00Z,FALSE,,2018-04-05,,1,Incomplete,0
 GBN847-01-A,855,Potential Participants,Toye,caregiver_survey,03/17/2020,Potential Participants,,,,,2020-03-17,,1,,
 GBN847-01-A,855,Potential Participants,Toye,child_survey,03/17/2020,Potential Participants,,,,,2020-03-17,,0,,
 GBN847-01-A,855,Potential Participants,Toye,ECHO 2 Re-Consent,03/17/2020,Potential Participants,,,,,2020-03-17,,1,,
@@ -1434,11 +1434,11 @@ GFP154-01-A,756,6-10 Year,Toye,child_survey,12/05/2016,6-10 Year,2024-03-06T00:0
 GFP154-01-A,756,6-10 Year,Toye,ECHO 2 Re-Consent,12/05/2016,6-10 Year,2024-03-06T00:00:00Z,2025-02-26T00:00:00Z,TRUE,2026-08-07,2016-12-05,9,0,,
 GFP154-01-A,756,6-10 Year,Toye,ECHO 2 v3.01 Re-Consent,12/05/2016,6-10 Year,2024-03-06T00:00:00Z,2025-02-26T00:00:00Z,TRUE,2026-08-07,2016-12-05,9,0,,
 GFP154-01-A,756,6-10 Year,Toye,ipa_scheduled,12/05/2016,6-10 Year,2024-03-06T00:00:00Z,2025-02-26T00:00:00Z,TRUE,2026-08-07,2016-12-05,9,1,Complete,1
-GGJ642-01-A,657,3-5 Year,Nicole,caregiver_survey,03/11/2021,3-5 Year,,2025-02-16T00:00:00Z,FALSE,,2021-03-11,,1,Incomplete,0
-GGJ642-01-A,657,3-5 Year,Nicole,child_survey,03/11/2021,3-5 Year,,2025-02-16T00:00:00Z,FALSE,,2021-03-11,,0,,
-GGJ642-01-A,657,3-5 Year,Nicole,ECHO 2 Re-Consent,03/11/2021,3-5 Year,,2025-02-16T00:00:00Z,FALSE,,2021-03-11,,0,,
-GGJ642-01-A,657,3-5 Year,Nicole,ECHO 2 v3.01 Re-Consent,03/11/2021,3-5 Year,,2025-02-16T00:00:00Z,FALSE,,2021-03-11,,0,,
-GGJ642-01-A,657,3-5 Year,Nicole,ipa_scheduled,03/11/2021,3-5 Year,,2025-02-16T00:00:00Z,FALSE,,2021-03-11,,1,Incomplete,0
+GGJ642-01-A,657,3-5 Year,Nicole,caregiver_survey,03/11/2021,3-5 Year,,2025-02-16T00:00:00Z,TRUE,2026-12-11,2021-03-11,5,1,Complete,1
+GGJ642-01-A,657,3-5 Year,Nicole,child_survey,03/11/2021,3-5 Year,,2025-02-16T00:00:00Z,TRUE,2026-12-11,2021-03-11,5,0,,
+GGJ642-01-A,657,3-5 Year,Nicole,ECHO 2 Re-Consent,03/11/2021,3-5 Year,,2025-02-16T00:00:00Z,TRUE,2026-12-11,2021-03-11,5,0,,
+GGJ642-01-A,657,3-5 Year,Nicole,ECHO 2 v3.01 Re-Consent,03/11/2021,3-5 Year,,2025-02-16T00:00:00Z,TRUE,2026-12-11,2021-03-11,5,0,,
+GGJ642-01-A,657,3-5 Year,Nicole,ipa_scheduled,03/11/2021,3-5 Year,,2025-02-16T00:00:00Z,TRUE,2026-12-11,2021-03-11,5,1,Incomplete,0
 GGR945-01-A,119,Potential Participants,Amy,caregiver_survey,03/03/2019,Potential Participants,,,,,2019-03-03,,1,,
 GGR945-01-A,119,Potential Participants,Amy,child_survey,03/03/2019,Potential Participants,,,,,2019-03-03,,0,,
 GGR945-01-A,119,Potential Participants,Amy,ECHO 2 Re-Consent,03/03/2019,Potential Participants,,,,,2019-03-03,,1,,
@@ -1450,7 +1450,7 @@ GHC234-01-A,360,Potential Participants,Toye,ECHO 2 Re-Consent,,,,,,,,,0,,
 GHC234-01-A,360,Potential Participants,Toye,ECHO 2 v3.01 Re-Consent,,,,,,,,,0,,
 GHC234-01-A,360,Potential Participants,Toye,ipa_scheduled,,,,,,,,,0,,
 GHG157-01-A,624,11-17 Year,Jo,caregiver_survey,07/20/2010,11-17 Year,2024-02-10T00:00:00Z,2025-03-06T00:00:00Z,FALSE,,2010-07-20,,1,Incomplete,0
-GHG157-01-A,624,11-17 Year,Jo,child_survey,07/20/2010,11-17 Year,2024-02-10T00:00:00Z,2025-03-06T00:00:00Z,FALSE,,2010-07-20,,0,Incomplete,0
+GHG157-01-A,624,11-17 Year,Jo,child_survey,07/20/2010,11-17 Year,2024-02-10T00:00:00Z,2025-03-06T00:00:00Z,FALSE,,2010-07-20,,0,Complete,1
 GHG157-01-A,624,11-17 Year,Jo,ECHO 2 Re-Consent,07/20/2010,11-17 Year,2024-02-10T00:00:00Z,2025-03-06T00:00:00Z,FALSE,,2010-07-20,,0,,
 GHG157-01-A,624,11-17 Year,Jo,ECHO 2 v3.01 Re-Consent,07/20/2010,11-17 Year,2024-02-10T00:00:00Z,2025-03-06T00:00:00Z,FALSE,,2010-07-20,,0,,
 GHG157-01-A,624,11-17 Year,Jo,ipa_scheduled,07/20/2010,11-17 Year,2024-02-10T00:00:00Z,2025-03-06T00:00:00Z,FALSE,,2010-07-20,,1,Incomplete,0
@@ -1509,11 +1509,11 @@ GKZ718-01-A,449,3-5 Year,Nicole,child_survey,07/30/2021,3-5 Year,,2024-07-22T00:
 GKZ718-01-A,449,3-5 Year,Nicole,ECHO 2 Re-Consent,07/30/2021,3-5 Year,,2024-07-22T00:00:00Z,TRUE,2026-03-03,2021-07-30,4,0,,
 GKZ718-01-A,449,3-5 Year,Nicole,ECHO 2 v3.01 Re-Consent,07/30/2021,3-5 Year,,2024-07-22T00:00:00Z,TRUE,2026-03-03,2021-07-30,4,0,,
 GKZ718-01-A,449,3-5 Year,Nicole,ipa_scheduled,07/30/2021,3-5 Year,,2024-07-22T00:00:00Z,TRUE,2026-03-03,2021-07-30,4,1,Complete,1
-GLF779-01-A,153,6-10 Year,Toye,caregiver_survey,07/15/2019,6-10 Year,2024-02-27T00:00:00Z,2025-10-14T00:00:00Z,FALSE,,2019-07-15,,1,Incomplete,0
-GLF779-01-A,153,6-10 Year,Toye,child_survey,07/15/2019,6-10 Year,2024-02-27T00:00:00Z,2025-10-14T00:00:00Z,FALSE,,2019-07-15,,0,Incomplete,0
-GLF779-01-A,153,6-10 Year,Toye,ECHO 2 Re-Consent,07/15/2019,6-10 Year,2024-02-27T00:00:00Z,2025-10-14T00:00:00Z,FALSE,,2019-07-15,,0,,
-GLF779-01-A,153,6-10 Year,Toye,ECHO 2 v3.01 Re-Consent,07/15/2019,6-10 Year,2024-02-27T00:00:00Z,2025-10-14T00:00:00Z,FALSE,,2019-07-15,,0,,
-GLF779-01-A,153,6-10 Year,Toye,ipa_scheduled,07/15/2019,6-10 Year,2024-02-27T00:00:00Z,2025-10-14T00:00:00Z,FALSE,,2019-07-15,,1,Incomplete,0
+GLF779-01-A,153,6-10 Year,Toye,caregiver_survey,07/15/2019,6-10 Year,2024-02-27T00:00:00Z,2025-10-14T00:00:00Z,TRUE,2026-12-08,2019-07-15,7,1,Complete,1
+GLF779-01-A,153,6-10 Year,Toye,child_survey,07/15/2019,6-10 Year,2024-02-27T00:00:00Z,2025-10-14T00:00:00Z,TRUE,2026-12-08,2019-07-15,7,0,Ineligible,1
+GLF779-01-A,153,6-10 Year,Toye,ECHO 2 Re-Consent,07/15/2019,6-10 Year,2024-02-27T00:00:00Z,2025-10-14T00:00:00Z,TRUE,2026-12-08,2019-07-15,7,0,,
+GLF779-01-A,153,6-10 Year,Toye,ECHO 2 v3.01 Re-Consent,07/15/2019,6-10 Year,2024-02-27T00:00:00Z,2025-10-14T00:00:00Z,TRUE,2026-12-08,2019-07-15,7,0,,
+GLF779-01-A,153,6-10 Year,Toye,ipa_scheduled,07/15/2019,6-10 Year,2024-02-27T00:00:00Z,2025-10-14T00:00:00Z,TRUE,2026-12-08,2019-07-15,7,1,Incomplete,0
 GLW750-01-A,251,6-10 Year,Toye,caregiver_survey,01/30/2020,6-10 Year,,2024-07-28T00:00:00Z,FALSE,,2020-01-30,,1,Incomplete,0
 GLW750-01-A,251,6-10 Year,Toye,child_survey,01/30/2020,6-10 Year,,2024-07-28T00:00:00Z,FALSE,,2020-01-30,,0,Incomplete,0
 GLW750-01-A,251,6-10 Year,Toye,ECHO 2 Re-Consent,01/30/2020,6-10 Year,,2024-07-28T00:00:00Z,FALSE,,2020-01-30,,0,,
@@ -1799,16 +1799,16 @@ HFR891-01-N,561,Potential Participants,Nicole,child_survey,03/04/2021,Potential 
 HFR891-01-N,561,Potential Participants,Nicole,ECHO 2 Re-Consent,03/04/2021,Potential Participants,,,,,2021-03-04,,1,,
 HFR891-01-N,561,Potential Participants,Nicole,ECHO 2 v3.01 Re-Consent,03/04/2021,Potential Participants,,,,,2021-03-04,,0,,
 HFR891-01-N,561,Potential Participants,Nicole,ipa_scheduled,03/04/2021,Potential Participants,,,,,2021-03-04,,1,,
-HFT023-01-A,756,Potential Participants,Nicole,caregiver_survey,04/29/2022,Potential Participants,,,,,2022-04-29,,1,,
-HFT023-01-A,756,Potential Participants,Nicole,child_survey,04/29/2022,Potential Participants,,,,,2022-04-29,,0,,
-HFT023-01-A,756,Potential Participants,Nicole,ECHO 2 Re-Consent,04/29/2022,Potential Participants,,,,,2022-04-29,,1,,
-HFT023-01-A,756,Potential Participants,Nicole,ECHO 2 v3.01 Re-Consent,04/29/2022,Potential Participants,,,,,2022-04-29,,0,,
-HFT023-01-A,756,Potential Participants,Nicole,ipa_scheduled,04/29/2022,Potential Participants,,,,,2022-04-29,,1,,
-HGR753-01-A,153,Potential Participants,Nicole,caregiver_survey,09/22/2021,3-5 Year,,,FALSE,,2021-09-22,,1,Incomplete,0
-HGR753-01-A,153,Potential Participants,Nicole,child_survey,09/22/2021,3-5 Year,,,FALSE,,2021-09-22,,0,,
-HGR753-01-A,153,Potential Participants,Nicole,ECHO 2 Re-Consent,09/22/2021,3-5 Year,,,FALSE,,2021-09-22,,0,,
-HGR753-01-A,153,Potential Participants,Nicole,ECHO 2 v3.01 Re-Consent,09/22/2021,3-5 Year,,,FALSE,,2021-09-22,,0,,
-HGR753-01-A,153,Potential Participants,Nicole,ipa_scheduled,09/22/2021,3-5 Year,,,FALSE,,2021-09-22,,1,Incomplete,0
+HFT023-01-A,756,Potential Participants,Nicole,caregiver_survey,04/29/2022,3-5 Year,,2026-12-12T00:00:00Z,TRUE,2026-12-14,2022-04-29,4,1,Complete,1
+HFT023-01-A,756,Potential Participants,Nicole,child_survey,04/29/2022,3-5 Year,,2026-12-12T00:00:00Z,TRUE,2026-12-14,2022-04-29,4,0,,
+HFT023-01-A,756,Potential Participants,Nicole,ECHO 2 Re-Consent,04/29/2022,3-5 Year,,2026-12-12T00:00:00Z,TRUE,2026-12-14,2022-04-29,4,1,Complete,1
+HFT023-01-A,756,Potential Participants,Nicole,ECHO 2 v3.01 Re-Consent,04/29/2022,3-5 Year,,2026-12-12T00:00:00Z,TRUE,2026-12-14,2022-04-29,4,0,,
+HFT023-01-A,756,Potential Participants,Nicole,ipa_scheduled,04/29/2022,3-5 Year,,2026-12-12T00:00:00Z,TRUE,2026-12-14,2022-04-29,4,1,Incomplete,0
+HGR753-01-A,153,Potential Participants,Nicole,caregiver_survey,09/22/2021,3-5 Year,,2026-12-08T00:00:00Z,TRUE,2026-12-14,2021-09-22,5,1,Complete,1
+HGR753-01-A,153,Potential Participants,Nicole,child_survey,09/22/2021,3-5 Year,,2026-12-08T00:00:00Z,TRUE,2026-12-14,2021-09-22,5,0,,
+HGR753-01-A,153,Potential Participants,Nicole,ECHO 2 Re-Consent,09/22/2021,3-5 Year,,2026-12-08T00:00:00Z,TRUE,2026-12-14,2021-09-22,5,1,Complete,1
+HGR753-01-A,153,Potential Participants,Nicole,ECHO 2 v3.01 Re-Consent,09/22/2021,3-5 Year,,2026-12-08T00:00:00Z,TRUE,2026-12-14,2021-09-22,5,0,,
+HGR753-01-A,153,Potential Participants,Nicole,ipa_scheduled,09/22/2021,3-5 Year,,2026-12-08T00:00:00Z,TRUE,2026-12-14,2021-09-22,5,1,Incomplete,0
 HGX059-01-A,218,11-17 Year,Jo,caregiver_survey,06/26/2014,11-17 Year,2024-02-01T00:00:00Z,2026-05-21T00:00:00Z,TRUE,2026-03-06,2014-06-26,11,1,Complete,1
 HGX059-01-A,218,11-17 Year,Jo,child_survey,06/26/2014,11-17 Year,2024-02-01T00:00:00Z,2026-05-21T00:00:00Z,TRUE,2026-03-06,2014-06-26,11,1,Complete,1
 HGX059-01-A,218,11-17 Year,Jo,ECHO 2 Re-Consent,06/26/2014,11-17 Year,2024-02-01T00:00:00Z,2026-05-21T00:00:00Z,TRUE,2026-03-06,2014-06-26,11,0,,
@@ -1835,7 +1835,7 @@ HHX837-01-A,383,3-5 Year,Nicole,ECHO 2 Re-Consent,03/27/2023,3-5 Year,,2025-11-1
 HHX837-01-A,383,3-5 Year,Nicole,ECHO 2 v3.01 Re-Consent,03/27/2023,3-5 Year,,2025-11-10T00:00:00Z,TRUE,2026-05-19,2023-03-27,3,0,,
 HHX837-01-A,383,3-5 Year,Nicole,ipa_scheduled,03/27/2023,3-5 Year,,2025-11-10T00:00:00Z,TRUE,2026-05-19,2023-03-27,3,1,Incomplete,0
 HJC087-01-A,657,11-17 Year,Jo,caregiver_survey,12/28/2009,11-17 Year,,2024-07-15T00:00:00Z,TRUE,2026-12-07,2009-12-28,16,1,Complete,1
-HJC087-01-A,657,11-17 Year,Jo,child_survey,12/28/2009,11-17 Year,,2024-07-15T00:00:00Z,TRUE,2026-12-07,2009-12-28,16,1,Incomplete,0
+HJC087-01-A,657,11-17 Year,Jo,child_survey,12/28/2009,11-17 Year,,2024-07-15T00:00:00Z,TRUE,2026-12-07,2009-12-28,16,1,Complete,1
 HJC087-01-A,657,11-17 Year,Jo,ECHO 2 Re-Consent,12/28/2009,11-17 Year,,2024-07-15T00:00:00Z,TRUE,2026-12-07,2009-12-28,16,0,,
 HJC087-01-A,657,11-17 Year,Jo,ECHO 2 v3.01 Re-Consent,12/28/2009,11-17 Year,,2024-07-15T00:00:00Z,TRUE,2026-12-07,2009-12-28,16,0,,
 HJC087-01-A,657,11-17 Year,Jo,ipa_scheduled,12/28/2009,11-17 Year,,2024-07-15T00:00:00Z,TRUE,2026-12-07,2009-12-28,16,1,Incomplete,0
@@ -1860,7 +1860,7 @@ HKC783-01-A,789,Potential Participants,Nicole,ECHO 2 Re-Consent,,,,,,,,,0,,
 HKC783-01-A,789,Potential Participants,Nicole,ECHO 2 v3.01 Re-Consent,,,,,,,,,0,,
 HKC783-01-A,789,Potential Participants,Nicole,ipa_scheduled,,,,,,,,,0,,
 HKF151-01-A,525,11-17 Year,Jo,caregiver_survey,05/12/2011,11-17 Year,2024-04-05T00:00:00Z,2025-02-25T00:00:00Z,TRUE,2026-04-28,2011-05-12,14,1,Complete,1
-HKF151-01-A,525,11-17 Year,Jo,child_survey,05/12/2011,11-17 Year,2024-04-05T00:00:00Z,2025-02-25T00:00:00Z,TRUE,2026-04-28,2011-05-12,14,1,Incomplete,0
+HKF151-01-A,525,11-17 Year,Jo,child_survey,05/12/2011,11-17 Year,2024-04-05T00:00:00Z,2025-02-25T00:00:00Z,TRUE,2026-04-28,2011-05-12,14,1,Complete,1
 HKF151-01-A,525,11-17 Year,Jo,ECHO 2 Re-Consent,05/12/2011,11-17 Year,2024-04-05T00:00:00Z,2025-02-25T00:00:00Z,TRUE,2026-04-28,2011-05-12,14,0,,
 HKF151-01-A,525,11-17 Year,Jo,ECHO 2 v3.01 Re-Consent,05/12/2011,11-17 Year,2024-04-05T00:00:00Z,2025-02-25T00:00:00Z,TRUE,2026-04-28,2011-05-12,14,0,,
 HKF151-01-A,525,11-17 Year,Jo,ipa_scheduled,05/12/2011,11-17 Year,2024-04-05T00:00:00Z,2025-02-25T00:00:00Z,TRUE,2026-04-28,2011-05-12,14,1,Complete,1
@@ -1939,11 +1939,11 @@ HRF525-01-A,921,11-17 Year,Jo,child_survey,01/09/2013,11-17 Year,,2024-10-17T00:
 HRF525-01-A,921,11-17 Year,Jo,ECHO 2 Re-Consent,01/09/2013,11-17 Year,,2024-10-17T00:00:00Z,TRUE,2026-06-23,2013-01-09,13,0,,
 HRF525-01-A,921,11-17 Year,Jo,ECHO 2 v3.01 Re-Consent,01/09/2013,11-17 Year,,2024-10-17T00:00:00Z,TRUE,2026-06-23,2013-01-09,13,0,,
 HRF525-01-A,921,11-17 Year,Jo,ipa_scheduled,01/09/2013,11-17 Year,,2024-10-17T00:00:00Z,TRUE,2026-06-23,2013-01-09,13,1,Complete,1
-HRL028-01-A,153,6-10 Year,Toye,caregiver_survey,07/24/2019,6-10 Year,,2024-08-19T00:00:00Z,FALSE,,2019-07-24,,1,Incomplete,0
-HRL028-01-A,153,6-10 Year,Toye,child_survey,07/24/2019,6-10 Year,,2024-08-19T00:00:00Z,FALSE,,2019-07-24,,0,Incomplete,0
-HRL028-01-A,153,6-10 Year,Toye,ECHO 2 Re-Consent,07/24/2019,6-10 Year,,2024-08-19T00:00:00Z,FALSE,,2019-07-24,,0,,
-HRL028-01-A,153,6-10 Year,Toye,ECHO 2 v3.01 Re-Consent,07/24/2019,6-10 Year,,2024-08-19T00:00:00Z,FALSE,,2019-07-24,,0,,
-HRL028-01-A,153,6-10 Year,Toye,ipa_scheduled,07/24/2019,6-10 Year,,2024-08-19T00:00:00Z,FALSE,,2019-07-24,,1,Incomplete,0
+HRL028-01-A,153,6-10 Year,Toye,caregiver_survey,07/24/2019,6-10 Year,,2024-08-19T00:00:00Z,TRUE,2026-12-11,2019-07-24,7,1,Complete,1
+HRL028-01-A,153,6-10 Year,Toye,child_survey,07/24/2019,6-10 Year,,2024-08-19T00:00:00Z,TRUE,2026-12-11,2019-07-24,7,0,Ineligible,1
+HRL028-01-A,153,6-10 Year,Toye,ECHO 2 Re-Consent,07/24/2019,6-10 Year,,2024-08-19T00:00:00Z,TRUE,2026-12-11,2019-07-24,7,0,,
+HRL028-01-A,153,6-10 Year,Toye,ECHO 2 v3.01 Re-Consent,07/24/2019,6-10 Year,,2024-08-19T00:00:00Z,TRUE,2026-12-11,2019-07-24,7,0,,
+HRL028-01-A,153,6-10 Year,Toye,ipa_scheduled,07/24/2019,6-10 Year,,2024-08-19T00:00:00Z,TRUE,2026-12-11,2019-07-24,7,1,Incomplete,0
 HRV745-01-A,581,6-10 Year,Toye,caregiver_survey,10/13/2018,6-10 Year,2024-04-24T00:00:00Z,2026-10-05T00:00:00Z,TRUE,2026-10-25,2018-10-13,8,1,Complete,1
 HRV745-01-A,581,6-10 Year,Toye,child_survey,10/13/2018,6-10 Year,2024-04-24T00:00:00Z,2026-10-05T00:00:00Z,TRUE,2026-10-25,2018-10-13,8,1,Complete,1
 HRV745-01-A,581,6-10 Year,Toye,ECHO 2 Re-Consent,10/13/2018,6-10 Year,2024-04-24T00:00:00Z,2026-10-05T00:00:00Z,TRUE,2026-10-25,2018-10-13,8,0,,
@@ -2034,11 +2034,11 @@ HYF628-01-A,284,3-5 Year,Nicole,child_survey,02/23/2023,3-5 Year,,2024-05-09T00:
 HYF628-01-A,284,3-5 Year,Nicole,ECHO 2 Re-Consent,02/23/2023,3-5 Year,,2024-05-09T00:00:00Z,TRUE,2026-12-08,2023-02-23,3,0,,
 HYF628-01-A,284,3-5 Year,Nicole,ECHO 2 v3.01 Re-Consent,02/23/2023,3-5 Year,,2024-05-09T00:00:00Z,TRUE,2026-12-08,2023-02-23,3,0,,
 HYF628-01-A,284,3-5 Year,Nicole,ipa_scheduled,02/23/2023,3-5 Year,,2024-05-09T00:00:00Z,TRUE,2026-12-08,2023-02-23,3,1,Complete,1
-HYH412-01-A,153,Potential Participants,Nicole,caregiver_survey,02/22/2022,Potential Participants,,,,,2022-02-22,,1,,
-HYH412-01-A,153,Potential Participants,Nicole,child_survey,02/22/2022,Potential Participants,,,,,2022-02-22,,0,,
-HYH412-01-A,153,Potential Participants,Nicole,ECHO 2 Re-Consent,02/22/2022,Potential Participants,,,,,2022-02-22,,1,,
-HYH412-01-A,153,Potential Participants,Nicole,ECHO 2 v3.01 Re-Consent,02/22/2022,Potential Participants,,,,,2022-02-22,,0,,
-HYH412-01-A,153,Potential Participants,Nicole,ipa_scheduled,02/22/2022,Potential Participants,,,,,2022-02-22,,1,,
+HYH412-01-A,153,Potential Participants,Nicole,caregiver_survey,02/22/2022,3-5 Year,,2026-12-09T00:00:00Z,TRUE,2026-12-14,2022-02-22,4,1,Complete,1
+HYH412-01-A,153,Potential Participants,Nicole,child_survey,02/22/2022,3-5 Year,,2026-12-09T00:00:00Z,TRUE,2026-12-14,2022-02-22,4,0,,
+HYH412-01-A,153,Potential Participants,Nicole,ECHO 2 Re-Consent,02/22/2022,3-5 Year,,2026-12-09T00:00:00Z,TRUE,2026-12-14,2022-02-22,4,1,Complete,1
+HYH412-01-A,153,Potential Participants,Nicole,ECHO 2 v3.01 Re-Consent,02/22/2022,3-5 Year,,2026-12-09T00:00:00Z,TRUE,2026-12-14,2022-02-22,4,0,,
+HYH412-01-A,153,Potential Participants,Nicole,ipa_scheduled,02/22/2022,3-5 Year,,2026-12-09T00:00:00Z,TRUE,2026-12-14,2022-02-22,4,1,Incomplete,0
 HYN340-01-A,251,3-5 Year,Nicole,caregiver_survey,01/06/2022,3-5 Year,2024-04-09T00:00:00Z,,FALSE,,2022-01-06,,1,Incomplete,0
 HYN340-01-A,251,3-5 Year,Nicole,child_survey,01/06/2022,3-5 Year,2024-04-09T00:00:00Z,,FALSE,,2022-01-06,,0,,
 HYN340-01-A,251,3-5 Year,Nicole,ECHO 2 Re-Consent,01/06/2022,3-5 Year,2024-04-09T00:00:00Z,,FALSE,,2022-01-06,,0,,
@@ -2064,11 +2064,11 @@ HZD623-01-A,186,11-17 Year,Jo,child_survey,01/21/2010,11-17 Year,,2024-09-16T00:
 HZD623-01-A,186,11-17 Year,Jo,ECHO 2 Re-Consent,01/21/2010,11-17 Year,,2024-09-16T00:00:00Z,TRUE,2026-09-17,2010-01-21,16,0,,
 HZD623-01-A,186,11-17 Year,Jo,ECHO 2 v3.01 Re-Consent,01/21/2010,11-17 Year,,2024-09-16T00:00:00Z,TRUE,2026-09-17,2010-01-21,16,0,,
 HZD623-01-A,186,11-17 Year,Jo,ipa_scheduled,01/21/2010,11-17 Year,,2024-09-16T00:00:00Z,TRUE,2026-09-17,2010-01-21,16,1,Incomplete,0
-HZK356-01-A,416,6-10 Year,Toye,caregiver_survey,03/08/2017,6-10 Year,2024-02-27T00:00:00Z,,FALSE,,2017-03-08,,1,Incomplete,0
-HZK356-01-A,416,6-10 Year,Toye,child_survey,03/08/2017,6-10 Year,2024-02-27T00:00:00Z,,FALSE,,2017-03-08,,0,Incomplete,0
-HZK356-01-A,416,6-10 Year,Toye,ECHO 2 Re-Consent,03/08/2017,6-10 Year,2024-02-27T00:00:00Z,,FALSE,,2017-03-08,,0,,
-HZK356-01-A,416,6-10 Year,Toye,ECHO 2 v3.01 Re-Consent,03/08/2017,6-10 Year,2024-02-27T00:00:00Z,,FALSE,,2017-03-08,,1,Incomplete,0
-HZK356-01-A,416,6-10 Year,Toye,ipa_scheduled,03/08/2017,6-10 Year,2024-02-27T00:00:00Z,,FALSE,,2017-03-08,,1,Incomplete,0
+HZK356-01-A,416,6-10 Year,Toye,caregiver_survey,03/08/2017,6-10 Year,2024-02-27T00:00:00Z,,TRUE,2026-12-14,2017-03-08,9,1,Complete,1
+HZK356-01-A,416,6-10 Year,Toye,child_survey,03/08/2017,6-10 Year,2024-02-27T00:00:00Z,,TRUE,2026-12-14,2017-03-08,9,1,Incomplete,0
+HZK356-01-A,416,6-10 Year,Toye,ECHO 2 Re-Consent,03/08/2017,6-10 Year,2024-02-27T00:00:00Z,,TRUE,2026-12-14,2017-03-08,9,0,,
+HZK356-01-A,416,6-10 Year,Toye,ECHO 2 v3.01 Re-Consent,03/08/2017,6-10 Year,2024-02-27T00:00:00Z,,TRUE,2026-12-14,2017-03-08,9,1,Incomplete,0
+HZK356-01-A,416,6-10 Year,Toye,ipa_scheduled,03/08/2017,6-10 Year,2024-02-27T00:00:00Z,,TRUE,2026-12-14,2017-03-08,9,1,Incomplete,0
 HZM174-01-A,416,Potential Participants,Nicole,caregiver_survey,08/13/2022,Potential Participants,,,,,2022-08-13,,1,,
 HZM174-01-A,416,Potential Participants,Nicole,child_survey,08/13/2022,Potential Participants,,,,,2022-08-13,,0,,
 HZM174-01-A,416,Potential Participants,Nicole,ECHO 2 Re-Consent,08/13/2022,Potential Participants,,,,,2022-08-13,,1,,
@@ -2124,16 +2124,16 @@ JFS363-01-N,462,3-5 Year,Nicole,child_survey,12/25/2021,3-5 Year,2024-02-28T00:0
 JFS363-01-N,462,3-5 Year,Nicole,ECHO 2 Re-Consent,12/25/2021,3-5 Year,2024-02-28T00:00:00Z,2025-04-30T00:00:00Z,FALSE,,2021-12-25,,0,,
 JFS363-01-N,462,3-5 Year,Nicole,ECHO 2 v3.01 Re-Consent,12/25/2021,3-5 Year,2024-02-28T00:00:00Z,2025-04-30T00:00:00Z,FALSE,,2021-12-25,,0,,
 JFS363-01-N,462,3-5 Year,Nicole,ipa_scheduled,12/25/2021,3-5 Year,2024-02-28T00:00:00Z,2025-04-30T00:00:00Z,FALSE,,2021-12-25,,1,Incomplete,0
-JGN520-01-A,723,6-10 Year,Toye,caregiver_survey,06/21/2019,6-10 Year,2024-01-23T00:00:00Z,2025-02-04T00:00:00Z,FALSE,,2019-06-21,,1,Incomplete,0
-JGN520-01-A,723,6-10 Year,Toye,child_survey,06/21/2019,6-10 Year,2024-01-23T00:00:00Z,2025-02-04T00:00:00Z,FALSE,,2019-06-21,,0,Incomplete,0
-JGN520-01-A,723,6-10 Year,Toye,ECHO 2 Re-Consent,06/21/2019,6-10 Year,2024-01-23T00:00:00Z,2025-02-04T00:00:00Z,FALSE,,2019-06-21,,0,,
-JGN520-01-A,723,6-10 Year,Toye,ECHO 2 v3.01 Re-Consent,06/21/2019,6-10 Year,2024-01-23T00:00:00Z,2025-02-04T00:00:00Z,FALSE,,2019-06-21,,0,,
-JGN520-01-A,723,6-10 Year,Toye,ipa_scheduled,06/21/2019,6-10 Year,2024-01-23T00:00:00Z,2025-02-04T00:00:00Z,FALSE,,2019-06-21,,1,Incomplete,0
-JHR422-01-A,921,6-10 Year,Amy,caregiver_survey,01/12/2019,6-10 Year,,2025-05-12T00:00:00Z,FALSE,,2019-01-12,,1,Incomplete,0
-JHR422-01-A,921,6-10 Year,Amy,child_survey,01/12/2019,6-10 Year,,2025-05-12T00:00:00Z,FALSE,,2019-01-12,,0,Incomplete,0
-JHR422-01-A,921,6-10 Year,Amy,ECHO 2 Re-Consent,01/12/2019,6-10 Year,,2025-05-12T00:00:00Z,FALSE,,2019-01-12,,0,,
-JHR422-01-A,921,6-10 Year,Amy,ECHO 2 v3.01 Re-Consent,01/12/2019,6-10 Year,,2025-05-12T00:00:00Z,FALSE,,2019-01-12,,0,,
-JHR422-01-A,921,6-10 Year,Amy,ipa_scheduled,01/12/2019,6-10 Year,,2025-05-12T00:00:00Z,FALSE,,2019-01-12,,1,Incomplete,0
+JGN520-01-A,723,6-10 Year,Toye,caregiver_survey,06/21/2019,6-10 Year,2024-01-23T00:00:00Z,2025-02-04T00:00:00Z,TRUE,2026-12-11,2019-06-21,7,1,Complete,1
+JGN520-01-A,723,6-10 Year,Toye,child_survey,06/21/2019,6-10 Year,2024-01-23T00:00:00Z,2025-02-04T00:00:00Z,TRUE,2026-12-11,2019-06-21,7,0,Ineligible,1
+JGN520-01-A,723,6-10 Year,Toye,ECHO 2 Re-Consent,06/21/2019,6-10 Year,2024-01-23T00:00:00Z,2025-02-04T00:00:00Z,TRUE,2026-12-11,2019-06-21,7,0,,
+JGN520-01-A,723,6-10 Year,Toye,ECHO 2 v3.01 Re-Consent,06/21/2019,6-10 Year,2024-01-23T00:00:00Z,2025-02-04T00:00:00Z,TRUE,2026-12-11,2019-06-21,7,0,,
+JGN520-01-A,723,6-10 Year,Toye,ipa_scheduled,06/21/2019,6-10 Year,2024-01-23T00:00:00Z,2025-02-04T00:00:00Z,TRUE,2026-12-11,2019-06-21,7,1,Incomplete,0
+JHR422-01-A,921,6-10 Year,Amy,caregiver_survey,01/12/2019,Withdrawn,,2025-05-12T00:00:00Z,,,2019-01-12,,0,,
+JHR422-01-A,921,6-10 Year,Amy,child_survey,01/12/2019,Withdrawn,,2025-05-12T00:00:00Z,,,2019-01-12,,0,,
+JHR422-01-A,921,6-10 Year,Amy,ECHO 2 Re-Consent,01/12/2019,Withdrawn,,2025-05-12T00:00:00Z,,,2019-01-12,,0,,
+JHR422-01-A,921,6-10 Year,Amy,ECHO 2 v3.01 Re-Consent,01/12/2019,Withdrawn,,2025-05-12T00:00:00Z,,,2019-01-12,,0,,
+JHR422-01-A,921,6-10 Year,Amy,ipa_scheduled,01/12/2019,Withdrawn,,2025-05-12T00:00:00Z,,,2019-01-12,,0,,
 JHV440-01-A,153,3-5 Year,Nicole,caregiver_survey,03/01/2022,3-5 Year,2024-04-09T00:00:00Z,2024-09-01T00:00:00Z,FALSE,,2022-03-01,,1,Incomplete,0
 JHV440-01-A,153,3-5 Year,Nicole,child_survey,03/01/2022,3-5 Year,2024-04-09T00:00:00Z,2024-09-01T00:00:00Z,FALSE,,2022-03-01,,0,,
 JHV440-01-A,153,3-5 Year,Nicole,ECHO 2 Re-Consent,03/01/2022,3-5 Year,2024-04-09T00:00:00Z,2024-09-01T00:00:00Z,FALSE,,2022-03-01,,0,,
@@ -2274,11 +2274,11 @@ JNN395-01-A,284,Potential Participants,Jo,child_survey,10/18/2010,Potential Part
 JNN395-01-A,284,Potential Participants,Jo,ECHO 2 Re-Consent,10/18/2010,Potential Participants,,,,,2010-10-18,,1,,
 JNN395-01-A,284,Potential Participants,Jo,ECHO 2 v3.01 Re-Consent,10/18/2010,Potential Participants,,,,,2010-10-18,,0,,
 JNN395-01-A,284,Potential Participants,Jo,ipa_scheduled,10/18/2010,Potential Participants,,,,,2010-10-18,,1,,
-JNT771-01-A,416,11-17 Year,Jo,caregiver_survey,02/08/2013,11-17 Year,,2026-05-26T00:00:00Z,TRUE,2026-04-28,2013-02-08,13,1,Complete,1
-JNT771-01-A,416,11-17 Year,Jo,child_survey,02/08/2013,11-17 Year,,2026-05-26T00:00:00Z,TRUE,2026-04-28,2013-02-08,13,1,Complete,1
-JNT771-01-A,416,11-17 Year,Jo,ECHO 2 Re-Consent,02/08/2013,11-17 Year,,2026-05-26T00:00:00Z,TRUE,2026-04-28,2013-02-08,13,1,Complete,1
-JNT771-01-A,416,11-17 Year,Jo,ECHO 2 v3.01 Re-Consent,02/08/2013,11-17 Year,,2026-05-26T00:00:00Z,TRUE,2026-04-28,2013-02-08,13,0,,
-JNT771-01-A,416,11-17 Year,Jo,ipa_scheduled,02/08/2013,11-17 Year,,2026-05-26T00:00:00Z,TRUE,2026-04-28,2013-02-08,13,1,Complete,1
+JNT771-01-A,416,11-17 Year,Jo,caregiver_survey,02/08/2013,11-17 Year,,2025-04-23T00:00:00Z,TRUE,2026-04-28,2013-02-08,13,1,Complete,1
+JNT771-01-A,416,11-17 Year,Jo,child_survey,02/08/2013,11-17 Year,,2025-04-23T00:00:00Z,TRUE,2026-04-28,2013-02-08,13,1,Complete,1
+JNT771-01-A,416,11-17 Year,Jo,ECHO 2 Re-Consent,02/08/2013,11-17 Year,,2025-04-23T00:00:00Z,TRUE,2026-04-28,2013-02-08,13,0,,
+JNT771-01-A,416,11-17 Year,Jo,ECHO 2 v3.01 Re-Consent,02/08/2013,11-17 Year,,2025-04-23T00:00:00Z,TRUE,2026-04-28,2013-02-08,13,0,,
+JNT771-01-A,416,11-17 Year,Jo,ipa_scheduled,02/08/2013,11-17 Year,,2025-04-23T00:00:00Z,TRUE,2026-04-28,2013-02-08,13,1,Complete,1
 JPX531-01-A,416,3-5 Year,Nicole,caregiver_survey,11/10/2022,Potential Participants,,,,,2022-11-10,,1,,
 JPX531-01-A,416,3-5 Year,Nicole,child_survey,11/10/2022,Potential Participants,,,,,2022-11-10,,0,,
 JPX531-01-A,416,3-5 Year,Nicole,ECHO 2 Re-Consent,11/10/2022,Potential Participants,,,,,2022-11-10,,1,,
@@ -2554,11 +2554,11 @@ KFK411-01-A,591,Potential Participants,Amy,child_survey,04/06/2019,Potential Par
 KFK411-01-A,591,Potential Participants,Amy,ECHO 2 Re-Consent,04/06/2019,Potential Participants,,,,,2019-04-06,,1,,
 KFK411-01-A,591,Potential Participants,Amy,ECHO 2 v3.01 Re-Consent,04/06/2019,Potential Participants,,,,,2019-04-06,,0,,
 KFK411-01-A,591,Potential Participants,Amy,ipa_scheduled,04/06/2019,Potential Participants,,,,,2019-04-06,,1,,
-KFM128-01-A,822,6-10 Year,Toye,caregiver_survey,10/25/2019,6-10 Year,2024-02-01T00:00:00Z,2026-12-04T00:00:00Z,FALSE,,2019-10-25,,1,Incomplete,0
-KFM128-01-A,822,6-10 Year,Toye,child_survey,10/25/2019,6-10 Year,2024-02-01T00:00:00Z,2026-12-04T00:00:00Z,FALSE,,2019-10-25,,0,Incomplete,0
-KFM128-01-A,822,6-10 Year,Toye,ECHO 2 Re-Consent,10/25/2019,6-10 Year,2024-02-01T00:00:00Z,2026-12-04T00:00:00Z,FALSE,,2019-10-25,,0,,
-KFM128-01-A,822,6-10 Year,Toye,ECHO 2 v3.01 Re-Consent,10/25/2019,6-10 Year,2024-02-01T00:00:00Z,2026-12-04T00:00:00Z,FALSE,,2019-10-25,,1,Complete,1
-KFM128-01-A,822,6-10 Year,Toye,ipa_scheduled,10/25/2019,6-10 Year,2024-02-01T00:00:00Z,2026-12-04T00:00:00Z,FALSE,,2019-10-25,,1,Complete,1
+KFM128-01-A,822,6-10 Year,Toye,caregiver_survey,10/25/2019,6-10 Year,2024-02-01T00:00:00Z,2026-12-04T00:00:00Z,TRUE,2026-12-14,2019-10-25,7,1,Complete,1
+KFM128-01-A,822,6-10 Year,Toye,child_survey,10/25/2019,6-10 Year,2024-02-01T00:00:00Z,2026-12-04T00:00:00Z,TRUE,2026-12-14,2019-10-25,7,0,Ineligible,1
+KFM128-01-A,822,6-10 Year,Toye,ECHO 2 Re-Consent,10/25/2019,6-10 Year,2024-02-01T00:00:00Z,2026-12-04T00:00:00Z,TRUE,2026-12-14,2019-10-25,7,0,,
+KFM128-01-A,822,6-10 Year,Toye,ECHO 2 v3.01 Re-Consent,10/25/2019,6-10 Year,2024-02-01T00:00:00Z,2026-12-04T00:00:00Z,TRUE,2026-12-14,2019-10-25,7,1,Complete,1
+KFM128-01-A,822,6-10 Year,Toye,ipa_scheduled,10/25/2019,6-10 Year,2024-02-01T00:00:00Z,2026-12-04T00:00:00Z,TRUE,2026-12-14,2019-10-25,7,1,Complete,1
 KFQ955-01-A,218,6-10 Year,Amy,caregiver_survey,02/28/2019,6-10 Year,,2024-05-31T00:00:00Z,TRUE,2026-07-17,2019-02-28,7,1,Complete,1
 KFQ955-01-A,218,6-10 Year,Amy,child_survey,02/28/2019,6-10 Year,,2024-05-31T00:00:00Z,TRUE,2026-07-17,2019-02-28,7,0,Ineligible,1
 KFQ955-01-A,218,6-10 Year,Amy,ECHO 2 Re-Consent,02/28/2019,6-10 Year,,2024-05-31T00:00:00Z,TRUE,2026-07-17,2019-02-28,7,0,,
@@ -2574,11 +2574,11 @@ KFZ064-02-A,251,11-17 Year,Jo,child_survey,05/09/2010,11-17 Year,,2024-05-29T00:
 KFZ064-02-A,251,11-17 Year,Jo,ECHO 2 Re-Consent,05/09/2010,11-17 Year,,2024-05-29T00:00:00Z,TRUE,2026-05-20,2010-05-09,16,0,,
 KFZ064-02-A,251,11-17 Year,Jo,ECHO 2 v3.01 Re-Consent,05/09/2010,11-17 Year,,2024-05-29T00:00:00Z,TRUE,2026-05-20,2010-05-09,16,0,,
 KFZ064-02-A,251,11-17 Year,Jo,ipa_scheduled,05/09/2010,11-17 Year,,2024-05-29T00:00:00Z,TRUE,2026-05-20,2010-05-09,16,1,Incomplete,0
-KGJ856-01-A,120,Potential Participants,Toye,caregiver_survey,08/02/2019,6-10 Year,,,FALSE,,2019-08-02,,1,Incomplete,0
-KGJ856-01-A,120,Potential Participants,Toye,child_survey,08/02/2019,6-10 Year,,,FALSE,,2019-08-02,,0,Incomplete,0
-KGJ856-01-A,120,Potential Participants,Toye,ECHO 2 Re-Consent,08/02/2019,6-10 Year,,,FALSE,,2019-08-02,,0,,
-KGJ856-01-A,120,Potential Participants,Toye,ECHO 2 v3.01 Re-Consent,08/02/2019,6-10 Year,,,FALSE,,2019-08-02,,0,,
-KGJ856-01-A,120,Potential Participants,Toye,ipa_scheduled,08/02/2019,6-10 Year,,,FALSE,,2019-08-02,,1,Incomplete,0
+KGJ856-01-A,120,Potential Participants,Toye,caregiver_survey,08/02/2019,6-10 Year,,2026-12-07T00:00:00Z,FALSE,,2019-08-02,,1,Incomplete,0
+KGJ856-01-A,120,Potential Participants,Toye,child_survey,08/02/2019,6-10 Year,,2026-12-07T00:00:00Z,FALSE,,2019-08-02,,0,Incomplete,0
+KGJ856-01-A,120,Potential Participants,Toye,ECHO 2 Re-Consent,08/02/2019,6-10 Year,,2026-12-07T00:00:00Z,FALSE,,2019-08-02,,1,Complete,1
+KGJ856-01-A,120,Potential Participants,Toye,ECHO 2 v3.01 Re-Consent,08/02/2019,6-10 Year,,2026-12-07T00:00:00Z,FALSE,,2019-08-02,,0,,
+KGJ856-01-A,120,Potential Participants,Toye,ipa_scheduled,08/02/2019,6-10 Year,,2026-12-07T00:00:00Z,FALSE,,2019-08-02,,1,Incomplete,0
 KGL651-01-A,855,6-10 Year,Toye,caregiver_survey,10/28/2016,6-10 Year,2024-02-25T00:00:00Z,2025-02-20T00:00:00Z,TRUE,2026-08-21,2016-10-28,9,1,Complete,1
 KGL651-01-A,855,6-10 Year,Toye,child_survey,10/28/2016,6-10 Year,2024-02-25T00:00:00Z,2025-02-20T00:00:00Z,TRUE,2026-08-21,2016-10-28,9,1,Complete,1
 KGL651-01-A,855,6-10 Year,Toye,ECHO 2 Re-Consent,10/28/2016,6-10 Year,2024-02-25T00:00:00Z,2025-02-20T00:00:00Z,TRUE,2026-08-21,2016-10-28,9,0,,
@@ -2664,11 +2664,11 @@ KMT190-01-A,251,6-10 Year,Toye,child_survey,10/16/2018,6-10 Year,2024-07-23T00:0
 KMT190-01-A,251,6-10 Year,Toye,ECHO 2 Re-Consent,10/16/2018,6-10 Year,2024-07-23T00:00:00Z,,FALSE,,2018-10-16,,0,,
 KMT190-01-A,251,6-10 Year,Toye,ECHO 2 v3.01 Re-Consent,10/16/2018,6-10 Year,2024-07-23T00:00:00Z,,FALSE,,2018-10-16,,1,Incomplete,0
 KMT190-01-A,251,6-10 Year,Toye,ipa_scheduled,10/16/2018,6-10 Year,2024-07-23T00:00:00Z,,FALSE,,2018-10-16,,1,Incomplete,0
-KNB361-01-A,690,3-5 Year,Nicole,caregiver_survey,05/06/2023,3-5 Year,,2024-07-09T00:00:00Z,FALSE,,2023-05-06,,1,Incomplete,0
-KNB361-01-A,690,3-5 Year,Nicole,child_survey,05/06/2023,3-5 Year,,2024-07-09T00:00:00Z,FALSE,,2023-05-06,,0,,
-KNB361-01-A,690,3-5 Year,Nicole,ECHO 2 Re-Consent,05/06/2023,3-5 Year,,2024-07-09T00:00:00Z,FALSE,,2023-05-06,,0,,
-KNB361-01-A,690,3-5 Year,Nicole,ECHO 2 v3.01 Re-Consent,05/06/2023,3-5 Year,,2024-07-09T00:00:00Z,FALSE,,2023-05-06,,0,,
-KNB361-01-A,690,3-5 Year,Nicole,ipa_scheduled,05/06/2023,3-5 Year,,2024-07-09T00:00:00Z,FALSE,,2023-05-06,,1,Incomplete,0
+KNB361-01-A,690,3-5 Year,Nicole,caregiver_survey,05/06/2023,3-5 Year,,2024-07-09T00:00:00Z,TRUE,2026-12-09,2023-05-06,3,1,Complete,1
+KNB361-01-A,690,3-5 Year,Nicole,child_survey,05/06/2023,3-5 Year,,2024-07-09T00:00:00Z,TRUE,2026-12-09,2023-05-06,3,0,,
+KNB361-01-A,690,3-5 Year,Nicole,ECHO 2 Re-Consent,05/06/2023,3-5 Year,,2024-07-09T00:00:00Z,TRUE,2026-12-09,2023-05-06,3,0,,
+KNB361-01-A,690,3-5 Year,Nicole,ECHO 2 v3.01 Re-Consent,05/06/2023,3-5 Year,,2024-07-09T00:00:00Z,TRUE,2026-12-09,2023-05-06,3,0,,
+KNB361-01-A,690,3-5 Year,Nicole,ipa_scheduled,05/06/2023,3-5 Year,,2024-07-09T00:00:00Z,TRUE,2026-12-09,2023-05-06,3,1,Incomplete,0
 KNM839-01-A,383,Potential Participants,Nicole,caregiver_survey,,,,,,,,,0,,
 KNM839-01-A,383,Potential Participants,Nicole,child_survey,,,,,,,,,0,,
 KNM839-01-A,383,Potential Participants,Nicole,ECHO 2 Re-Consent,,,,,,,,,0,,
@@ -2789,11 +2789,11 @@ KXM125-01-A,317,Potential Participants,Toye,child_survey,06/28/2016,6-10 Year,,2
 KXM125-01-A,317,Potential Participants,Toye,ECHO 2 Re-Consent,06/28/2016,6-10 Year,,2026-12-03T00:00:00Z,FALSE,,2016-06-28,,1,Complete,1
 KXM125-01-A,317,Potential Participants,Toye,ECHO 2 v3.01 Re-Consent,06/28/2016,6-10 Year,,2026-12-03T00:00:00Z,FALSE,,2016-06-28,,0,,
 KXM125-01-A,317,Potential Participants,Toye,ipa_scheduled,06/28/2016,6-10 Year,,2026-12-03T00:00:00Z,FALSE,,2016-06-28,,1,Incomplete,0
-KXY174-01-A,845,Potential Participants,Jo,caregiver_survey,09/05/2012,Potential Participants,,,,,2012-09-05,,1,,
-KXY174-01-A,845,Potential Participants,Jo,child_survey,09/05/2012,Potential Participants,,,,,2012-09-05,,0,,
-KXY174-01-A,845,Potential Participants,Jo,ECHO 2 Re-Consent,09/05/2012,Potential Participants,,,,,2012-09-05,,1,,
-KXY174-01-A,845,Potential Participants,Jo,ECHO 2 v3.01 Re-Consent,09/05/2012,Potential Participants,,,,,2012-09-05,,0,,
-KXY174-01-A,845,Potential Participants,Jo,ipa_scheduled,09/05/2012,Potential Participants,,,,,2012-09-05,,1,,
+KXY174-01-A,845,Potential Participants,Jo,caregiver_survey,09/05/2012,11-17 Year,,2026-12-10T00:00:00Z,FALSE,,2012-09-05,,1,Incomplete,0
+KXY174-01-A,845,Potential Participants,Jo,child_survey,09/05/2012,11-17 Year,,2026-12-10T00:00:00Z,FALSE,,2012-09-05,,0,Incomplete,0
+KXY174-01-A,845,Potential Participants,Jo,ECHO 2 Re-Consent,09/05/2012,11-17 Year,,2026-12-10T00:00:00Z,FALSE,,2012-09-05,,1,Complete,1
+KXY174-01-A,845,Potential Participants,Jo,ECHO 2 v3.01 Re-Consent,09/05/2012,11-17 Year,,2026-12-10T00:00:00Z,FALSE,,2012-09-05,,0,,
+KXY174-01-A,845,Potential Participants,Jo,ipa_scheduled,09/05/2012,11-17 Year,,2026-12-10T00:00:00Z,FALSE,,2012-09-05,,1,Incomplete,0
 KYC268-01-A,284,6-10 Year,Toye,caregiver_survey,06/25/2018,6-10 Year,,2024-05-15T00:00:00Z,TRUE,2026-09-10,2018-06-25,8,1,Complete,1
 KYC268-01-A,284,6-10 Year,Toye,child_survey,06/25/2018,6-10 Year,,2024-05-15T00:00:00Z,TRUE,2026-09-10,2018-06-25,8,1,Complete,1
 KYC268-01-A,284,6-10 Year,Toye,ECHO 2 Re-Consent,06/25/2018,6-10 Year,,2024-05-15T00:00:00Z,TRUE,2026-09-10,2018-06-25,8,0,,
@@ -2884,11 +2884,11 @@ LHH651-01-A,789,3-5 Year,Nicole,child_survey,03/30/2022,3-5 Year,,2024-11-02T00:
 LHH651-01-A,789,3-5 Year,Nicole,ECHO 2 Re-Consent,03/30/2022,3-5 Year,,2024-11-02T00:00:00Z,TRUE,2026-04-08,2022-03-30,4,0,,
 LHH651-01-A,789,3-5 Year,Nicole,ECHO 2 v3.01 Re-Consent,03/30/2022,3-5 Year,,2024-11-02T00:00:00Z,TRUE,2026-04-08,2022-03-30,4,0,,
 LHH651-01-A,789,3-5 Year,Nicole,ipa_scheduled,03/30/2022,3-5 Year,,2024-11-02T00:00:00Z,TRUE,2026-04-08,2022-03-30,4,1,Incomplete,0
-LHM354-01-A,954,3-5 Year,Nicole,caregiver_survey,06/23/2021,3-5 Year,2024-03-18T00:00:00Z,2025-11-17T00:00:00Z,FALSE,,2021-06-23,,1,Incomplete,0
-LHM354-01-A,954,3-5 Year,Nicole,child_survey,06/23/2021,3-5 Year,2024-03-18T00:00:00Z,2025-11-17T00:00:00Z,FALSE,,2021-06-23,,0,,
-LHM354-01-A,954,3-5 Year,Nicole,ECHO 2 Re-Consent,06/23/2021,3-5 Year,2024-03-18T00:00:00Z,2025-11-17T00:00:00Z,FALSE,,2021-06-23,,0,,
-LHM354-01-A,954,3-5 Year,Nicole,ECHO 2 v3.01 Re-Consent,06/23/2021,3-5 Year,2024-03-18T00:00:00Z,2025-11-17T00:00:00Z,FALSE,,2021-06-23,,0,,
-LHM354-01-A,954,3-5 Year,Nicole,ipa_scheduled,06/23/2021,3-5 Year,2024-03-18T00:00:00Z,2025-11-17T00:00:00Z,FALSE,,2021-06-23,,1,Complete,1
+LHM354-01-A,954,3-5 Year,Nicole,caregiver_survey,06/23/2021,3-5 Year,2024-03-18T00:00:00Z,2025-11-17T00:00:00Z,TRUE,2026-12-14,2021-06-23,5,1,Complete,1
+LHM354-01-A,954,3-5 Year,Nicole,child_survey,06/23/2021,3-5 Year,2024-03-18T00:00:00Z,2025-11-17T00:00:00Z,TRUE,2026-12-14,2021-06-23,5,0,,
+LHM354-01-A,954,3-5 Year,Nicole,ECHO 2 Re-Consent,06/23/2021,3-5 Year,2024-03-18T00:00:00Z,2025-11-17T00:00:00Z,TRUE,2026-12-14,2021-06-23,5,0,,
+LHM354-01-A,954,3-5 Year,Nicole,ECHO 2 v3.01 Re-Consent,06/23/2021,3-5 Year,2024-03-18T00:00:00Z,2025-11-17T00:00:00Z,TRUE,2026-12-14,2021-06-23,5,0,,
+LHM354-01-A,954,3-5 Year,Nicole,ipa_scheduled,06/23/2021,3-5 Year,2024-03-18T00:00:00Z,2025-11-17T00:00:00Z,TRUE,2026-12-14,2021-06-23,5,1,Complete,1
 LHN913-01-A,120,Potential Participants,Toye,caregiver_survey,10/05/2018,Potential Participants,,,,,2018-10-05,,1,,
 LHN913-01-A,120,Potential Participants,Toye,child_survey,10/05/2018,Potential Participants,,,,,2018-10-05,,0,,
 LHN913-01-A,120,Potential Participants,Toye,ECHO 2 Re-Consent,10/05/2018,Potential Participants,,,,,2018-10-05,,1,,
@@ -2919,11 +2919,11 @@ LKX501-01-A,218,11-17 Year,Jo,child_survey,09/14/2009,11-17 Year,,2025-03-19T00:
 LKX501-01-A,218,11-17 Year,Jo,ECHO 2 Re-Consent,09/14/2009,11-17 Year,,2025-03-19T00:00:00Z,TRUE,2026-11-20,2009-09-14,17,0,,
 LKX501-01-A,218,11-17 Year,Jo,ECHO 2 v3.01 Re-Consent,09/14/2009,11-17 Year,,2025-03-19T00:00:00Z,TRUE,2026-11-20,2009-09-14,17,0,,
 LKX501-01-A,218,11-17 Year,Jo,ipa_scheduled,09/14/2009,11-17 Year,,2025-03-19T00:00:00Z,TRUE,2026-11-20,2009-09-14,17,1,Incomplete,0
-LKY181-01-A,383,Potential Participants,Toye,caregiver_survey,10/30/2016,6-10 Year,,,FALSE,,2016-10-30,,1,Incomplete,0
-LKY181-01-A,383,Potential Participants,Toye,child_survey,10/30/2016,6-10 Year,,,FALSE,,2016-10-30,,0,Incomplete,0
-LKY181-01-A,383,Potential Participants,Toye,ECHO 2 Re-Consent,10/30/2016,6-10 Year,,,FALSE,,2016-10-30,,0,,
-LKY181-01-A,383,Potential Participants,Toye,ECHO 2 v3.01 Re-Consent,10/30/2016,6-10 Year,,,FALSE,,2016-10-30,,0,,
-LKY181-01-A,383,Potential Participants,Toye,ipa_scheduled,10/30/2016,6-10 Year,,,FALSE,,2016-10-30,,1,Incomplete,0
+LKY181-01-A,383,Potential Participants,Toye,caregiver_survey,10/30/2016,6-10 Year,,,TRUE,2026-12-09,2016-10-30,10,1,Complete,1
+LKY181-01-A,383,Potential Participants,Toye,child_survey,10/30/2016,6-10 Year,,,TRUE,2026-12-09,2016-10-30,10,1,Complete,1
+LKY181-01-A,383,Potential Participants,Toye,ECHO 2 Re-Consent,10/30/2016,6-10 Year,,,TRUE,2026-12-09,2016-10-30,10,0,,
+LKY181-01-A,383,Potential Participants,Toye,ECHO 2 v3.01 Re-Consent,10/30/2016,6-10 Year,,,TRUE,2026-12-09,2016-10-30,10,0,,
+LKY181-01-A,383,Potential Participants,Toye,ipa_scheduled,10/30/2016,6-10 Year,,,TRUE,2026-12-09,2016-10-30,10,1,Incomplete,0
 LKY497-01-A,713,11-17 Year,Jo,caregiver_survey,06/14/2009,11-17 Year,,2024-10-10T00:00:00Z,TRUE,2026-06-15,2009-06-14,17,1,Complete,1
 LKY497-01-A,713,11-17 Year,Jo,child_survey,06/14/2009,11-17 Year,,2024-10-10T00:00:00Z,TRUE,2026-06-15,2009-06-14,17,1,Complete,1
 LKY497-01-A,713,11-17 Year,Jo,ECHO 2 Re-Consent,06/14/2009,11-17 Year,,2024-10-10T00:00:00Z,TRUE,2026-06-15,2009-06-14,17,0,,
@@ -2934,11 +2934,11 @@ LKZ423-01-A,383,6-10 Year,Toye,child_survey,02/13/2020,6-10 Year,2024-02-14T00:0
 LKZ423-01-A,383,6-10 Year,Toye,ECHO 2 Re-Consent,02/13/2020,6-10 Year,2024-02-14T00:00:00Z,2025-03-24T00:00:00Z,TRUE,2026-03-10,2020-02-13,6,0,,
 LKZ423-01-A,383,6-10 Year,Toye,ECHO 2 v3.01 Re-Consent,02/13/2020,6-10 Year,2024-02-14T00:00:00Z,2025-03-24T00:00:00Z,TRUE,2026-03-10,2020-02-13,6,0,,
 LKZ423-01-A,383,6-10 Year,Toye,ipa_scheduled,02/13/2020,6-10 Year,2024-02-14T00:00:00Z,2025-03-24T00:00:00Z,TRUE,2026-03-10,2020-02-13,6,1,Incomplete,0
-LLB055-01-A,657,Potential Participants,Jo,caregiver_survey,04/24/2009,Potential Participants,,,,,2009-04-24,,1,,
-LLB055-01-A,657,Potential Participants,Jo,child_survey,04/24/2009,Potential Participants,,,,,2009-04-24,,0,,
-LLB055-01-A,657,Potential Participants,Jo,ECHO 2 Re-Consent,04/24/2009,Potential Participants,,,,,2009-04-24,,1,,
-LLB055-01-A,657,Potential Participants,Jo,ECHO 2 v3.01 Re-Consent,04/24/2009,Potential Participants,,,,,2009-04-24,,0,,
-LLB055-01-A,657,Potential Participants,Jo,ipa_scheduled,04/24/2009,Potential Participants,,,,,2009-04-24,,1,,
+LLB055-01-A,657,Potential Participants,Jo,caregiver_survey,04/24/2009,11-17 Year,,2026-12-10T00:00:00Z,FALSE,,2009-04-24,,1,Incomplete,0
+LLB055-01-A,657,Potential Participants,Jo,child_survey,04/24/2009,11-17 Year,,2026-12-10T00:00:00Z,FALSE,,2009-04-24,,0,Incomplete,0
+LLB055-01-A,657,Potential Participants,Jo,ECHO 2 Re-Consent,04/24/2009,11-17 Year,,2026-12-10T00:00:00Z,FALSE,,2009-04-24,,1,Complete,1
+LLB055-01-A,657,Potential Participants,Jo,ECHO 2 v3.01 Re-Consent,04/24/2009,11-17 Year,,2026-12-10T00:00:00Z,FALSE,,2009-04-24,,0,,
+LLB055-01-A,657,Potential Participants,Jo,ipa_scheduled,04/24/2009,11-17 Year,,2026-12-10T00:00:00Z,FALSE,,2009-04-24,,1,Incomplete,0
 LLJ706-01-A,120,11-17 Year,Jo,caregiver_survey,10/31/2009,11-17 Year,,2024-06-27T00:00:00Z,TRUE,2026-08-10,2009-10-31,16,1,Complete,1
 LLJ706-01-A,120,11-17 Year,Jo,child_survey,10/31/2009,11-17 Year,,2024-06-27T00:00:00Z,TRUE,2026-08-10,2009-10-31,16,1,Complete,1
 LLJ706-01-A,120,11-17 Year,Jo,ECHO 2 Re-Consent,10/31/2009,11-17 Year,,2024-06-27T00:00:00Z,TRUE,2026-08-10,2009-10-31,16,0,,
@@ -2979,11 +2979,11 @@ LNP424-01-A,185,3-5 Year,Nicole,child_survey,12/23/2021,3-5 Year,2024-02-08T00:0
 LNP424-01-A,185,3-5 Year,Nicole,ECHO 2 Re-Consent,12/23/2021,3-5 Year,2024-02-08T00:00:00Z,2025-04-18T00:00:00Z,TRUE,2026-03-04,2021-12-23,4,0,,
 LNP424-01-A,185,3-5 Year,Nicole,ECHO 2 v3.01 Re-Consent,12/23/2021,3-5 Year,2024-02-08T00:00:00Z,2025-04-18T00:00:00Z,TRUE,2026-03-04,2021-12-23,4,0,,
 LNP424-01-A,185,3-5 Year,Nicole,ipa_scheduled,12/23/2021,3-5 Year,2024-02-08T00:00:00Z,2025-04-18T00:00:00Z,TRUE,2026-03-04,2021-12-23,4,1,Complete,1
-LNQ977-01-A,647,Potential Participants,Toye,caregiver_survey,07/27/2018,Potential Participants,,,,,2018-07-27,,1,,
-LNQ977-01-A,647,Potential Participants,Toye,child_survey,07/27/2018,Potential Participants,,,,,2018-07-27,,0,,
-LNQ977-01-A,647,Potential Participants,Toye,ECHO 2 Re-Consent,07/27/2018,Potential Participants,,,,,2018-07-27,,1,,
-LNQ977-01-A,647,Potential Participants,Toye,ECHO 2 v3.01 Re-Consent,07/27/2018,Potential Participants,,,,,2018-07-27,,0,,
-LNQ977-01-A,647,Potential Participants,Toye,ipa_scheduled,07/27/2018,Potential Participants,,,,,2018-07-27,,1,,
+LNQ977-01-A,647,Potential Participants,Toye,caregiver_survey,07/27/2018,6-10 Year,,2026-12-08T00:00:00Z,TRUE,2026-12-11,2018-07-27,8,1,Complete,1
+LNQ977-01-A,647,Potential Participants,Toye,child_survey,07/27/2018,6-10 Year,,2026-12-08T00:00:00Z,TRUE,2026-12-11,2018-07-27,8,1,Complete,1
+LNQ977-01-A,647,Potential Participants,Toye,ECHO 2 Re-Consent,07/27/2018,6-10 Year,,2026-12-08T00:00:00Z,TRUE,2026-12-11,2018-07-27,8,1,Complete,1
+LNQ977-01-A,647,Potential Participants,Toye,ECHO 2 v3.01 Re-Consent,07/27/2018,6-10 Year,,2026-12-08T00:00:00Z,TRUE,2026-12-11,2018-07-27,8,0,,
+LNQ977-01-A,647,Potential Participants,Toye,ipa_scheduled,07/27/2018,6-10 Year,,2026-12-08T00:00:00Z,TRUE,2026-12-11,2018-07-27,8,1,Incomplete,0
 LNX755-01-A,680,6-10 Year,Amy,caregiver_survey,05/12/2019,6-10 Year,2024-02-07T00:00:00Z,2025-02-24T00:00:00Z,TRUE,2026-09-14,2019-05-12,7,1,Complete,1
 LNX755-01-A,680,6-10 Year,Amy,child_survey,05/12/2019,6-10 Year,2024-02-07T00:00:00Z,2025-02-24T00:00:00Z,TRUE,2026-09-14,2019-05-12,7,0,Ineligible,1
 LNX755-01-A,680,6-10 Year,Amy,ECHO 2 Re-Consent,05/12/2019,6-10 Year,2024-02-07T00:00:00Z,2025-02-24T00:00:00Z,TRUE,2026-09-14,2019-05-12,7,0,,
@@ -3104,11 +3104,11 @@ LVX258-01-A,878,Potential Participants,Jo,child_survey,05/10/2010,Potential Part
 LVX258-01-A,878,Potential Participants,Jo,ECHO 2 Re-Consent,05/10/2010,Potential Participants,,,,,2010-05-10,,1,,
 LVX258-01-A,878,Potential Participants,Jo,ECHO 2 v3.01 Re-Consent,05/10/2010,Potential Participants,,,,,2010-05-10,,0,,
 LVX258-01-A,878,Potential Participants,Jo,ipa_scheduled,05/10/2010,Potential Participants,,,,,2010-05-10,,1,,
-LWB611-01-A,954,Potential Participants,Amy,caregiver_survey,02/25/2019,Potential Participants,,,,,2019-02-25,,1,,
-LWB611-01-A,954,Potential Participants,Amy,child_survey,02/25/2019,Potential Participants,,,,,2019-02-25,,0,,
-LWB611-01-A,954,Potential Participants,Amy,ECHO 2 Re-Consent,02/25/2019,Potential Participants,,,,,2019-02-25,,1,,
-LWB611-01-A,954,Potential Participants,Amy,ECHO 2 v3.01 Re-Consent,02/25/2019,Potential Participants,,,,,2019-02-25,,0,,
-LWB611-01-A,954,Potential Participants,Amy,ipa_scheduled,02/25/2019,Potential Participants,,,,,2019-02-25,,1,,
+LWB611-01-A,954,Potential Participants,Amy,caregiver_survey,02/25/2019,6-10 Year,,2026-12-11T00:00:00Z,FALSE,,2019-02-25,,1,Incomplete,0
+LWB611-01-A,954,Potential Participants,Amy,child_survey,02/25/2019,6-10 Year,,2026-12-11T00:00:00Z,FALSE,,2019-02-25,,0,Incomplete,0
+LWB611-01-A,954,Potential Participants,Amy,ECHO 2 Re-Consent,02/25/2019,6-10 Year,,2026-12-11T00:00:00Z,FALSE,,2019-02-25,,1,Complete,1
+LWB611-01-A,954,Potential Participants,Amy,ECHO 2 v3.01 Re-Consent,02/25/2019,6-10 Year,,2026-12-11T00:00:00Z,FALSE,,2019-02-25,,0,,
+LWB611-01-A,954,Potential Participants,Amy,ipa_scheduled,02/25/2019,6-10 Year,,2026-12-11T00:00:00Z,FALSE,,2019-02-25,,1,Incomplete,0
 LWH477-01-A,482,11-17 Year,Jo,caregiver_survey,08/09/2011,11-17 Year,,2024-08-06T00:00:00Z,FALSE,,2011-08-09,,1,Incomplete,0
 LWH477-01-A,482,11-17 Year,Jo,child_survey,08/09/2011,11-17 Year,,2024-08-06T00:00:00Z,FALSE,,2011-08-09,,0,Incomplete,0
 LWH477-01-A,482,11-17 Year,Jo,ECHO 2 Re-Consent,08/09/2011,11-17 Year,,2024-08-06T00:00:00Z,FALSE,,2011-08-09,,0,,
@@ -3244,11 +3244,11 @@ MCY712-01-A,152,Potential Participants,Jo,child_survey,05/06/2010,Potential Part
 MCY712-01-A,152,Potential Participants,Jo,ECHO 2 Re-Consent,05/06/2010,Potential Participants,,,,,2010-05-06,,1,,
 MCY712-01-A,152,Potential Participants,Jo,ECHO 2 v3.01 Re-Consent,05/06/2010,Potential Participants,,,,,2010-05-06,,0,,
 MCY712-01-A,152,Potential Participants,Jo,ipa_scheduled,05/06/2010,Potential Participants,,,,,2010-05-06,,1,,
-MDH924-01-A,789,Potential Participants,Toye,caregiver_survey,01/11/2019,Potential Participants,,,,,2019-01-11,,1,,
-MDH924-01-A,789,Potential Participants,Toye,child_survey,01/11/2019,Potential Participants,,,,,2019-01-11,,0,,
-MDH924-01-A,789,Potential Participants,Toye,ECHO 2 Re-Consent,01/11/2019,Potential Participants,,,,,2019-01-11,,1,,
-MDH924-01-A,789,Potential Participants,Toye,ECHO 2 v3.01 Re-Consent,01/11/2019,Potential Participants,,,,,2019-01-11,,0,,
-MDH924-01-A,789,Potential Participants,Toye,ipa_scheduled,01/11/2019,Potential Participants,,,,,2019-01-11,,1,,
+MDH924-01-A,789,Potential Participants,Toye,caregiver_survey,01/11/2019,6-10 Year,,2026-12-09T00:00:00Z,TRUE,2026-12-14,2019-01-11,7,1,Complete,1
+MDH924-01-A,789,Potential Participants,Toye,child_survey,01/11/2019,6-10 Year,,2026-12-09T00:00:00Z,TRUE,2026-12-14,2019-01-11,7,0,Ineligible,1
+MDH924-01-A,789,Potential Participants,Toye,ECHO 2 Re-Consent,01/11/2019,6-10 Year,,2026-12-09T00:00:00Z,TRUE,2026-12-14,2019-01-11,7,1,Complete,1
+MDH924-01-A,789,Potential Participants,Toye,ECHO 2 v3.01 Re-Consent,01/11/2019,6-10 Year,,2026-12-09T00:00:00Z,TRUE,2026-12-14,2019-01-11,7,0,,
+MDH924-01-A,789,Potential Participants,Toye,ipa_scheduled,01/11/2019,6-10 Year,,2026-12-09T00:00:00Z,TRUE,2026-12-14,2019-01-11,7,1,Incomplete,0
 MDJ869-01-A,119,Potential Participants,Toye,caregiver_survey,03/07/2018,Potential Participants,,,,,2018-03-07,,1,,
 MDJ869-01-A,119,Potential Participants,Toye,child_survey,03/07/2018,Potential Participants,,,,,2018-03-07,,0,,
 MDJ869-01-A,119,Potential Participants,Toye,ECHO 2 Re-Consent,03/07/2018,Potential Participants,,,,,2018-03-07,,1,,
@@ -3359,11 +3359,11 @@ MMN084-01-A,185,Potential Participants,Toye,child_survey,,,,,,,,,0,,
 MMN084-01-A,185,Potential Participants,Toye,ECHO 2 Re-Consent,,,,,,,,,0,,
 MMN084-01-A,185,Potential Participants,Toye,ECHO 2 v3.01 Re-Consent,,,,,,,,,0,,
 MMN084-01-A,185,Potential Participants,Toye,ipa_scheduled,,,,,,,,,0,,
-MMN454-01-A,218,6-10 Year,Toye,caregiver_survey,09/05/2019,6-10 Year,,2024-11-05T00:00:00Z,FALSE,,2019-09-05,,1,Incomplete,0
-MMN454-01-A,218,6-10 Year,Toye,child_survey,09/05/2019,6-10 Year,,2024-11-05T00:00:00Z,FALSE,,2019-09-05,,0,Incomplete,0
-MMN454-01-A,218,6-10 Year,Toye,ECHO 2 Re-Consent,09/05/2019,6-10 Year,,2024-11-05T00:00:00Z,FALSE,,2019-09-05,,0,,
-MMN454-01-A,218,6-10 Year,Toye,ECHO 2 v3.01 Re-Consent,09/05/2019,6-10 Year,,2024-11-05T00:00:00Z,FALSE,,2019-09-05,,0,,
-MMN454-01-A,218,6-10 Year,Toye,ipa_scheduled,09/05/2019,6-10 Year,,2024-11-05T00:00:00Z,FALSE,,2019-09-05,,1,Incomplete,0
+MMN454-01-A,218,6-10 Year,Toye,caregiver_survey,09/05/2019,6-10 Year,,2024-11-05T00:00:00Z,TRUE,2026-12-14,2019-09-05,7,1,Complete,1
+MMN454-01-A,218,6-10 Year,Toye,child_survey,09/05/2019,6-10 Year,,2024-11-05T00:00:00Z,TRUE,2026-12-14,2019-09-05,7,0,Ineligible,1
+MMN454-01-A,218,6-10 Year,Toye,ECHO 2 Re-Consent,09/05/2019,6-10 Year,,2024-11-05T00:00:00Z,TRUE,2026-12-14,2019-09-05,7,0,,
+MMN454-01-A,218,6-10 Year,Toye,ECHO 2 v3.01 Re-Consent,09/05/2019,6-10 Year,,2024-11-05T00:00:00Z,TRUE,2026-12-14,2019-09-05,7,0,,
+MMN454-01-A,218,6-10 Year,Toye,ipa_scheduled,09/05/2019,6-10 Year,,2024-11-05T00:00:00Z,TRUE,2026-12-14,2019-09-05,7,1,Incomplete,0
 MMQ065-01-A,251,Potential Participants,Nicole,caregiver_survey,07/27/2022,Potential Participants,,,,,2022-07-27,,1,,
 MMQ065-01-A,251,Potential Participants,Nicole,child_survey,07/27/2022,Potential Participants,,,,,2022-07-27,,0,,
 MMQ065-01-A,251,Potential Participants,Nicole,ECHO 2 Re-Consent,07/27/2022,Potential Participants,,,,,2022-07-27,,1,,
@@ -3399,11 +3399,11 @@ MNT928-01-A,647,Potential Participants,Toye,child_survey,10/10/2018,Potential Pa
 MNT928-01-A,647,Potential Participants,Toye,ECHO 2 Re-Consent,10/10/2018,Potential Participants,,,,,2018-10-10,,1,,
 MNT928-01-A,647,Potential Participants,Toye,ECHO 2 v3.01 Re-Consent,10/10/2018,Potential Participants,,,,,2018-10-10,,0,,
 MNT928-01-A,647,Potential Participants,Toye,ipa_scheduled,10/10/2018,Potential Participants,,,,,2018-10-10,,1,,
-MPB969-01-A,284,Potential Participants,Toye,caregiver_survey,08/15/2019,Potential Participants,,,,,2019-08-15,,1,,
-MPB969-01-A,284,Potential Participants,Toye,child_survey,08/15/2019,Potential Participants,,,,,2019-08-15,,0,,
-MPB969-01-A,284,Potential Participants,Toye,ECHO 2 Re-Consent,08/15/2019,Potential Participants,,,,,2019-08-15,,1,,
-MPB969-01-A,284,Potential Participants,Toye,ECHO 2 v3.01 Re-Consent,08/15/2019,Potential Participants,,,,,2019-08-15,,0,,
-MPB969-01-A,284,Potential Participants,Toye,ipa_scheduled,08/15/2019,Potential Participants,,,,,2019-08-15,,1,,
+MPB969-01-A,284,Potential Participants,Toye,caregiver_survey,08/15/2019,6-10 Year,,2026-12-09T00:00:00Z,FALSE,,2019-08-15,,1,Incomplete,0
+MPB969-01-A,284,Potential Participants,Toye,child_survey,08/15/2019,6-10 Year,,2026-12-09T00:00:00Z,FALSE,,2019-08-15,,0,Incomplete,0
+MPB969-01-A,284,Potential Participants,Toye,ECHO 2 Re-Consent,08/15/2019,6-10 Year,,2026-12-09T00:00:00Z,FALSE,,2019-08-15,,1,Complete,1
+MPB969-01-A,284,Potential Participants,Toye,ECHO 2 v3.01 Re-Consent,08/15/2019,6-10 Year,,2026-12-09T00:00:00Z,FALSE,,2019-08-15,,0,,
+MPB969-01-A,284,Potential Participants,Toye,ipa_scheduled,08/15/2019,6-10 Year,,2026-12-09T00:00:00Z,FALSE,,2019-08-15,,1,Incomplete,0
 MPG530-01-A,921,Potential Participants,Nicole,caregiver_survey,02/01/2022,Potential Participants,,,,,2022-02-01,,1,,
 MPG530-01-A,921,Potential Participants,Nicole,child_survey,02/01/2022,Potential Participants,,,,,2022-02-01,,0,,
 MPG530-01-A,921,Potential Participants,Nicole,ECHO 2 Re-Consent,02/01/2022,Potential Participants,,,,,2022-02-01,,1,,
@@ -3459,11 +3459,11 @@ MQM950-01-A,350,11-17 Year,Jo,child_survey,10/12/2009,11-17 Year,2024-02-22T00:0
 MQM950-01-A,350,11-17 Year,Jo,ECHO 2 Re-Consent,10/12/2009,11-17 Year,2024-02-22T00:00:00Z,2025-02-20T00:00:00Z,TRUE,2026-04-19,2009-10-12,16,0,,
 MQM950-01-A,350,11-17 Year,Jo,ECHO 2 v3.01 Re-Consent,10/12/2009,11-17 Year,2024-02-22T00:00:00Z,2025-02-20T00:00:00Z,TRUE,2026-04-19,2009-10-12,16,0,,
 MQM950-01-A,350,11-17 Year,Jo,ipa_scheduled,10/12/2009,11-17 Year,2024-02-22T00:00:00Z,2025-02-20T00:00:00Z,TRUE,2026-04-19,2009-10-12,16,1,Complete,1
-MRG352-01-A,153,11-17 Year,Jo,caregiver_survey,12/19/2012,11-17 Year,,2026-03-10T00:00:00Z,TRUE,2026-03-10,2012-12-19,13,1,Complete,1
-MRG352-01-A,153,11-17 Year,Jo,child_survey,12/19/2012,11-17 Year,,2026-03-10T00:00:00Z,TRUE,2026-03-10,2012-12-19,13,1,Complete,1
-MRG352-01-A,153,11-17 Year,Jo,ECHO 2 Re-Consent,12/19/2012,11-17 Year,,2026-03-10T00:00:00Z,TRUE,2026-03-10,2012-12-19,13,1,Complete,1
-MRG352-01-A,153,11-17 Year,Jo,ECHO 2 v3.01 Re-Consent,12/19/2012,11-17 Year,,2026-03-10T00:00:00Z,TRUE,2026-03-10,2012-12-19,13,0,,
-MRG352-01-A,153,11-17 Year,Jo,ipa_scheduled,12/19/2012,11-17 Year,,2026-03-10T00:00:00Z,TRUE,2026-03-10,2012-12-19,13,1,Incomplete,0
+MRG352-01-A,153,11-17 Year,Jo,caregiver_survey,12/19/2012,11-17 Year,2024-10-15T00:00:00Z,2026-03-10T00:00:00Z,TRUE,2026-03-10,2012-12-19,13,1,Complete,1
+MRG352-01-A,153,11-17 Year,Jo,child_survey,12/19/2012,11-17 Year,2024-10-15T00:00:00Z,2026-03-10T00:00:00Z,TRUE,2026-03-10,2012-12-19,13,1,Complete,1
+MRG352-01-A,153,11-17 Year,Jo,ECHO 2 Re-Consent,12/19/2012,11-17 Year,2024-10-15T00:00:00Z,2026-03-10T00:00:00Z,TRUE,2026-03-10,2012-12-19,13,0,,
+MRG352-01-A,153,11-17 Year,Jo,ECHO 2 v3.01 Re-Consent,12/19/2012,11-17 Year,2024-10-15T00:00:00Z,2026-03-10T00:00:00Z,TRUE,2026-03-10,2012-12-19,13,1,Complete,1
+MRG352-01-A,153,11-17 Year,Jo,ipa_scheduled,12/19/2012,11-17 Year,2024-10-15T00:00:00Z,2026-03-10T00:00:00Z,TRUE,2026-03-10,2012-12-19,13,1,Incomplete,0
 MRK463-01-A,284,6-10 Year,Amy,caregiver_survey,12/15/2018,6-10 Year,2024-03-20T00:00:00Z,2025-02-05T00:00:00Z,FALSE,,2018-12-15,,1,Incomplete,0
 MRK463-01-A,284,6-10 Year,Amy,child_survey,12/15/2018,6-10 Year,2024-03-20T00:00:00Z,2025-02-05T00:00:00Z,FALSE,,2018-12-15,,0,Incomplete,0
 MRK463-01-A,284,6-10 Year,Amy,ECHO 2 Re-Consent,12/15/2018,6-10 Year,2024-03-20T00:00:00Z,2025-02-05T00:00:00Z,FALSE,,2018-12-15,,0,,
@@ -3479,11 +3479,11 @@ MRX335-01-A,647,6-10 Year,Toye,child_survey,10/23/2017,6-10 Year,2024-02-17T00:0
 MRX335-01-A,647,6-10 Year,Toye,ECHO 2 Re-Consent,10/23/2017,6-10 Year,2024-02-17T00:00:00Z,2025-03-19T00:00:00Z,TRUE,2026-08-14,2017-10-23,8,0,,
 MRX335-01-A,647,6-10 Year,Toye,ECHO 2 v3.01 Re-Consent,10/23/2017,6-10 Year,2024-02-17T00:00:00Z,2025-03-19T00:00:00Z,TRUE,2026-08-14,2017-10-23,8,0,,
 MRX335-01-A,647,6-10 Year,Toye,ipa_scheduled,10/23/2017,6-10 Year,2024-02-17T00:00:00Z,2025-03-19T00:00:00Z,TRUE,2026-08-14,2017-10-23,8,1,Complete,1
-MSG043-01-A,987,Potential Participants,Jo,caregiver_survey,08/27/2009,Potential Participants,,,,,2009-08-27,,1,,
-MSG043-01-A,987,Potential Participants,Jo,child_survey,08/27/2009,Potential Participants,,,,,2009-08-27,,0,,
-MSG043-01-A,987,Potential Participants,Jo,ECHO 2 Re-Consent,08/27/2009,Potential Participants,,,,,2009-08-27,,1,,
-MSG043-01-A,987,Potential Participants,Jo,ECHO 2 v3.01 Re-Consent,08/27/2009,Potential Participants,,,,,2009-08-27,,0,,
-MSG043-01-A,987,Potential Participants,Jo,ipa_scheduled,08/27/2009,Potential Participants,,,,,2009-08-27,,1,,
+MSG043-01-A,987,Potential Participants,Jo,caregiver_survey,08/27/2009,11-17 Year,,2026-12-10T00:00:00Z,FALSE,,2009-08-27,,1,Incomplete,0
+MSG043-01-A,987,Potential Participants,Jo,child_survey,08/27/2009,11-17 Year,,2026-12-10T00:00:00Z,FALSE,,2009-08-27,,0,Incomplete,0
+MSG043-01-A,987,Potential Participants,Jo,ECHO 2 Re-Consent,08/27/2009,11-17 Year,,2026-12-10T00:00:00Z,FALSE,,2009-08-27,,1,Complete,1
+MSG043-01-A,987,Potential Participants,Jo,ECHO 2 v3.01 Re-Consent,08/27/2009,11-17 Year,,2026-12-10T00:00:00Z,FALSE,,2009-08-27,,0,,
+MSG043-01-A,987,Potential Participants,Jo,ipa_scheduled,08/27/2009,11-17 Year,,2026-12-10T00:00:00Z,FALSE,,2009-08-27,,1,Incomplete,0
 MSY822-01-A,746,Potential Participants,Toye,caregiver_survey,,,,,,,,,0,,
 MSY822-01-A,746,Potential Participants,Toye,child_survey,,,,,,,,,0,,
 MSY822-01-A,746,Potential Participants,Toye,ECHO 2 Re-Consent,,,,,,,,,0,,
@@ -3509,11 +3509,11 @@ MWL579-01-A,746,Potential Participants,Amy,child_survey,02/11/2019,Potential Par
 MWL579-01-A,746,Potential Participants,Amy,ECHO 2 Re-Consent,02/11/2019,Potential Participants,,,,,2019-02-11,,1,,
 MWL579-01-A,746,Potential Participants,Amy,ECHO 2 v3.01 Re-Consent,02/11/2019,Potential Participants,,,,,2019-02-11,,0,,
 MWL579-01-A,746,Potential Participants,Amy,ipa_scheduled,02/11/2019,Potential Participants,,,,,2019-02-11,,1,,
-MWS026-01-A,548,11-17 Year,Jo,caregiver_survey,09/26/2011,11-17 Year,,2024-07-24T00:00:00Z,FALSE,,2011-09-26,,1,Incomplete,0
-MWS026-01-A,548,11-17 Year,Jo,child_survey,09/26/2011,11-17 Year,,2024-07-24T00:00:00Z,FALSE,,2011-09-26,,0,Incomplete,0
-MWS026-01-A,548,11-17 Year,Jo,ECHO 2 Re-Consent,09/26/2011,11-17 Year,,2024-07-24T00:00:00Z,FALSE,,2011-09-26,,0,,
-MWS026-01-A,548,11-17 Year,Jo,ECHO 2 v3.01 Re-Consent,09/26/2011,11-17 Year,,2024-07-24T00:00:00Z,FALSE,,2011-09-26,,0,,
-MWS026-01-A,548,11-17 Year,Jo,ipa_scheduled,09/26/2011,11-17 Year,,2024-07-24T00:00:00Z,FALSE,,2011-09-26,,1,Incomplete,0
+MWS026-01-A,548,11-17 Year,Jo,caregiver_survey,09/26/2011,11-17 Year,,2024-07-24T00:00:00Z,TRUE,2026-12-09,2011-09-26,15,1,Complete,1
+MWS026-01-A,548,11-17 Year,Jo,child_survey,09/26/2011,11-17 Year,,2024-07-24T00:00:00Z,TRUE,2026-12-09,2011-09-26,15,1,Complete,1
+MWS026-01-A,548,11-17 Year,Jo,ECHO 2 Re-Consent,09/26/2011,11-17 Year,,2024-07-24T00:00:00Z,TRUE,2026-12-09,2011-09-26,15,0,,
+MWS026-01-A,548,11-17 Year,Jo,ECHO 2 v3.01 Re-Consent,09/26/2011,11-17 Year,,2024-07-24T00:00:00Z,TRUE,2026-12-09,2011-09-26,15,0,,
+MWS026-01-A,548,11-17 Year,Jo,ipa_scheduled,09/26/2011,11-17 Year,,2024-07-24T00:00:00Z,TRUE,2026-12-09,2011-09-26,15,1,Incomplete,0
 MWW431-01-A,680,Potential Participants,Nicole,caregiver_survey,08/01/2021,Potential Participants,,,,,2021-08-01,,1,,
 MWW431-01-A,680,Potential Participants,Nicole,child_survey,08/01/2021,Potential Participants,,,,,2021-08-01,,0,,
 MWW431-01-A,680,Potential Participants,Nicole,ECHO 2 Re-Consent,08/01/2021,Potential Participants,,,,,2021-08-01,,1,,
@@ -3614,16 +3614,16 @@ NCF108-01-A,525,6-10 Year,Amy,child_survey,09/21/2016,6-10 Year,,2024-08-05T00:0
 NCF108-01-A,525,6-10 Year,Amy,ECHO 2 Re-Consent,09/21/2016,6-10 Year,,2024-08-05T00:00:00Z,FALSE,,2016-09-21,,0,,
 NCF108-01-A,525,6-10 Year,Amy,ECHO 2 v3.01 Re-Consent,09/21/2016,6-10 Year,,2024-08-05T00:00:00Z,FALSE,,2016-09-21,,0,,
 NCF108-01-A,525,6-10 Year,Amy,ipa_scheduled,09/21/2016,6-10 Year,,2024-08-05T00:00:00Z,FALSE,,2016-09-21,,1,Incomplete,0
-NCF401-01-M,801,Potential Participants,Amy,caregiver_survey,08/12/2016,Potential Participants,,,,,2016-08-12,,1,,
-NCF401-01-M,801,Potential Participants,Amy,child_survey,08/12/2016,Potential Participants,,,,,2016-08-12,,0,,
-NCF401-01-M,801,Potential Participants,Amy,ECHO 2 Re-Consent,08/12/2016,Potential Participants,,,,,2016-08-12,,1,,
-NCF401-01-M,801,Potential Participants,Amy,ECHO 2 v3.01 Re-Consent,08/12/2016,Potential Participants,,,,,2016-08-12,,0,,
-NCF401-01-M,801,Potential Participants,Amy,ipa_scheduled,08/12/2016,Potential Participants,,,,,2016-08-12,,1,,
-NCF401-01-N,835,Potential Participants,Amy,caregiver_survey,08/12/2016,Potential Participants,,,,,2016-08-12,,1,,
-NCF401-01-N,835,Potential Participants,Amy,child_survey,08/12/2016,Potential Participants,,,,,2016-08-12,,0,,
-NCF401-01-N,835,Potential Participants,Amy,ECHO 2 Re-Consent,08/12/2016,Potential Participants,,,,,2016-08-12,,1,,
-NCF401-01-N,835,Potential Participants,Amy,ECHO 2 v3.01 Re-Consent,08/12/2016,Potential Participants,,,,,2016-08-12,,0,,
-NCF401-01-N,835,Potential Participants,Amy,ipa_scheduled,08/12/2016,Potential Participants,,,,,2016-08-12,,1,,
+NCF401-01-M,801,Potential Participants,Amy,caregiver_survey,08/12/2016,6-10 Year,,2026-12-10T00:00:00Z,FALSE,,2016-08-12,,1,Incomplete,0
+NCF401-01-M,801,Potential Participants,Amy,child_survey,08/12/2016,6-10 Year,,2026-12-10T00:00:00Z,FALSE,,2016-08-12,,0,Incomplete,0
+NCF401-01-M,801,Potential Participants,Amy,ECHO 2 Re-Consent,08/12/2016,6-10 Year,,2026-12-10T00:00:00Z,FALSE,,2016-08-12,,1,Complete,1
+NCF401-01-M,801,Potential Participants,Amy,ECHO 2 v3.01 Re-Consent,08/12/2016,6-10 Year,,2026-12-10T00:00:00Z,FALSE,,2016-08-12,,0,,
+NCF401-01-M,801,Potential Participants,Amy,ipa_scheduled,08/12/2016,6-10 Year,,2026-12-10T00:00:00Z,FALSE,,2016-08-12,,1,Incomplete,0
+NCF401-01-N,835,Potential Participants,Amy,caregiver_survey,08/12/2016,6-10 Year,,2026-12-10T00:00:00Z,FALSE,,2016-08-12,,1,Incomplete,0
+NCF401-01-N,835,Potential Participants,Amy,child_survey,08/12/2016,6-10 Year,,2026-12-10T00:00:00Z,FALSE,,2016-08-12,,0,Incomplete,0
+NCF401-01-N,835,Potential Participants,Amy,ECHO 2 Re-Consent,08/12/2016,6-10 Year,,2026-12-10T00:00:00Z,FALSE,,2016-08-12,,1,Complete,1
+NCF401-01-N,835,Potential Participants,Amy,ECHO 2 v3.01 Re-Consent,08/12/2016,6-10 Year,,2026-12-10T00:00:00Z,FALSE,,2016-08-12,,0,,
+NCF401-01-N,835,Potential Participants,Amy,ipa_scheduled,08/12/2016,6-10 Year,,2026-12-10T00:00:00Z,FALSE,,2016-08-12,,1,Incomplete,0
 NCT880-01-A,218,11-17 Year,Jo,caregiver_survey,08/10/2010,11-17 Year,,2024-09-09T00:00:00Z,FALSE,,2010-08-10,,1,Incomplete,0
 NCT880-01-A,218,11-17 Year,Jo,child_survey,08/10/2010,11-17 Year,,2024-09-09T00:00:00Z,FALSE,,2010-08-10,,0,Incomplete,0
 NCT880-01-A,218,11-17 Year,Jo,ECHO 2 Re-Consent,08/10/2010,11-17 Year,,2024-09-09T00:00:00Z,FALSE,,2010-08-10,,0,,
@@ -3714,11 +3714,11 @@ NJJ317-01-A,954,3-5 Year,Nicole,child_survey,02/28/2022,3-5 Year,2024-04-01T00:0
 NJJ317-01-A,954,3-5 Year,Nicole,ECHO 2 Re-Consent,02/28/2022,3-5 Year,2024-04-01T00:00:00Z,2026-02-24T00:00:00Z,TRUE,2026-02-25,2022-02-28,3,0,,
 NJJ317-01-A,954,3-5 Year,Nicole,ECHO 2 v3.01 Re-Consent,02/28/2022,3-5 Year,2024-04-01T00:00:00Z,2026-02-24T00:00:00Z,TRUE,2026-02-25,2022-02-28,3,1,Complete,1
 NJJ317-01-A,954,3-5 Year,Nicole,ipa_scheduled,02/28/2022,3-5 Year,2024-04-01T00:00:00Z,2026-02-24T00:00:00Z,TRUE,2026-02-25,2022-02-28,3,1,Incomplete,0
-NJS198-01-A,482,3-5 Year,Nicole,caregiver_survey,11/07/2022,3-5 Year,,2026-12-04T00:00:00Z,FALSE,,2022-11-07,,1,Incomplete,0
-NJS198-01-A,482,3-5 Year,Nicole,child_survey,11/07/2022,3-5 Year,,2026-12-04T00:00:00Z,FALSE,,2022-11-07,,0,,
-NJS198-01-A,482,3-5 Year,Nicole,ECHO 2 Re-Consent,11/07/2022,3-5 Year,,2026-12-04T00:00:00Z,FALSE,,2022-11-07,,1,Complete,1
-NJS198-01-A,482,3-5 Year,Nicole,ECHO 2 v3.01 Re-Consent,11/07/2022,3-5 Year,,2026-12-04T00:00:00Z,FALSE,,2022-11-07,,0,,
-NJS198-01-A,482,3-5 Year,Nicole,ipa_scheduled,11/07/2022,3-5 Year,,2026-12-04T00:00:00Z,FALSE,,2022-11-07,,1,Incomplete,0
+NJS198-01-A,482,3-5 Year,Nicole,caregiver_survey,11/07/2022,3-5 Year,,2026-12-04T00:00:00Z,TRUE,2026-12-14,2022-11-07,4,1,Complete,1
+NJS198-01-A,482,3-5 Year,Nicole,child_survey,11/07/2022,3-5 Year,,2026-12-04T00:00:00Z,TRUE,2026-12-14,2022-11-07,4,0,,
+NJS198-01-A,482,3-5 Year,Nicole,ECHO 2 Re-Consent,11/07/2022,3-5 Year,,2026-12-04T00:00:00Z,TRUE,2026-12-14,2022-11-07,4,1,Complete,1
+NJS198-01-A,482,3-5 Year,Nicole,ECHO 2 v3.01 Re-Consent,11/07/2022,3-5 Year,,2026-12-04T00:00:00Z,TRUE,2026-12-14,2022-11-07,4,0,,
+NJS198-01-A,482,3-5 Year,Nicole,ipa_scheduled,11/07/2022,3-5 Year,,2026-12-04T00:00:00Z,TRUE,2026-12-14,2022-11-07,4,1,Incomplete,0
 NJW296-01-A,581,Potential Participants,Nicole,caregiver_survey,02/17/2022,Potential Participants,,,,,2022-02-17,,1,,
 NJW296-01-A,581,Potential Participants,Nicole,child_survey,02/17/2022,Potential Participants,,,,,2022-02-17,,0,,
 NJW296-01-A,581,Potential Participants,Nicole,ECHO 2 Re-Consent,02/17/2022,Potential Participants,,,,,2022-02-17,,1,,
@@ -3749,21 +3749,21 @@ NKX909-01-A,680,Potential Participants,Amy,child_survey,08/15/2016,Potential Par
 NKX909-01-A,680,Potential Participants,Amy,ECHO 2 Re-Consent,08/15/2016,Potential Participants,,,,,2016-08-15,,0,,
 NKX909-01-A,680,Potential Participants,Amy,ECHO 2 v3.01 Re-Consent,08/15/2016,Potential Participants,,,,,2016-08-15,,0,,
 NKX909-01-A,680,Potential Participants,Amy,ipa_scheduled,08/15/2016,Potential Participants,,,,,2016-08-15,,1,,
-NLF384-01-A,120,6-10 Year,Toye,caregiver_survey,10/03/2020,6-10 Year,,2025-11-17T00:00:00Z,FALSE,,2020-10-03,,1,Incomplete,0
-NLF384-01-A,120,6-10 Year,Toye,child_survey,10/03/2020,6-10 Year,,2025-11-17T00:00:00Z,FALSE,,2020-10-03,,0,Incomplete,0
-NLF384-01-A,120,6-10 Year,Toye,ECHO 2 Re-Consent,10/03/2020,6-10 Year,,2025-11-17T00:00:00Z,FALSE,,2020-10-03,,0,,
-NLF384-01-A,120,6-10 Year,Toye,ECHO 2 v3.01 Re-Consent,10/03/2020,6-10 Year,,2025-11-17T00:00:00Z,FALSE,,2020-10-03,,0,,
-NLF384-01-A,120,6-10 Year,Toye,ipa_scheduled,10/03/2020,6-10 Year,,2025-11-17T00:00:00Z,FALSE,,2020-10-03,,1,Incomplete,0
+NLF384-01-A,120,6-10 Year,Toye,caregiver_survey,10/03/2020,6-10 Year,,2025-11-17T00:00:00Z,TRUE,2026-12-12,2020-10-03,6,1,Complete,1
+NLF384-01-A,120,6-10 Year,Toye,child_survey,10/03/2020,6-10 Year,,2025-11-17T00:00:00Z,TRUE,2026-12-12,2020-10-03,6,0,Ineligible,1
+NLF384-01-A,120,6-10 Year,Toye,ECHO 2 Re-Consent,10/03/2020,6-10 Year,,2025-11-17T00:00:00Z,TRUE,2026-12-12,2020-10-03,6,0,,
+NLF384-01-A,120,6-10 Year,Toye,ECHO 2 v3.01 Re-Consent,10/03/2020,6-10 Year,,2025-11-17T00:00:00Z,TRUE,2026-12-12,2020-10-03,6,0,,
+NLF384-01-A,120,6-10 Year,Toye,ipa_scheduled,10/03/2020,6-10 Year,,2025-11-17T00:00:00Z,TRUE,2026-12-12,2020-10-03,6,1,Incomplete,0
 NMF407-01-A,921,11-17 Year,Jo,caregiver_survey,12/28/2013,11-17 Year,,2024-11-12T00:00:00Z,TRUE,2026-03-17,2013-12-28,12,1,Complete,1
 NMF407-01-A,921,11-17 Year,Jo,child_survey,12/28/2013,11-17 Year,,2024-11-12T00:00:00Z,TRUE,2026-03-17,2013-12-28,12,1,Complete,1
 NMF407-01-A,921,11-17 Year,Jo,ECHO 2 Re-Consent,12/28/2013,11-17 Year,,2024-11-12T00:00:00Z,TRUE,2026-03-17,2013-12-28,12,0,,
 NMF407-01-A,921,11-17 Year,Jo,ECHO 2 v3.01 Re-Consent,12/28/2013,11-17 Year,,2024-11-12T00:00:00Z,TRUE,2026-03-17,2013-12-28,12,0,,
 NMF407-01-A,921,11-17 Year,Jo,ipa_scheduled,12/28/2013,11-17 Year,,2024-11-12T00:00:00Z,TRUE,2026-03-17,2013-12-28,12,1,Complete,1
-NMK742-01-A,152,Potential Participants,Jo,caregiver_survey,09/29/2009,Potential Participants,,,,,2009-09-29,,1,,
-NMK742-01-A,152,Potential Participants,Jo,child_survey,09/29/2009,Potential Participants,,,,,2009-09-29,,0,,
-NMK742-01-A,152,Potential Participants,Jo,ECHO 2 Re-Consent,09/29/2009,Potential Participants,,,,,2009-09-29,,1,,
-NMK742-01-A,152,Potential Participants,Jo,ECHO 2 v3.01 Re-Consent,09/29/2009,Potential Participants,,,,,2009-09-29,,0,,
-NMK742-01-A,152,Potential Participants,Jo,ipa_scheduled,09/29/2009,Potential Participants,,,,,2009-09-29,,1,,
+NMK742-01-A,152,Potential Participants,Jo,caregiver_survey,09/29/2009,11-17 Year,,2026-12-09T00:00:00Z,TRUE,2026-12-10,2009-09-29,17,1,Complete,1
+NMK742-01-A,152,Potential Participants,Jo,child_survey,09/29/2009,11-17 Year,,2026-12-09T00:00:00Z,TRUE,2026-12-10,2009-09-29,17,1,Complete,1
+NMK742-01-A,152,Potential Participants,Jo,ECHO 2 Re-Consent,09/29/2009,11-17 Year,,2026-12-09T00:00:00Z,TRUE,2026-12-10,2009-09-29,17,1,Complete,1
+NMK742-01-A,152,Potential Participants,Jo,ECHO 2 v3.01 Re-Consent,09/29/2009,11-17 Year,,2026-12-09T00:00:00Z,TRUE,2026-12-10,2009-09-29,17,0,,
+NMK742-01-A,152,Potential Participants,Jo,ipa_scheduled,09/29/2009,11-17 Year,,2026-12-09T00:00:00Z,TRUE,2026-12-10,2009-09-29,17,1,Incomplete,0
 NMM502-01-A,120,24-35 Month,Nicole,caregiver_survey,04/14/2023,3-5 Year,,2024-06-25T00:00:00Z,FALSE,,2023-04-14,,1,Incomplete,0
 NMM502-01-A,120,24-35 Month,Nicole,child_survey,04/14/2023,3-5 Year,,2024-06-25T00:00:00Z,FALSE,,2023-04-14,,0,,
 NMM502-01-A,120,24-35 Month,Nicole,ECHO 2 Re-Consent,04/14/2023,3-5 Year,,2024-06-25T00:00:00Z,FALSE,,2023-04-14,,0,,
@@ -3785,7 +3785,7 @@ NMV066-01-A,482,3-5 Year,Nicole,ECHO 2 Re-Consent,04/16/2022,3-5 Year,,2024-11-0
 NMV066-01-A,482,3-5 Year,Nicole,ECHO 2 v3.01 Re-Consent,04/16/2022,3-5 Year,,2024-11-02T00:00:00Z,TRUE,2026-04-08,2022-04-16,3,0,,
 NMV066-01-A,482,3-5 Year,Nicole,ipa_scheduled,04/16/2022,3-5 Year,,2024-11-02T00:00:00Z,TRUE,2026-04-08,2022-04-16,3,1,Incomplete,0
 NMZ310-01-A,350,11-17 Year,Jo,caregiver_survey,10/14/2012,11-17 Year,,2024-11-05T00:00:00Z,TRUE,2026-12-07,2012-10-14,14,1,Complete,1
-NMZ310-01-A,350,11-17 Year,Jo,child_survey,10/14/2012,11-17 Year,,2024-11-05T00:00:00Z,TRUE,2026-12-07,2012-10-14,14,1,Incomplete,0
+NMZ310-01-A,350,11-17 Year,Jo,child_survey,10/14/2012,11-17 Year,,2024-11-05T00:00:00Z,TRUE,2026-12-07,2012-10-14,14,1,Complete,1
 NMZ310-01-A,350,11-17 Year,Jo,ECHO 2 Re-Consent,10/14/2012,11-17 Year,,2024-11-05T00:00:00Z,TRUE,2026-12-07,2012-10-14,14,0,,
 NMZ310-01-A,350,11-17 Year,Jo,ECHO 2 v3.01 Re-Consent,10/14/2012,11-17 Year,,2024-11-05T00:00:00Z,TRUE,2026-12-07,2012-10-14,14,0,,
 NMZ310-01-A,350,11-17 Year,Jo,ipa_scheduled,10/14/2012,11-17 Year,,2024-11-05T00:00:00Z,TRUE,2026-12-07,2012-10-14,14,1,Incomplete,0
@@ -3824,11 +3824,11 @@ NQR938-01-A,746,Potential Participants,Jo,child_survey,09/23/2012,Potential Part
 NQR938-01-A,746,Potential Participants,Jo,ECHO 2 Re-Consent,09/23/2012,Potential Participants,,,,,2012-09-23,,1,,
 NQR938-01-A,746,Potential Participants,Jo,ECHO 2 v3.01 Re-Consent,09/23/2012,Potential Participants,,,,,2012-09-23,,0,,
 NQR938-01-A,746,Potential Participants,Jo,ipa_scheduled,09/23/2012,Potential Participants,,,,,2012-09-23,,1,,
-NQS089-01-A,680,6-10 Year,Toye,caregiver_survey,05/30/2018,6-10 Year,2024-04-01T00:00:00Z,2025-03-24T00:00:00Z,FALSE,,2018-05-30,,1,Incomplete,0
-NQS089-01-A,680,6-10 Year,Toye,child_survey,05/30/2018,6-10 Year,2024-04-01T00:00:00Z,2025-03-24T00:00:00Z,FALSE,,2018-05-30,,0,Incomplete,0
-NQS089-01-A,680,6-10 Year,Toye,ECHO 2 Re-Consent,05/30/2018,6-10 Year,2024-04-01T00:00:00Z,2025-03-24T00:00:00Z,FALSE,,2018-05-30,,0,,
-NQS089-01-A,680,6-10 Year,Toye,ECHO 2 v3.01 Re-Consent,05/30/2018,6-10 Year,2024-04-01T00:00:00Z,2025-03-24T00:00:00Z,FALSE,,2018-05-30,,0,,
-NQS089-01-A,680,6-10 Year,Toye,ipa_scheduled,05/30/2018,6-10 Year,2024-04-01T00:00:00Z,2025-03-24T00:00:00Z,FALSE,,2018-05-30,,1,Complete,1
+NQS089-01-A,680,6-10 Year,Toye,caregiver_survey,05/30/2018,6-10 Year,2024-04-01T00:00:00Z,2025-03-24T00:00:00Z,TRUE,2026-12-12,2018-05-30,8,1,Complete,1
+NQS089-01-A,680,6-10 Year,Toye,child_survey,05/30/2018,6-10 Year,2024-04-01T00:00:00Z,2025-03-24T00:00:00Z,TRUE,2026-12-12,2018-05-30,8,1,Complete,1
+NQS089-01-A,680,6-10 Year,Toye,ECHO 2 Re-Consent,05/30/2018,6-10 Year,2024-04-01T00:00:00Z,2025-03-24T00:00:00Z,TRUE,2026-12-12,2018-05-30,8,0,,
+NQS089-01-A,680,6-10 Year,Toye,ECHO 2 v3.01 Re-Consent,05/30/2018,6-10 Year,2024-04-01T00:00:00Z,2025-03-24T00:00:00Z,TRUE,2026-12-12,2018-05-30,8,0,,
+NQS089-01-A,680,6-10 Year,Toye,ipa_scheduled,05/30/2018,6-10 Year,2024-04-01T00:00:00Z,2025-03-24T00:00:00Z,TRUE,2026-12-12,2018-05-30,8,1,Complete,1
 NRK487-01-A,515,Potential Participants,Toye,caregiver_survey,10/30/2019,Potential Participants,,,,,2019-10-30,,1,,
 NRK487-01-A,515,Potential Participants,Toye,child_survey,10/30/2019,Potential Participants,,,,,2019-10-30,,0,,
 NRK487-01-A,515,Potential Participants,Toye,ECHO 2 Re-Consent,10/30/2019,Potential Participants,,,,,2019-10-30,,1,,
@@ -3849,11 +3849,11 @@ NRN845-01-A,548,6-10 Year,Amy,child_survey,12/22/2018,6-10 Year,2024-03-06T00:00
 NRN845-01-A,548,6-10 Year,Amy,ECHO 2 Re-Consent,12/22/2018,6-10 Year,2024-03-06T00:00:00Z,2025-02-09T00:00:00Z,TRUE,2026-03-10,2018-12-22,7,0,,
 NRN845-01-A,548,6-10 Year,Amy,ECHO 2 v3.01 Re-Consent,12/22/2018,6-10 Year,2024-03-06T00:00:00Z,2025-02-09T00:00:00Z,TRUE,2026-03-10,2018-12-22,7,0,,
 NRN845-01-A,548,6-10 Year,Amy,ipa_scheduled,12/22/2018,6-10 Year,2024-03-06T00:00:00Z,2025-02-09T00:00:00Z,TRUE,2026-03-10,2018-12-22,7,1,Incomplete,0
-NSS334-01-A,515,6-10 Year,Toye,caregiver_survey,09/29/2020,6-10 Year,2024-02-11T00:00:00Z,2025-04-09T00:00:00Z,FALSE,,2020-09-29,,1,Incomplete,0
-NSS334-01-A,515,6-10 Year,Toye,child_survey,09/29/2020,6-10 Year,2024-02-11T00:00:00Z,2025-04-09T00:00:00Z,FALSE,,2020-09-29,,0,Incomplete,0
-NSS334-01-A,515,6-10 Year,Toye,ECHO 2 Re-Consent,09/29/2020,6-10 Year,2024-02-11T00:00:00Z,2025-04-09T00:00:00Z,FALSE,,2020-09-29,,0,,
-NSS334-01-A,515,6-10 Year,Toye,ECHO 2 v3.01 Re-Consent,09/29/2020,6-10 Year,2024-02-11T00:00:00Z,2025-04-09T00:00:00Z,FALSE,,2020-09-29,,0,,
-NSS334-01-A,515,6-10 Year,Toye,ipa_scheduled,09/29/2020,6-10 Year,2024-02-11T00:00:00Z,2025-04-09T00:00:00Z,FALSE,,2020-09-29,,1,Incomplete,0
+NSS334-01-A,515,6-10 Year,Toye,caregiver_survey,09/29/2020,6-10 Year,2024-02-11T00:00:00Z,2025-04-09T00:00:00Z,TRUE,2026-12-10,2020-09-29,6,1,Complete,1
+NSS334-01-A,515,6-10 Year,Toye,child_survey,09/29/2020,6-10 Year,2024-02-11T00:00:00Z,2025-04-09T00:00:00Z,TRUE,2026-12-10,2020-09-29,6,0,Ineligible,1
+NSS334-01-A,515,6-10 Year,Toye,ECHO 2 Re-Consent,09/29/2020,6-10 Year,2024-02-11T00:00:00Z,2025-04-09T00:00:00Z,TRUE,2026-12-10,2020-09-29,6,0,,
+NSS334-01-A,515,6-10 Year,Toye,ECHO 2 v3.01 Re-Consent,09/29/2020,6-10 Year,2024-02-11T00:00:00Z,2025-04-09T00:00:00Z,TRUE,2026-12-10,2020-09-29,6,0,,
+NSS334-01-A,515,6-10 Year,Toye,ipa_scheduled,09/29/2020,6-10 Year,2024-02-11T00:00:00Z,2025-04-09T00:00:00Z,TRUE,2026-12-10,2020-09-29,6,1,Incomplete,0
 NSY389-01-A,143,3-5 Year,Nicole,caregiver_survey,08/13/2022,3-5 Year,,2024-06-26T00:00:00Z,TRUE,2026-07-15,2022-08-13,3,1,Complete,1
 NSY389-01-A,143,3-5 Year,Nicole,child_survey,08/13/2022,3-5 Year,,2024-06-26T00:00:00Z,TRUE,2026-07-15,2022-08-13,3,0,,
 NSY389-01-A,143,3-5 Year,Nicole,ECHO 2 Re-Consent,08/13/2022,3-5 Year,,2024-06-26T00:00:00Z,TRUE,2026-07-15,2022-08-13,3,0,,
@@ -3885,7 +3885,7 @@ NVB331-01-A,954,6-10 Year,Amy,ECHO 2 Re-Consent,09/13/2016,6-10 Year,2024-04-10T
 NVB331-01-A,954,6-10 Year,Amy,ECHO 2 v3.01 Re-Consent,09/13/2016,6-10 Year,2024-04-10T00:00:00Z,2025-02-13T00:00:00Z,TRUE,2026-03-03,2016-09-13,9,0,,
 NVB331-01-A,954,6-10 Year,Amy,ipa_scheduled,09/13/2016,6-10 Year,2024-04-10T00:00:00Z,2025-02-13T00:00:00Z,TRUE,2026-03-03,2016-09-13,9,1,Complete,1
 NVR479-01-A,911,11-17 Year,Jo,caregiver_survey,06/19/2010,11-17 Year,2024-03-23T00:00:00Z,,TRUE,2026-12-07,2010-06-19,16,1,Complete,1
-NVR479-01-A,911,11-17 Year,Jo,child_survey,06/19/2010,11-17 Year,2024-03-23T00:00:00Z,,TRUE,2026-12-07,2010-06-19,16,1,Incomplete,0
+NVR479-01-A,911,11-17 Year,Jo,child_survey,06/19/2010,11-17 Year,2024-03-23T00:00:00Z,,TRUE,2026-12-07,2010-06-19,16,1,Complete,1
 NVR479-01-A,911,11-17 Year,Jo,ECHO 2 Re-Consent,06/19/2010,11-17 Year,2024-03-23T00:00:00Z,,TRUE,2026-12-07,2010-06-19,16,0,,
 NVR479-01-A,911,11-17 Year,Jo,ECHO 2 v3.01 Re-Consent,06/19/2010,11-17 Year,2024-03-23T00:00:00Z,,TRUE,2026-12-07,2010-06-19,16,1,Incomplete,0
 NVR479-01-A,911,11-17 Year,Jo,ipa_scheduled,06/19/2010,11-17 Year,2024-03-23T00:00:00Z,,TRUE,2026-12-07,2010-06-19,16,1,Incomplete,0
@@ -3934,11 +3934,11 @@ NZS903-01-A,812,3-5 Year,Nicole,child_survey,01/20/2023,3-5 Year,,2024-06-06T00:
 NZS903-01-A,812,3-5 Year,Nicole,ECHO 2 Re-Consent,01/20/2023,3-5 Year,,2024-06-06T00:00:00Z,TRUE,2026-12-03,2023-01-20,3,0,,
 NZS903-01-A,812,3-5 Year,Nicole,ECHO 2 v3.01 Re-Consent,01/20/2023,3-5 Year,,2024-06-06T00:00:00Z,TRUE,2026-12-03,2023-01-20,3,0,,
 NZS903-01-A,812,3-5 Year,Nicole,ipa_scheduled,01/20/2023,3-5 Year,,2024-06-06T00:00:00Z,TRUE,2026-12-03,2023-01-20,3,1,Incomplete,0
-NZT852-01-A,944,Potential Participants,Jo,caregiver_survey,12/10/2010,Potential Participants,,,,,2010-12-10,,1,,
-NZT852-01-A,944,Potential Participants,Jo,child_survey,12/10/2010,Potential Participants,,,,,2010-12-10,,0,,
-NZT852-01-A,944,Potential Participants,Jo,ECHO 2 Re-Consent,12/10/2010,Potential Participants,,,,,2010-12-10,,1,,
-NZT852-01-A,944,Potential Participants,Jo,ECHO 2 v3.01 Re-Consent,12/10/2010,Potential Participants,,,,,2010-12-10,,0,,
-NZT852-01-A,944,Potential Participants,Jo,ipa_scheduled,12/10/2010,Potential Participants,,,,,2010-12-10,,1,,
+NZT852-01-A,944,Potential Participants,Jo,caregiver_survey,12/10/2010,11-17 Year,,2026-12-09T00:00:00Z,TRUE,2026-12-10,2010-12-10,16,1,Complete,1
+NZT852-01-A,944,Potential Participants,Jo,child_survey,12/10/2010,11-17 Year,,2026-12-09T00:00:00Z,TRUE,2026-12-10,2010-12-10,16,1,Incomplete,0
+NZT852-01-A,944,Potential Participants,Jo,ECHO 2 Re-Consent,12/10/2010,11-17 Year,,2026-12-09T00:00:00Z,TRUE,2026-12-10,2010-12-10,16,1,Complete,1
+NZT852-01-A,944,Potential Participants,Jo,ECHO 2 v3.01 Re-Consent,12/10/2010,11-17 Year,,2026-12-09T00:00:00Z,TRUE,2026-12-10,2010-12-10,16,0,,
+NZT852-01-A,944,Potential Participants,Jo,ipa_scheduled,12/10/2010,11-17 Year,,2026-12-09T00:00:00Z,TRUE,2026-12-10,2010-12-10,16,1,Incomplete,0
 NZV016-01-A,746,Potential Participants,Toye,caregiver_survey,,,,,,,,,0,,
 NZV016-01-A,746,Potential Participants,Toye,child_survey,,,,,,,,,0,,
 NZV016-01-A,746,Potential Participants,Toye,ECHO 2 Re-Consent,,,,,,,,,0,,
@@ -4104,11 +4104,11 @@ PNL438-01-A,350,11-17 Year,Jo,child_survey,07/21/2009,11-17 Year,,2024-07-25T00:
 PNL438-01-A,350,11-17 Year,Jo,ECHO 2 Re-Consent,07/21/2009,11-17 Year,,2024-07-25T00:00:00Z,FALSE,,2009-07-21,,0,,
 PNL438-01-A,350,11-17 Year,Jo,ECHO 2 v3.01 Re-Consent,07/21/2009,11-17 Year,,2024-07-25T00:00:00Z,FALSE,,2009-07-21,,0,,
 PNL438-01-A,350,11-17 Year,Jo,ipa_scheduled,07/21/2009,11-17 Year,,2024-07-25T00:00:00Z,FALSE,,2009-07-21,,1,Incomplete,0
-PNR468-01-A,647,6-10 Year,Amy,caregiver_survey,01/03/2019,6-10 Year,2024-03-23T00:00:00Z,2025-02-12T00:00:00Z,FALSE,,2019-01-03,,1,Incomplete,0
-PNR468-01-A,647,6-10 Year,Amy,child_survey,01/03/2019,6-10 Year,2024-03-23T00:00:00Z,2025-02-12T00:00:00Z,FALSE,,2019-01-03,,0,Incomplete,0
-PNR468-01-A,647,6-10 Year,Amy,ECHO 2 Re-Consent,01/03/2019,6-10 Year,2024-03-23T00:00:00Z,2025-02-12T00:00:00Z,FALSE,,2019-01-03,,0,,
-PNR468-01-A,647,6-10 Year,Amy,ECHO 2 v3.01 Re-Consent,01/03/2019,6-10 Year,2024-03-23T00:00:00Z,2025-02-12T00:00:00Z,FALSE,,2019-01-03,,0,,
-PNR468-01-A,647,6-10 Year,Amy,ipa_scheduled,01/03/2019,6-10 Year,2024-03-23T00:00:00Z,2025-02-12T00:00:00Z,FALSE,,2019-01-03,,1,Complete,1
+PNR468-01-A,647,6-10 Year,Amy,caregiver_survey,01/03/2019,6-10 Year,2024-03-23T00:00:00Z,2025-02-12T00:00:00Z,TRUE,2026-12-13,2019-01-03,7,1,Complete,1
+PNR468-01-A,647,6-10 Year,Amy,child_survey,01/03/2019,6-10 Year,2024-03-23T00:00:00Z,2025-02-12T00:00:00Z,TRUE,2026-12-13,2019-01-03,7,0,Ineligible,1
+PNR468-01-A,647,6-10 Year,Amy,ECHO 2 Re-Consent,01/03/2019,6-10 Year,2024-03-23T00:00:00Z,2025-02-12T00:00:00Z,TRUE,2026-12-13,2019-01-03,7,0,,
+PNR468-01-A,647,6-10 Year,Amy,ECHO 2 v3.01 Re-Consent,01/03/2019,6-10 Year,2024-03-23T00:00:00Z,2025-02-12T00:00:00Z,TRUE,2026-12-13,2019-01-03,7,0,,
+PNR468-01-A,647,6-10 Year,Amy,ipa_scheduled,01/03/2019,6-10 Year,2024-03-23T00:00:00Z,2025-02-12T00:00:00Z,TRUE,2026-12-13,2019-01-03,7,1,Complete,1
 PPC906-01-A,119,Potential Participants,Toye,caregiver_survey,,,,,,,,,0,,
 PPC906-01-A,119,Potential Participants,Toye,child_survey,,,,,,,,,0,,
 PPC906-01-A,119,Potential Participants,Toye,ECHO 2 Re-Consent,,,,,,,,,0,,
@@ -4279,11 +4279,11 @@ QCQ304-01-A,921,3-5 Year,Nicole,child_survey,11/26/2021,3-5 Year,,2024-07-12T00:
 QCQ304-01-A,921,3-5 Year,Nicole,ECHO 2 Re-Consent,11/26/2021,3-5 Year,,2024-07-12T00:00:00Z,FALSE,,2021-11-26,,0,,
 QCQ304-01-A,921,3-5 Year,Nicole,ECHO 2 v3.01 Re-Consent,11/26/2021,3-5 Year,,2024-07-12T00:00:00Z,FALSE,,2021-11-26,,0,,
 QCQ304-01-A,921,3-5 Year,Nicole,ipa_scheduled,11/26/2021,3-5 Year,,2024-07-12T00:00:00Z,FALSE,,2021-11-26,,1,Incomplete,0
-QCR075-01-A,119,6-10 Year,Amy,caregiver_survey,08/24/2016,6-10 Year,2024-02-07T00:00:00Z,2025-04-01T00:00:00Z,FALSE,,2016-08-24,,1,Incomplete,0
-QCR075-01-A,119,6-10 Year,Amy,child_survey,08/24/2016,6-10 Year,2024-02-07T00:00:00Z,2025-04-01T00:00:00Z,FALSE,,2016-08-24,,0,Incomplete,0
-QCR075-01-A,119,6-10 Year,Amy,ECHO 2 Re-Consent,08/24/2016,6-10 Year,2024-02-07T00:00:00Z,2025-04-01T00:00:00Z,FALSE,,2016-08-24,,0,,
-QCR075-01-A,119,6-10 Year,Amy,ECHO 2 v3.01 Re-Consent,08/24/2016,6-10 Year,2024-02-07T00:00:00Z,2025-04-01T00:00:00Z,FALSE,,2016-08-24,,0,,
-QCR075-01-A,119,6-10 Year,Amy,ipa_scheduled,08/24/2016,6-10 Year,2024-02-07T00:00:00Z,2025-04-01T00:00:00Z,FALSE,,2016-08-24,,1,Incomplete,0
+QCR075-01-A,119,6-10 Year,Amy,caregiver_survey,08/24/2016,6-10 Year,2024-02-07T00:00:00Z,2025-04-01T00:00:00Z,TRUE,2026-12-10,2016-08-24,10,1,Complete,1
+QCR075-01-A,119,6-10 Year,Amy,child_survey,08/24/2016,6-10 Year,2024-02-07T00:00:00Z,2025-04-01T00:00:00Z,TRUE,2026-12-10,2016-08-24,10,1,Complete,1
+QCR075-01-A,119,6-10 Year,Amy,ECHO 2 Re-Consent,08/24/2016,6-10 Year,2024-02-07T00:00:00Z,2025-04-01T00:00:00Z,TRUE,2026-12-10,2016-08-24,10,0,,
+QCR075-01-A,119,6-10 Year,Amy,ECHO 2 v3.01 Re-Consent,08/24/2016,6-10 Year,2024-02-07T00:00:00Z,2025-04-01T00:00:00Z,TRUE,2026-12-10,2016-08-24,10,0,,
+QCR075-01-A,119,6-10 Year,Amy,ipa_scheduled,08/24/2016,6-10 Year,2024-02-07T00:00:00Z,2025-04-01T00:00:00Z,TRUE,2026-12-10,2016-08-24,10,1,Incomplete,0
 QDK745-01-A,153,Potential Participants,Jo,caregiver_survey,10/05/2012,Potential Participants,,,,,2012-10-05,,1,,
 QDK745-01-A,153,Potential Participants,Jo,child_survey,10/05/2012,Potential Participants,,,,,2012-10-05,,0,,
 QDK745-01-A,153,Potential Participants,Jo,ECHO 2 Re-Consent,10/05/2012,Potential Participants,,,,,2012-10-05,,1,,
@@ -4319,11 +4319,11 @@ QFY319-01-N,924,6-10 Year,Toye,child_survey,07/10/2017,6-10 Year,2024-02-11T00:0
 QFY319-01-N,924,6-10 Year,Toye,ECHO 2 Re-Consent,07/10/2017,6-10 Year,2024-02-11T00:00:00Z,2025-03-11T00:00:00Z,TRUE,2026-09-29,2017-07-10,9,0,,
 QFY319-01-N,924,6-10 Year,Toye,ECHO 2 v3.01 Re-Consent,07/10/2017,6-10 Year,2024-02-11T00:00:00Z,2025-03-11T00:00:00Z,TRUE,2026-09-29,2017-07-10,9,0,,
 QFY319-01-N,924,6-10 Year,Toye,ipa_scheduled,07/10/2017,6-10 Year,2024-02-11T00:00:00Z,2025-03-11T00:00:00Z,TRUE,2026-09-29,2017-07-10,9,1,Incomplete,0
-QFZ582-01-A,581,Potential Participants,Jo,caregiver_survey,08/10/2012,Potential Participants,,,,,2012-08-10,,1,,
-QFZ582-01-A,581,Potential Participants,Jo,child_survey,08/10/2012,Potential Participants,,,,,2012-08-10,,0,,
-QFZ582-01-A,581,Potential Participants,Jo,ECHO 2 Re-Consent,08/10/2012,Potential Participants,,,,,2012-08-10,,1,,
-QFZ582-01-A,581,Potential Participants,Jo,ECHO 2 v3.01 Re-Consent,08/10/2012,Potential Participants,,,,,2012-08-10,,0,,
-QFZ582-01-A,581,Potential Participants,Jo,ipa_scheduled,08/10/2012,Potential Participants,,,,,2012-08-10,,1,,
+QFZ582-01-A,581,Potential Participants,Jo,caregiver_survey,08/10/2012,11-17 Year,,2026-12-09T00:00:00Z,TRUE,2026-12-13,2012-08-10,14,1,Complete,1
+QFZ582-01-A,581,Potential Participants,Jo,child_survey,08/10/2012,11-17 Year,,2026-12-09T00:00:00Z,TRUE,2026-12-13,2012-08-10,14,1,Complete,1
+QFZ582-01-A,581,Potential Participants,Jo,ECHO 2 Re-Consent,08/10/2012,11-17 Year,,2026-12-09T00:00:00Z,TRUE,2026-12-13,2012-08-10,14,1,Complete,1
+QFZ582-01-A,581,Potential Participants,Jo,ECHO 2 v3.01 Re-Consent,08/10/2012,11-17 Year,,2026-12-09T00:00:00Z,TRUE,2026-12-13,2012-08-10,14,0,,
+QFZ582-01-A,581,Potential Participants,Jo,ipa_scheduled,08/10/2012,11-17 Year,,2026-12-09T00:00:00Z,TRUE,2026-12-13,2012-08-10,14,1,Incomplete,0
 QGD233-01-A,657,3-5 Year,Nicole,caregiver_survey,05/05/2021,3-5 Year,,2025-11-16T00:00:00Z,TRUE,2026-07-15,2021-05-05,5,1,Complete,1
 QGD233-01-A,657,3-5 Year,Nicole,child_survey,05/05/2021,3-5 Year,,2025-11-16T00:00:00Z,TRUE,2026-07-15,2021-05-05,5,0,,
 QGD233-01-A,657,3-5 Year,Nicole,ECHO 2 Re-Consent,05/05/2021,3-5 Year,,2025-11-16T00:00:00Z,TRUE,2026-07-15,2021-05-05,5,0,,
@@ -4344,11 +4344,11 @@ QGS042-01-A,186,11-17 Year,Jo,child_survey,05/19/2014,11-17 Year,2024-01-28T00:0
 QGS042-01-A,186,11-17 Year,Jo,ECHO 2 Re-Consent,05/19/2014,11-17 Year,2024-01-28T00:00:00Z,2025-02-17T00:00:00Z,TRUE,2026-03-27,2014-05-19,11,0,,
 QGS042-01-A,186,11-17 Year,Jo,ECHO 2 v3.01 Re-Consent,05/19/2014,11-17 Year,2024-01-28T00:00:00Z,2025-02-17T00:00:00Z,TRUE,2026-03-27,2014-05-19,11,0,,
 QGS042-01-A,186,11-17 Year,Jo,ipa_scheduled,05/19/2014,11-17 Year,2024-01-28T00:00:00Z,2025-02-17T00:00:00Z,TRUE,2026-03-27,2014-05-19,11,1,Incomplete,0
-QGS155-01-A,251,Potential Participants,Amy,caregiver_survey,02/05/2019,6-10 Year,,2026-12-04T00:00:00Z,FALSE,,2019-02-05,,1,Incomplete,0
-QGS155-01-A,251,Potential Participants,Amy,child_survey,02/05/2019,6-10 Year,,2026-12-04T00:00:00Z,FALSE,,2019-02-05,,0,Incomplete,0
-QGS155-01-A,251,Potential Participants,Amy,ECHO 2 Re-Consent,02/05/2019,6-10 Year,,2026-12-04T00:00:00Z,FALSE,,2019-02-05,,1,Complete,1
-QGS155-01-A,251,Potential Participants,Amy,ECHO 2 v3.01 Re-Consent,02/05/2019,6-10 Year,,2026-12-04T00:00:00Z,FALSE,,2019-02-05,,0,,
-QGS155-01-A,251,Potential Participants,Amy,ipa_scheduled,02/05/2019,6-10 Year,,2026-12-04T00:00:00Z,FALSE,,2019-02-05,,1,Incomplete,0
+QGS155-01-A,251,Potential Participants,Amy,caregiver_survey,02/05/2019,6-10 Year,,2026-12-04T00:00:00Z,TRUE,2026-12-11,2019-02-05,7,1,Complete,1
+QGS155-01-A,251,Potential Participants,Amy,child_survey,02/05/2019,6-10 Year,,2026-12-04T00:00:00Z,TRUE,2026-12-11,2019-02-05,7,0,Ineligible,1
+QGS155-01-A,251,Potential Participants,Amy,ECHO 2 Re-Consent,02/05/2019,6-10 Year,,2026-12-04T00:00:00Z,TRUE,2026-12-11,2019-02-05,7,1,Complete,1
+QGS155-01-A,251,Potential Participants,Amy,ECHO 2 v3.01 Re-Consent,02/05/2019,6-10 Year,,2026-12-04T00:00:00Z,TRUE,2026-12-11,2019-02-05,7,0,,
+QGS155-01-A,251,Potential Participants,Amy,ipa_scheduled,02/05/2019,6-10 Year,,2026-12-04T00:00:00Z,TRUE,2026-12-11,2019-02-05,7,1,Incomplete,0
 QGX254-01-A,416,Potential Participants,Nicole,caregiver_survey,01/18/2023,3-5 Year,,2025-02-04T00:00:00Z,TRUE,2026-05-04,2023-01-18,3,1,Complete,1
 QGX254-01-A,416,Potential Participants,Nicole,child_survey,01/18/2023,3-5 Year,,2025-02-04T00:00:00Z,TRUE,2026-05-04,2023-01-18,3,0,,
 QGX254-01-A,416,Potential Participants,Nicole,ECHO 2 Re-Consent,01/18/2023,3-5 Year,,2025-02-04T00:00:00Z,TRUE,2026-05-04,2023-01-18,3,0,,
@@ -4549,16 +4549,16 @@ QTF710-01-A,152,Potential Participants,Nicole,child_survey,01/04/2023,3-5 Year,2
 QTF710-01-A,152,Potential Participants,Nicole,ECHO 2 Re-Consent,01/04/2023,3-5 Year,2024-02-19T00:00:00Z,2025-12-12T00:00:00Z,TRUE,2026-06-22,2023-01-04,3,0,,
 QTF710-01-A,152,Potential Participants,Nicole,ECHO 2 v3.01 Re-Consent,01/04/2023,3-5 Year,2024-02-19T00:00:00Z,2025-12-12T00:00:00Z,TRUE,2026-06-22,2023-01-04,3,0,,
 QTF710-01-A,152,Potential Participants,Nicole,ipa_scheduled,01/04/2023,3-5 Year,2024-02-19T00:00:00Z,2025-12-12T00:00:00Z,TRUE,2026-06-22,2023-01-04,3,1,Incomplete,0
-QTH184-01-A,383,6-10 Year,Amy,caregiver_survey,12/20/2018,6-10 Year,2024-03-13T00:00:00Z,2025-02-19T00:00:00Z,FALSE,,2018-12-20,,1,Incomplete,0
-QTH184-01-A,383,6-10 Year,Amy,child_survey,12/20/2018,6-10 Year,2024-03-13T00:00:00Z,2025-02-19T00:00:00Z,FALSE,,2018-12-20,,0,Incomplete,0
-QTH184-01-A,383,6-10 Year,Amy,ECHO 2 Re-Consent,12/20/2018,6-10 Year,2024-03-13T00:00:00Z,2025-02-19T00:00:00Z,FALSE,,2018-12-20,,0,,
-QTH184-01-A,383,6-10 Year,Amy,ECHO 2 v3.01 Re-Consent,12/20/2018,6-10 Year,2024-03-13T00:00:00Z,2025-02-19T00:00:00Z,FALSE,,2018-12-20,,0,,
-QTH184-01-A,383,6-10 Year,Amy,ipa_scheduled,12/20/2018,6-10 Year,2024-03-13T00:00:00Z,2025-02-19T00:00:00Z,FALSE,,2018-12-20,,1,Incomplete,0
-QTN450-01-A,449,3-5 Year,Nicole,caregiver_survey,02/11/2022,3-5 Year,2024-04-16T00:00:00Z,2024-07-15T00:00:00Z,FALSE,,2022-02-11,,1,Incomplete,0
-QTN450-01-A,449,3-5 Year,Nicole,child_survey,02/11/2022,3-5 Year,2024-04-16T00:00:00Z,2024-07-15T00:00:00Z,FALSE,,2022-02-11,,0,,
-QTN450-01-A,449,3-5 Year,Nicole,ECHO 2 Re-Consent,02/11/2022,3-5 Year,2024-04-16T00:00:00Z,2024-07-15T00:00:00Z,FALSE,,2022-02-11,,0,,
-QTN450-01-A,449,3-5 Year,Nicole,ECHO 2 v3.01 Re-Consent,02/11/2022,3-5 Year,2024-04-16T00:00:00Z,2024-07-15T00:00:00Z,FALSE,,2022-02-11,,0,,
-QTN450-01-A,449,3-5 Year,Nicole,ipa_scheduled,02/11/2022,3-5 Year,2024-04-16T00:00:00Z,2024-07-15T00:00:00Z,FALSE,,2022-02-11,,1,Complete,1
+QTH184-01-A,383,6-10 Year,Amy,caregiver_survey,12/20/2018,6-10 Year,2024-03-13T00:00:00Z,2025-02-19T00:00:00Z,TRUE,2026-12-10,2018-12-20,7,1,Complete,1
+QTH184-01-A,383,6-10 Year,Amy,child_survey,12/20/2018,6-10 Year,2024-03-13T00:00:00Z,2025-02-19T00:00:00Z,TRUE,2026-12-10,2018-12-20,7,0,Ineligible,1
+QTH184-01-A,383,6-10 Year,Amy,ECHO 2 Re-Consent,12/20/2018,6-10 Year,2024-03-13T00:00:00Z,2025-02-19T00:00:00Z,TRUE,2026-12-10,2018-12-20,7,0,,
+QTH184-01-A,383,6-10 Year,Amy,ECHO 2 v3.01 Re-Consent,12/20/2018,6-10 Year,2024-03-13T00:00:00Z,2025-02-19T00:00:00Z,TRUE,2026-12-10,2018-12-20,7,0,,
+QTH184-01-A,383,6-10 Year,Amy,ipa_scheduled,12/20/2018,6-10 Year,2024-03-13T00:00:00Z,2025-02-19T00:00:00Z,TRUE,2026-12-10,2018-12-20,7,1,Incomplete,0
+QTN450-01-A,449,3-5 Year,Nicole,caregiver_survey,02/11/2022,3-5 Year,2024-04-16T00:00:00Z,2024-07-15T00:00:00Z,TRUE,2026-12-14,2022-02-11,4,1,Complete,1
+QTN450-01-A,449,3-5 Year,Nicole,child_survey,02/11/2022,3-5 Year,2024-04-16T00:00:00Z,2024-07-15T00:00:00Z,TRUE,2026-12-14,2022-02-11,4,0,,
+QTN450-01-A,449,3-5 Year,Nicole,ECHO 2 Re-Consent,02/11/2022,3-5 Year,2024-04-16T00:00:00Z,2024-07-15T00:00:00Z,TRUE,2026-12-14,2022-02-11,4,0,,
+QTN450-01-A,449,3-5 Year,Nicole,ECHO 2 v3.01 Re-Consent,02/11/2022,3-5 Year,2024-04-16T00:00:00Z,2024-07-15T00:00:00Z,TRUE,2026-12-14,2022-02-11,4,0,,
+QTN450-01-A,449,3-5 Year,Nicole,ipa_scheduled,02/11/2022,3-5 Year,2024-04-16T00:00:00Z,2024-07-15T00:00:00Z,TRUE,2026-12-14,2022-02-11,4,1,Complete,1
 QTQ022-01-A,383,6-10 Year,Toye,caregiver_survey,09/28/2018,6-10 Year,2024-04-03T00:00:00Z,2025-04-07T00:00:00Z,TRUE,2026-09-04,2018-09-28,7,1,Complete,1
 QTQ022-01-A,383,6-10 Year,Toye,child_survey,09/28/2018,6-10 Year,2024-04-03T00:00:00Z,2025-04-07T00:00:00Z,TRUE,2026-09-04,2018-09-28,7,0,Ineligible,1
 QTQ022-01-A,383,6-10 Year,Toye,ECHO 2 Re-Consent,09/28/2018,6-10 Year,2024-04-03T00:00:00Z,2025-04-07T00:00:00Z,TRUE,2026-09-04,2018-09-28,7,0,,
@@ -4799,21 +4799,21 @@ RNF922-01-A,152,Potential Participants,Jo,child_survey,04/25/2013,Potential Part
 RNF922-01-A,152,Potential Participants,Jo,ECHO 2 Re-Consent,04/25/2013,Potential Participants,,,,,2013-04-25,,1,,
 RNF922-01-A,152,Potential Participants,Jo,ECHO 2 v3.01 Re-Consent,04/25/2013,Potential Participants,,,,,2013-04-25,,0,,
 RNF922-01-A,152,Potential Participants,Jo,ipa_scheduled,04/25/2013,Potential Participants,,,,,2013-04-25,,1,,
-RNQ476-01-A,647,6-10 Year,Toye,caregiver_survey,06/18/2019,6-10 Year,2024-02-24T00:00:00Z,2025-02-04T00:00:00Z,FALSE,,2019-06-18,,1,Incomplete,0
-RNQ476-01-A,647,6-10 Year,Toye,child_survey,06/18/2019,6-10 Year,2024-02-24T00:00:00Z,2025-02-04T00:00:00Z,FALSE,,2019-06-18,,0,Incomplete,0
-RNQ476-01-A,647,6-10 Year,Toye,ECHO 2 Re-Consent,06/18/2019,6-10 Year,2024-02-24T00:00:00Z,2025-02-04T00:00:00Z,FALSE,,2019-06-18,,0,,
-RNQ476-01-A,647,6-10 Year,Toye,ECHO 2 v3.01 Re-Consent,06/18/2019,6-10 Year,2024-02-24T00:00:00Z,2025-02-04T00:00:00Z,FALSE,,2019-06-18,,0,,
-RNQ476-01-A,647,6-10 Year,Toye,ipa_scheduled,06/18/2019,6-10 Year,2024-02-24T00:00:00Z,2025-02-04T00:00:00Z,FALSE,,2019-06-18,,1,Incomplete,0
+RNQ476-01-A,647,6-10 Year,Toye,caregiver_survey,06/18/2019,6-10 Year,2024-02-24T00:00:00Z,2025-02-04T00:00:00Z,TRUE,2026-12-10,2019-06-18,7,1,Complete,1
+RNQ476-01-A,647,6-10 Year,Toye,child_survey,06/18/2019,6-10 Year,2024-02-24T00:00:00Z,2025-02-04T00:00:00Z,TRUE,2026-12-10,2019-06-18,7,0,Ineligible,1
+RNQ476-01-A,647,6-10 Year,Toye,ECHO 2 Re-Consent,06/18/2019,6-10 Year,2024-02-24T00:00:00Z,2025-02-04T00:00:00Z,TRUE,2026-12-10,2019-06-18,7,0,,
+RNQ476-01-A,647,6-10 Year,Toye,ECHO 2 v3.01 Re-Consent,06/18/2019,6-10 Year,2024-02-24T00:00:00Z,2025-02-04T00:00:00Z,TRUE,2026-12-10,2019-06-18,7,0,,
+RNQ476-01-A,647,6-10 Year,Toye,ipa_scheduled,06/18/2019,6-10 Year,2024-02-24T00:00:00Z,2025-02-04T00:00:00Z,TRUE,2026-12-10,2019-06-18,7,1,Incomplete,0
 RNV741-01-A,647,11-17 Year,Jo,caregiver_survey,09/04/2009,11-17 Year,,2024-05-10T00:00:00Z,TRUE,2026-04-28,2009-09-04,16,1,Complete,1
 RNV741-01-A,647,11-17 Year,Jo,child_survey,09/04/2009,11-17 Year,,2024-05-10T00:00:00Z,TRUE,2026-04-28,2009-09-04,16,1,Complete,1
 RNV741-01-A,647,11-17 Year,Jo,ECHO 2 Re-Consent,09/04/2009,11-17 Year,,2024-05-10T00:00:00Z,TRUE,2026-04-28,2009-09-04,16,0,,
 RNV741-01-A,647,11-17 Year,Jo,ECHO 2 v3.01 Re-Consent,09/04/2009,11-17 Year,,2024-05-10T00:00:00Z,TRUE,2026-04-28,2009-09-04,16,0,,
 RNV741-01-A,647,11-17 Year,Jo,ipa_scheduled,09/04/2009,11-17 Year,,2024-05-10T00:00:00Z,TRUE,2026-04-28,2009-09-04,16,1,Complete,1
-RPG412-01-A,153,Potential Participants,Jo,caregiver_survey,04/07/2009,Potential Participants,,,,,2009-04-07,,1,,
-RPG412-01-A,153,Potential Participants,Jo,child_survey,04/07/2009,Potential Participants,,,,,2009-04-07,,0,,
-RPG412-01-A,153,Potential Participants,Jo,ECHO 2 Re-Consent,04/07/2009,Potential Participants,,,,,2009-04-07,,1,,
-RPG412-01-A,153,Potential Participants,Jo,ECHO 2 v3.01 Re-Consent,04/07/2009,Potential Participants,,,,,2009-04-07,,0,,
-RPG412-01-A,153,Potential Participants,Jo,ipa_scheduled,04/07/2009,Potential Participants,,,,,2009-04-07,,1,,
+RPG412-01-A,153,Potential Participants,Jo,caregiver_survey,04/07/2009,11-17 Year,,2026-12-09T00:00:00Z,FALSE,,2009-04-07,,1,Incomplete,0
+RPG412-01-A,153,Potential Participants,Jo,child_survey,04/07/2009,11-17 Year,,2026-12-09T00:00:00Z,FALSE,,2009-04-07,,0,Incomplete,0
+RPG412-01-A,153,Potential Participants,Jo,ECHO 2 Re-Consent,04/07/2009,11-17 Year,,2026-12-09T00:00:00Z,FALSE,,2009-04-07,,1,Complete,1
+RPG412-01-A,153,Potential Participants,Jo,ECHO 2 v3.01 Re-Consent,04/07/2009,11-17 Year,,2026-12-09T00:00:00Z,FALSE,,2009-04-07,,0,,
+RPG412-01-A,153,Potential Participants,Jo,ipa_scheduled,04/07/2009,11-17 Year,,2026-12-09T00:00:00Z,FALSE,,2009-04-07,,1,Incomplete,0
 RPG520-01-A,153,11-17 Year,Jo,caregiver_survey,06/03/2013,11-17 Year,,2024-11-05T00:00:00Z,TRUE,2026-03-09,2013-06-03,12,1,Complete,1
 RPG520-01-A,153,11-17 Year,Jo,child_survey,06/03/2013,11-17 Year,,2024-11-05T00:00:00Z,TRUE,2026-03-09,2013-06-03,12,1,Complete,1
 RPG520-01-A,153,11-17 Year,Jo,ECHO 2 Re-Consent,06/03/2013,11-17 Year,,2024-11-05T00:00:00Z,TRUE,2026-03-09,2013-06-03,12,0,,
@@ -5019,11 +5019,11 @@ SFT216-01-A,251,Potential Participants,Jo,child_survey,01/05/2009,Potential Part
 SFT216-01-A,251,Potential Participants,Jo,ECHO 2 Re-Consent,01/05/2009,Potential Participants,,,,,2009-01-05,,1,,
 SFT216-01-A,251,Potential Participants,Jo,ECHO 2 v3.01 Re-Consent,01/05/2009,Potential Participants,,,,,2009-01-05,,0,,
 SFT216-01-A,251,Potential Participants,Jo,ipa_scheduled,01/05/2009,Potential Participants,,,,,2009-01-05,,1,,
-SGF025-01-A,756,11-17 Year,Jo,caregiver_survey,04/26/2014,11-17 Year,,2026-04-02T00:00:00Z,TRUE,2026-07-23,2014-04-26,12,1,Complete,1
-SGF025-01-A,756,11-17 Year,Jo,child_survey,04/26/2014,11-17 Year,,2026-04-02T00:00:00Z,TRUE,2026-07-23,2014-04-26,12,1,Complete,1
-SGF025-01-A,756,11-17 Year,Jo,ECHO 2 Re-Consent,04/26/2014,11-17 Year,,2026-04-02T00:00:00Z,TRUE,2026-07-23,2014-04-26,12,1,Complete,1
-SGF025-01-A,756,11-17 Year,Jo,ECHO 2 v3.01 Re-Consent,04/26/2014,11-17 Year,,2026-04-02T00:00:00Z,TRUE,2026-07-23,2014-04-26,12,0,,
-SGF025-01-A,756,11-17 Year,Jo,ipa_scheduled,04/26/2014,11-17 Year,,2026-04-02T00:00:00Z,TRUE,2026-07-23,2014-04-26,12,1,Incomplete,0
+SGF025-01-A,756,11-17 Year,Jo,caregiver_survey,04/26/2014,11-17 Year,2024-08-09T00:00:00Z,2026-04-02T00:00:00Z,TRUE,2026-07-23,2014-04-26,12,1,Complete,1
+SGF025-01-A,756,11-17 Year,Jo,child_survey,04/26/2014,11-17 Year,2024-08-09T00:00:00Z,2026-04-02T00:00:00Z,TRUE,2026-07-23,2014-04-26,12,1,Complete,1
+SGF025-01-A,756,11-17 Year,Jo,ECHO 2 Re-Consent,04/26/2014,11-17 Year,2024-08-09T00:00:00Z,2026-04-02T00:00:00Z,TRUE,2026-07-23,2014-04-26,12,0,,
+SGF025-01-A,756,11-17 Year,Jo,ECHO 2 v3.01 Re-Consent,04/26/2014,11-17 Year,2024-08-09T00:00:00Z,2026-04-02T00:00:00Z,TRUE,2026-07-23,2014-04-26,12,1,Complete,1
+SGF025-01-A,756,11-17 Year,Jo,ipa_scheduled,04/26/2014,11-17 Year,2024-08-09T00:00:00Z,2026-04-02T00:00:00Z,TRUE,2026-07-23,2014-04-26,12,1,Incomplete,0
 SGF025-02-A,789,11-17 Year,Jo,caregiver_survey,10/01/2015,11-17 Year,,2024-08-28T00:00:00Z,TRUE,2026-07-23,2015-10-01,10,1,Complete,1
 SGF025-02-A,789,11-17 Year,Jo,child_survey,10/01/2015,11-17 Year,,2024-08-28T00:00:00Z,TRUE,2026-07-23,2015-10-01,10,1,Complete,1
 SGF025-02-A,789,11-17 Year,Jo,ECHO 2 Re-Consent,10/01/2015,11-17 Year,,2024-08-28T00:00:00Z,TRUE,2026-07-23,2015-10-01,10,0,,
@@ -5118,7 +5118,7 @@ SNJ492-01-N,825,11-17 Year,Jo,caregiver_survey,08/25/2010,11-17 Year,,2024-09-11
 SNJ492-01-N,825,11-17 Year,Jo,child_survey,08/25/2010,11-17 Year,,2024-09-11T00:00:00Z,TRUE,2026-05-10,2010-08-25,15,1,Complete,1
 SNJ492-01-N,825,11-17 Year,Jo,ECHO 2 Re-Consent,08/25/2010,11-17 Year,,2024-09-11T00:00:00Z,TRUE,2026-05-10,2010-08-25,15,0,,
 SNJ492-01-N,825,11-17 Year,Jo,ECHO 2 v3.01 Re-Consent,08/25/2010,11-17 Year,,2024-09-11T00:00:00Z,TRUE,2026-05-10,2010-08-25,15,0,,
-SNJ492-01-N,825,11-17 Year,Jo,ipa_scheduled,08/25/2010,11-17 Year,,2024-09-11T00:00:00Z,TRUE,2026-05-10,2010-08-25,15,1,Complete,1
+SNJ492-01-N,825,11-17 Year,Jo,ipa_scheduled,08/25/2010,11-17 Year,,2024-09-11T00:00:00Z,TRUE,2026-05-10,2010-08-25,15,1,Incomplete,0
 SNV833-01-A,746,11-17 Year,Jo,caregiver_survey,03/19/2009,11-17 Year,2024-01-28T00:00:00Z,2025-02-28T00:00:00Z,TRUE,2026-04-28,2009-03-19,17,1,Complete,1
 SNV833-01-A,746,11-17 Year,Jo,child_survey,03/19/2009,11-17 Year,2024-01-28T00:00:00Z,2025-02-28T00:00:00Z,TRUE,2026-04-28,2009-03-19,17,1,Complete,1
 SNV833-01-A,746,11-17 Year,Jo,ECHO 2 Re-Consent,03/19/2009,11-17 Year,2024-01-28T00:00:00Z,2025-02-28T00:00:00Z,TRUE,2026-04-28,2009-03-19,17,0,,
@@ -5214,11 +5214,11 @@ SWX990-01-A,241,3-5 Year,Nicole,child_survey,04/12/2023,3-5 Year,,2024-10-23T00:
 SWX990-01-A,241,3-5 Year,Nicole,ECHO 2 Re-Consent,04/12/2023,3-5 Year,,2024-10-23T00:00:00Z,TRUE,2026-05-12,2023-04-12,3,0,,
 SWX990-01-A,241,3-5 Year,Nicole,ECHO 2 v3.01 Re-Consent,04/12/2023,3-5 Year,,2024-10-23T00:00:00Z,TRUE,2026-05-12,2023-04-12,3,0,,
 SWX990-01-A,241,3-5 Year,Nicole,ipa_scheduled,04/12/2023,3-5 Year,,2024-10-23T00:00:00Z,TRUE,2026-05-12,2023-04-12,3,1,Complete,1
-SXJ131-01-A,383,6-10 Year,Jody,caregiver_survey,06/28/2016,6-10 Year,2024-02-09T00:00:00Z,2025-02-09T00:00:00Z,FALSE,,2016-06-28,,1,Incomplete,0
-SXJ131-01-A,383,6-10 Year,Jody,child_survey,06/28/2016,6-10 Year,2024-02-09T00:00:00Z,2025-02-09T00:00:00Z,FALSE,,2016-06-28,,0,Incomplete,0
-SXJ131-01-A,383,6-10 Year,Jody,ECHO 2 Re-Consent,06/28/2016,6-10 Year,2024-02-09T00:00:00Z,2025-02-09T00:00:00Z,FALSE,,2016-06-28,,0,,
-SXJ131-01-A,383,6-10 Year,Jody,ECHO 2 v3.01 Re-Consent,06/28/2016,6-10 Year,2024-02-09T00:00:00Z,2025-02-09T00:00:00Z,FALSE,,2016-06-28,,0,,
-SXJ131-01-A,383,6-10 Year,Jody,ipa_scheduled,06/28/2016,6-10 Year,2024-02-09T00:00:00Z,2025-02-09T00:00:00Z,FALSE,,2016-06-28,,1,Complete,1
+SXJ131-01-A,383,6-10 Year,Jody,caregiver_survey,06/28/2016,6-10 Year,2024-02-09T00:00:00Z,2025-02-09T00:00:00Z,TRUE,2026-12-09,2016-06-28,10,1,Complete,1
+SXJ131-01-A,383,6-10 Year,Jody,child_survey,06/28/2016,6-10 Year,2024-02-09T00:00:00Z,2025-02-09T00:00:00Z,TRUE,2026-12-09,2016-06-28,10,1,Complete,1
+SXJ131-01-A,383,6-10 Year,Jody,ECHO 2 Re-Consent,06/28/2016,6-10 Year,2024-02-09T00:00:00Z,2025-02-09T00:00:00Z,TRUE,2026-12-09,2016-06-28,10,0,,
+SXJ131-01-A,383,6-10 Year,Jody,ECHO 2 v3.01 Re-Consent,06/28/2016,6-10 Year,2024-02-09T00:00:00Z,2025-02-09T00:00:00Z,TRUE,2026-12-09,2016-06-28,10,0,,
+SXJ131-01-A,383,6-10 Year,Jody,ipa_scheduled,06/28/2016,6-10 Year,2024-02-09T00:00:00Z,2025-02-09T00:00:00Z,TRUE,2026-12-09,2016-06-28,10,1,Complete,1
 SXX873-01-A,274,Potential Participants,Jody,caregiver_survey,,,,,,,,,0,,
 SXX873-01-A,274,Potential Participants,Jody,child_survey,,,,,,,,,0,,
 SXX873-01-A,274,Potential Participants,Jody,ECHO 2 Re-Consent,,,,,,,,,0,,
@@ -5274,11 +5274,11 @@ TCK376-01-A,119,11-17 Year,Jo,child_survey,04/06/2012,11-17 Year,,2024-06-04T00:
 TCK376-01-A,119,11-17 Year,Jo,ECHO 2 Re-Consent,04/06/2012,11-17 Year,,2024-06-04T00:00:00Z,FALSE,,2012-04-06,,0,,
 TCK376-01-A,119,11-17 Year,Jo,ECHO 2 v3.01 Re-Consent,04/06/2012,11-17 Year,,2024-06-04T00:00:00Z,FALSE,,2012-04-06,,0,,
 TCK376-01-A,119,11-17 Year,Jo,ipa_scheduled,04/06/2012,11-17 Year,,2024-06-04T00:00:00Z,FALSE,,2012-04-06,,1,Incomplete,0
-TCS680-01-A,317,3-5 Year,Nicole,caregiver_survey,12/06/2022,3-5 Year,2024-02-15T00:00:00Z,2025-12-12T00:00:00Z,FALSE,,2022-12-06,,1,Incomplete,0
-TCS680-01-A,317,3-5 Year,Nicole,child_survey,12/06/2022,3-5 Year,2024-02-15T00:00:00Z,2025-12-12T00:00:00Z,FALSE,,2022-12-06,,0,,
-TCS680-01-A,317,3-5 Year,Nicole,ECHO 2 Re-Consent,12/06/2022,3-5 Year,2024-02-15T00:00:00Z,2025-12-12T00:00:00Z,FALSE,,2022-12-06,,0,,
-TCS680-01-A,317,3-5 Year,Nicole,ECHO 2 v3.01 Re-Consent,12/06/2022,3-5 Year,2024-02-15T00:00:00Z,2025-12-12T00:00:00Z,FALSE,,2022-12-06,,0,,
-TCS680-01-A,317,3-5 Year,Nicole,ipa_scheduled,12/06/2022,3-5 Year,2024-02-15T00:00:00Z,2025-12-12T00:00:00Z,FALSE,,2022-12-06,,1,Incomplete,0
+TCS680-01-A,317,3-5 Year,Nicole,caregiver_survey,12/06/2022,3-5 Year,2024-02-15T00:00:00Z,2025-12-12T00:00:00Z,TRUE,2026-12-11,2022-12-06,4,1,Complete,1
+TCS680-01-A,317,3-5 Year,Nicole,child_survey,12/06/2022,3-5 Year,2024-02-15T00:00:00Z,2025-12-12T00:00:00Z,TRUE,2026-12-11,2022-12-06,4,0,,
+TCS680-01-A,317,3-5 Year,Nicole,ECHO 2 Re-Consent,12/06/2022,3-5 Year,2024-02-15T00:00:00Z,2025-12-12T00:00:00Z,TRUE,2026-12-11,2022-12-06,4,0,,
+TCS680-01-A,317,3-5 Year,Nicole,ECHO 2 v3.01 Re-Consent,12/06/2022,3-5 Year,2024-02-15T00:00:00Z,2025-12-12T00:00:00Z,TRUE,2026-12-11,2022-12-06,4,0,,
+TCS680-01-A,317,3-5 Year,Nicole,ipa_scheduled,12/06/2022,3-5 Year,2024-02-15T00:00:00Z,2025-12-12T00:00:00Z,TRUE,2026-12-11,2022-12-06,4,1,Incomplete,0
 TDC851-01-A,822,6-10 Year,Toye,caregiver_survey,09/08/2020,6-10 Year,2024-02-03T00:00:00Z,2026-12-04T00:00:00Z,TRUE,2026-12-07,2020-09-08,6,1,Complete,1
 TDC851-01-A,822,6-10 Year,Toye,child_survey,09/08/2020,6-10 Year,2024-02-03T00:00:00Z,2026-12-04T00:00:00Z,TRUE,2026-12-07,2020-09-08,6,0,Ineligible,1
 TDC851-01-A,822,6-10 Year,Toye,ECHO 2 Re-Consent,09/08/2020,6-10 Year,2024-02-03T00:00:00Z,2026-12-04T00:00:00Z,TRUE,2026-12-07,2020-09-08,6,0,,
@@ -5324,11 +5324,11 @@ TGC340-01-A,690,3-5 Year,Nicole,child_survey,02/07/2022,3-5 Year,2024-04-02T00:0
 TGC340-01-A,690,3-5 Year,Nicole,ECHO 2 Re-Consent,02/07/2022,3-5 Year,2024-04-02T00:00:00Z,,FALSE,,2022-02-07,,0,,
 TGC340-01-A,690,3-5 Year,Nicole,ECHO 2 v3.01 Re-Consent,02/07/2022,3-5 Year,2024-04-02T00:00:00Z,,FALSE,,2022-02-07,,1,Incomplete,0
 TGC340-01-A,690,3-5 Year,Nicole,ipa_scheduled,02/07/2022,3-5 Year,2024-04-02T00:00:00Z,,FALSE,,2022-02-07,,1,Incomplete,0
-TGD969-01-A,284,11-17 Year,Jo,caregiver_survey,11/28/2012,11-17 Year,,2026-03-10T00:00:00Z,TRUE,2026-03-11,2012-11-28,13,1,Complete,1
-TGD969-01-A,284,11-17 Year,Jo,child_survey,11/28/2012,11-17 Year,,2026-03-10T00:00:00Z,TRUE,2026-03-11,2012-11-28,13,1,Complete,1
-TGD969-01-A,284,11-17 Year,Jo,ECHO 2 Re-Consent,11/28/2012,11-17 Year,,2026-03-10T00:00:00Z,TRUE,2026-03-11,2012-11-28,13,1,Complete,1
-TGD969-01-A,284,11-17 Year,Jo,ECHO 2 v3.01 Re-Consent,11/28/2012,11-17 Year,,2026-03-10T00:00:00Z,TRUE,2026-03-11,2012-11-28,13,0,,
-TGD969-01-A,284,11-17 Year,Jo,ipa_scheduled,11/28/2012,11-17 Year,,2026-03-10T00:00:00Z,TRUE,2026-03-11,2012-11-28,13,1,Complete,1
+TGD969-01-A,284,11-17 Year,Jo,caregiver_survey,11/28/2012,11-17 Year,,2024-10-15T00:00:00Z,TRUE,2026-03-11,2012-11-28,13,1,Complete,1
+TGD969-01-A,284,11-17 Year,Jo,child_survey,11/28/2012,11-17 Year,,2024-10-15T00:00:00Z,TRUE,2026-03-11,2012-11-28,13,1,Complete,1
+TGD969-01-A,284,11-17 Year,Jo,ECHO 2 Re-Consent,11/28/2012,11-17 Year,,2024-10-15T00:00:00Z,TRUE,2026-03-11,2012-11-28,13,0,,
+TGD969-01-A,284,11-17 Year,Jo,ECHO 2 v3.01 Re-Consent,11/28/2012,11-17 Year,,2024-10-15T00:00:00Z,TRUE,2026-03-11,2012-11-28,13,0,,
+TGD969-01-A,284,11-17 Year,Jo,ipa_scheduled,11/28/2012,11-17 Year,,2024-10-15T00:00:00Z,TRUE,2026-03-11,2012-11-28,13,1,Complete,1
 TGF485-01-A,119,Potential Participants,Jo,caregiver_survey,09/16/2009,Potential Participants,,,,,2009-09-16,,1,,
 TGF485-01-A,119,Potential Participants,Jo,child_survey,09/16/2009,Potential Participants,,,,,2009-09-16,,0,,
 TGF485-01-A,119,Potential Participants,Jo,ECHO 2 Re-Consent,09/16/2009,Potential Participants,,,,,2009-09-16,,1,,
@@ -5400,7 +5400,7 @@ TKH567-01-A,350,Potential Participants,Jody,ECHO 2 Re-Consent,08/26/2018,6-10 Ye
 TKH567-01-A,350,Potential Participants,Jody,ECHO 2 v3.01 Re-Consent,08/26/2018,6-10 Year,,2026-12-03T00:00:00Z,TRUE,2026-12-04,2018-08-26,8,0,,
 TKH567-01-A,350,Potential Participants,Jody,ipa_scheduled,08/26/2018,6-10 Year,,2026-12-03T00:00:00Z,TRUE,2026-12-04,2018-08-26,8,1,Complete,1
 TKM003-01-A,120,11-17 Year,Jo,caregiver_survey,09/03/2010,11-17 Year,,2025-04-02T00:00:00Z,TRUE,2026-12-07,2010-09-03,16,1,Complete,1
-TKM003-01-A,120,11-17 Year,Jo,child_survey,09/03/2010,11-17 Year,,2025-04-02T00:00:00Z,TRUE,2026-12-07,2010-09-03,16,1,Incomplete,0
+TKM003-01-A,120,11-17 Year,Jo,child_survey,09/03/2010,11-17 Year,,2025-04-02T00:00:00Z,TRUE,2026-12-07,2010-09-03,16,1,Complete,1
 TKM003-01-A,120,11-17 Year,Jo,ECHO 2 Re-Consent,09/03/2010,11-17 Year,,2025-04-02T00:00:00Z,TRUE,2026-12-07,2010-09-03,16,0,,
 TKM003-01-A,120,11-17 Year,Jo,ECHO 2 v3.01 Re-Consent,09/03/2010,11-17 Year,,2025-04-02T00:00:00Z,TRUE,2026-12-07,2010-09-03,16,0,,
 TKM003-01-A,120,11-17 Year,Jo,ipa_scheduled,09/03/2010,11-17 Year,,2025-04-02T00:00:00Z,TRUE,2026-12-07,2010-09-03,16,1,Incomplete,0
@@ -5424,11 +5424,11 @@ TLP747-01-A,647,6-10 Year,Jody,child_survey,10/10/2018,6-10 Year,,2024-07-16T00:
 TLP747-01-A,647,6-10 Year,Jody,ECHO 2 Re-Consent,10/10/2018,6-10 Year,,2024-07-16T00:00:00Z,TRUE,2026-02-23,2018-10-10,7,0,,
 TLP747-01-A,647,6-10 Year,Jody,ECHO 2 v3.01 Re-Consent,10/10/2018,6-10 Year,,2024-07-16T00:00:00Z,TRUE,2026-02-23,2018-10-10,7,0,,
 TLP747-01-A,647,6-10 Year,Jody,ipa_scheduled,10/10/2018,6-10 Year,,2024-07-16T00:00:00Z,TRUE,2026-02-23,2018-10-10,7,1,Complete,1
-TLS032-01-A,317,Potential Participants,Jo,caregiver_survey,09/07/2013,Potential Participants,,,,,2013-09-07,,1,,
-TLS032-01-A,317,Potential Participants,Jo,child_survey,09/07/2013,Potential Participants,,,,,2013-09-07,,0,,
-TLS032-01-A,317,Potential Participants,Jo,ECHO 2 Re-Consent,09/07/2013,Potential Participants,,,,,2013-09-07,,1,,
-TLS032-01-A,317,Potential Participants,Jo,ECHO 2 v3.01 Re-Consent,09/07/2013,Potential Participants,,,,,2013-09-07,,0,,
-TLS032-01-A,317,Potential Participants,Jo,ipa_scheduled,09/07/2013,Potential Participants,,,,,2013-09-07,,1,,
+TLS032-01-A,317,Potential Participants,Jo,caregiver_survey,09/07/2013,11-17 Year,,2026-12-09T00:00:00Z,TRUE,2026-12-10,2013-09-07,13,1,Complete,1
+TLS032-01-A,317,Potential Participants,Jo,child_survey,09/07/2013,11-17 Year,,2026-12-09T00:00:00Z,TRUE,2026-12-10,2013-09-07,13,1,Complete,1
+TLS032-01-A,317,Potential Participants,Jo,ECHO 2 Re-Consent,09/07/2013,11-17 Year,,2026-12-09T00:00:00Z,TRUE,2026-12-10,2013-09-07,13,1,Complete,1
+TLS032-01-A,317,Potential Participants,Jo,ECHO 2 v3.01 Re-Consent,09/07/2013,11-17 Year,,2026-12-09T00:00:00Z,TRUE,2026-12-10,2013-09-07,13,0,,
+TLS032-01-A,317,Potential Participants,Jo,ipa_scheduled,09/07/2013,11-17 Year,,2026-12-09T00:00:00Z,TRUE,2026-12-10,2013-09-07,13,1,Incomplete,0
 TLX734-01-A,779,Potential Participants,Nicole,caregiver_survey,11/11/2021,Potential Participants,,,,,2021-11-11,,1,,
 TLX734-01-A,779,Potential Participants,Nicole,child_survey,11/11/2021,Potential Participants,,,,,2021-11-11,,0,,
 TLX734-01-A,779,Potential Participants,Nicole,ECHO 2 Re-Consent,11/11/2021,Potential Participants,,,,,2021-11-11,,1,,
@@ -5459,11 +5459,11 @@ TNQ544-01-A,581,Potential Participants,Amy,child_survey,12/27/2018,Potential Par
 TNQ544-01-A,581,Potential Participants,Amy,ECHO 2 Re-Consent,12/27/2018,Potential Participants,,,,,2018-12-27,,1,,
 TNQ544-01-A,581,Potential Participants,Amy,ECHO 2 v3.01 Re-Consent,12/27/2018,Potential Participants,,,,,2018-12-27,,0,,
 TNQ544-01-A,581,Potential Participants,Amy,ipa_scheduled,12/27/2018,Potential Participants,,,,,2018-12-27,,1,,
-TNR204-01-A,383,6-10 Year,Jody,caregiver_survey,12/09/2016,6-10 Year,2024-04-27T00:00:00Z,2025-02-26T00:00:00Z,FALSE,,2016-12-09,,1,Incomplete,0
-TNR204-01-A,383,6-10 Year,Jody,child_survey,12/09/2016,6-10 Year,2024-04-27T00:00:00Z,2025-02-26T00:00:00Z,FALSE,,2016-12-09,,0,Incomplete,0
-TNR204-01-A,383,6-10 Year,Jody,ECHO 2 Re-Consent,12/09/2016,6-10 Year,2024-04-27T00:00:00Z,2025-02-26T00:00:00Z,FALSE,,2016-12-09,,0,,
-TNR204-01-A,383,6-10 Year,Jody,ECHO 2 v3.01 Re-Consent,12/09/2016,6-10 Year,2024-04-27T00:00:00Z,2025-02-26T00:00:00Z,FALSE,,2016-12-09,,0,,
-TNR204-01-A,383,6-10 Year,Jody,ipa_scheduled,12/09/2016,6-10 Year,2024-04-27T00:00:00Z,2025-02-26T00:00:00Z,FALSE,,2016-12-09,,1,Incomplete,0
+TNR204-01-A,383,6-10 Year,Jody,caregiver_survey,12/09/2016,6-10 Year,2024-04-27T00:00:00Z,2025-02-26T00:00:00Z,TRUE,2026-12-14,2016-12-09,10,1,Complete,1
+TNR204-01-A,383,6-10 Year,Jody,child_survey,12/09/2016,6-10 Year,2024-04-27T00:00:00Z,2025-02-26T00:00:00Z,TRUE,2026-12-14,2016-12-09,10,1,Complete,1
+TNR204-01-A,383,6-10 Year,Jody,ECHO 2 Re-Consent,12/09/2016,6-10 Year,2024-04-27T00:00:00Z,2025-02-26T00:00:00Z,TRUE,2026-12-14,2016-12-09,10,0,,
+TNR204-01-A,383,6-10 Year,Jody,ECHO 2 v3.01 Re-Consent,12/09/2016,6-10 Year,2024-04-27T00:00:00Z,2025-02-26T00:00:00Z,TRUE,2026-12-14,2016-12-09,10,0,,
+TNR204-01-A,383,6-10 Year,Jody,ipa_scheduled,12/09/2016,6-10 Year,2024-04-27T00:00:00Z,2025-02-26T00:00:00Z,TRUE,2026-12-14,2016-12-09,10,1,Incomplete,0
 TNW752-01-A,812,6-10 Year,Jody,caregiver_survey,06/25/2019,6-10 Year,,2024-08-12T00:00:00Z,TRUE,2026-05-28,2019-06-25,6,1,Complete,1
 TNW752-01-A,812,6-10 Year,Jody,child_survey,06/25/2019,6-10 Year,,2024-08-12T00:00:00Z,TRUE,2026-05-28,2019-06-25,6,0,Complete,1
 TNW752-01-A,812,6-10 Year,Jody,ECHO 2 Re-Consent,06/25/2019,6-10 Year,,2024-08-12T00:00:00Z,TRUE,2026-05-28,2019-06-25,6,0,,
@@ -5494,11 +5494,11 @@ TQC990-01-A,383,11-17 Year,Jo,child_survey,07/18/2012,11-17 Year,,2024-08-14T00:
 TQC990-01-A,383,11-17 Year,Jo,ECHO 2 Re-Consent,07/18/2012,11-17 Year,,2024-08-14T00:00:00Z,TRUE,2026-04-20,2012-07-18,13,0,,
 TQC990-01-A,383,11-17 Year,Jo,ECHO 2 v3.01 Re-Consent,07/18/2012,11-17 Year,,2024-08-14T00:00:00Z,TRUE,2026-04-20,2012-07-18,13,0,,
 TQC990-01-A,383,11-17 Year,Jo,ipa_scheduled,07/18/2012,11-17 Year,,2024-08-14T00:00:00Z,TRUE,2026-04-20,2012-07-18,13,1,Complete,1
-TQQ027-01-A,548,Potential Participants,Jody,caregiver_survey,12/28/2019,6-10 Year,,2026-05-04T00:00:00Z,FALSE,,2019-12-28,,1,Incomplete,0
-TQQ027-01-A,548,Potential Participants,Jody,child_survey,12/28/2019,6-10 Year,,2026-05-04T00:00:00Z,FALSE,,2019-12-28,,0,Incomplete,0
-TQQ027-01-A,548,Potential Participants,Jody,ECHO 2 Re-Consent,12/28/2019,6-10 Year,,2026-05-04T00:00:00Z,FALSE,,2019-12-28,,1,Complete,1
-TQQ027-01-A,548,Potential Participants,Jody,ECHO 2 v3.01 Re-Consent,12/28/2019,6-10 Year,,2026-05-04T00:00:00Z,FALSE,,2019-12-28,,0,,
-TQQ027-01-A,548,Potential Participants,Jody,ipa_scheduled,12/28/2019,6-10 Year,,2026-05-04T00:00:00Z,FALSE,,2019-12-28,,1,Incomplete,0
+TQQ027-01-A,548,Potential Participants,Jody,caregiver_survey,12/28/2019,6-10 Year,,2026-05-04T00:00:00Z,TRUE,2026-12-10,2019-12-28,6,1,Complete,1
+TQQ027-01-A,548,Potential Participants,Jody,child_survey,12/28/2019,6-10 Year,,2026-05-04T00:00:00Z,TRUE,2026-12-10,2019-12-28,6,0,Ineligible,1
+TQQ027-01-A,548,Potential Participants,Jody,ECHO 2 Re-Consent,12/28/2019,6-10 Year,,2026-05-04T00:00:00Z,TRUE,2026-12-10,2019-12-28,6,1,Complete,1
+TQQ027-01-A,548,Potential Participants,Jody,ECHO 2 v3.01 Re-Consent,12/28/2019,6-10 Year,,2026-05-04T00:00:00Z,TRUE,2026-12-10,2019-12-28,6,0,,
+TQQ027-01-A,548,Potential Participants,Jody,ipa_scheduled,12/28/2019,6-10 Year,,2026-05-04T00:00:00Z,TRUE,2026-12-10,2019-12-28,6,1,Incomplete,0
 TQQ111-01-A,350,Potential Participants,Jody,caregiver_survey,09/06/2018,Withdrawn,,,,,2018-09-06,,0,,
 TQQ111-01-A,350,Potential Participants,Jody,child_survey,09/06/2018,Withdrawn,,,,,2018-09-06,,0,,
 TQQ111-01-A,350,Potential Participants,Jody,ECHO 2 Re-Consent,09/06/2018,Withdrawn,,,,,2018-09-06,,0,,
@@ -5624,11 +5624,11 @@ TWT305-01-A,812,6-10 Year,Jody,child_survey,09/05/2018,6-10 Year,2024-03-11T00:0
 TWT305-01-A,812,6-10 Year,Jody,ECHO 2 Re-Consent,09/05/2018,6-10 Year,2024-03-11T00:00:00Z,2025-03-10T00:00:00Z,TRUE,2026-04-15,2018-09-05,7,0,,
 TWT305-01-A,812,6-10 Year,Jody,ECHO 2 v3.01 Re-Consent,09/05/2018,6-10 Year,2024-03-11T00:00:00Z,2025-03-10T00:00:00Z,TRUE,2026-04-15,2018-09-05,7,0,,
 TWT305-01-A,812,6-10 Year,Jody,ipa_scheduled,09/05/2018,6-10 Year,2024-03-11T00:00:00Z,2025-03-10T00:00:00Z,TRUE,2026-04-15,2018-09-05,7,1,Complete,1
-TXF197-01-A,680,6-10 Year,Jody,caregiver_survey,09/01/2016,6-10 Year,2024-02-05T00:00:00Z,2025-02-12T00:00:00Z,FALSE,,2016-09-01,,1,Incomplete,0
-TXF197-01-A,680,6-10 Year,Jody,child_survey,09/01/2016,6-10 Year,2024-02-05T00:00:00Z,2025-02-12T00:00:00Z,FALSE,,2016-09-01,,0,Incomplete,0
-TXF197-01-A,680,6-10 Year,Jody,ECHO 2 Re-Consent,09/01/2016,6-10 Year,2024-02-05T00:00:00Z,2025-02-12T00:00:00Z,FALSE,,2016-09-01,,0,,
-TXF197-01-A,680,6-10 Year,Jody,ECHO 2 v3.01 Re-Consent,09/01/2016,6-10 Year,2024-02-05T00:00:00Z,2025-02-12T00:00:00Z,FALSE,,2016-09-01,,0,,
-TXF197-01-A,680,6-10 Year,Jody,ipa_scheduled,09/01/2016,6-10 Year,2024-02-05T00:00:00Z,2025-02-12T00:00:00Z,FALSE,,2016-09-01,,1,Complete,1
+TXF197-01-A,680,6-10 Year,Jody,caregiver_survey,09/01/2016,6-10 Year,2024-02-05T00:00:00Z,2025-02-12T00:00:00Z,TRUE,2026-12-10,2016-09-01,10,1,Complete,1
+TXF197-01-A,680,6-10 Year,Jody,child_survey,09/01/2016,6-10 Year,2024-02-05T00:00:00Z,2025-02-12T00:00:00Z,TRUE,2026-12-10,2016-09-01,10,1,Complete,1
+TXF197-01-A,680,6-10 Year,Jody,ECHO 2 Re-Consent,09/01/2016,6-10 Year,2024-02-05T00:00:00Z,2025-02-12T00:00:00Z,TRUE,2026-12-10,2016-09-01,10,0,,
+TXF197-01-A,680,6-10 Year,Jody,ECHO 2 v3.01 Re-Consent,09/01/2016,6-10 Year,2024-02-05T00:00:00Z,2025-02-12T00:00:00Z,TRUE,2026-12-10,2016-09-01,10,0,,
+TXF197-01-A,680,6-10 Year,Jody,ipa_scheduled,09/01/2016,6-10 Year,2024-02-05T00:00:00Z,2025-02-12T00:00:00Z,TRUE,2026-12-10,2016-09-01,10,1,Complete,1
 TXK539-01-A,845,3-5 Year,Nicole,caregiver_survey,11/12/2021,3-5 Year,2024-01-30T00:00:00Z,2025-04-16T00:00:00Z,TRUE,2026-04-27,2021-11-12,4,1,Complete,1
 TXK539-01-A,845,3-5 Year,Nicole,child_survey,11/12/2021,3-5 Year,2024-01-30T00:00:00Z,2025-04-16T00:00:00Z,TRUE,2026-04-27,2021-11-12,4,0,,
 TXK539-01-A,845,3-5 Year,Nicole,ECHO 2 Re-Consent,11/12/2021,3-5 Year,2024-01-30T00:00:00Z,2025-04-16T00:00:00Z,TRUE,2026-04-27,2021-11-12,4,0,,
@@ -5639,11 +5639,11 @@ TXR417-01-A,911,11-17 Year,Jo,child_survey,03/24/2012,11-17 Year,,2024-11-05T00:
 TXR417-01-A,911,11-17 Year,Jo,ECHO 2 Re-Consent,03/24/2012,11-17 Year,,2024-11-05T00:00:00Z,TRUE,2026-03-27,2012-03-24,14,0,,
 TXR417-01-A,911,11-17 Year,Jo,ECHO 2 v3.01 Re-Consent,03/24/2012,11-17 Year,,2024-11-05T00:00:00Z,TRUE,2026-03-27,2012-03-24,14,0,,
 TXR417-01-A,911,11-17 Year,Jo,ipa_scheduled,03/24/2012,11-17 Year,,2024-11-05T00:00:00Z,TRUE,2026-03-27,2012-03-24,14,1,Complete,1
-TXS292-01-A,977,3-5 Year,Nicole,caregiver_survey,09/26/2022,3-5 Year,2024-02-01T00:00:00Z,2024-12-09T00:00:00Z,FALSE,,2022-09-26,,1,Incomplete,0
-TXS292-01-A,977,3-5 Year,Nicole,child_survey,09/26/2022,3-5 Year,2024-02-01T00:00:00Z,2024-12-09T00:00:00Z,FALSE,,2022-09-26,,0,,
-TXS292-01-A,977,3-5 Year,Nicole,ECHO 2 Re-Consent,09/26/2022,3-5 Year,2024-02-01T00:00:00Z,2024-12-09T00:00:00Z,FALSE,,2022-09-26,,0,,
-TXS292-01-A,977,3-5 Year,Nicole,ECHO 2 v3.01 Re-Consent,09/26/2022,3-5 Year,2024-02-01T00:00:00Z,2024-12-09T00:00:00Z,FALSE,,2022-09-26,,0,,
-TXS292-01-A,977,3-5 Year,Nicole,ipa_scheduled,09/26/2022,3-5 Year,2024-02-01T00:00:00Z,2024-12-09T00:00:00Z,FALSE,,2022-09-26,,1,Incomplete,0
+TXS292-01-A,977,3-5 Year,Nicole,caregiver_survey,09/26/2022,3-5 Year,2024-02-01T00:00:00Z,2024-12-09T00:00:00Z,TRUE,2026-12-11,2022-09-26,4,1,Complete,1
+TXS292-01-A,977,3-5 Year,Nicole,child_survey,09/26/2022,3-5 Year,2024-02-01T00:00:00Z,2024-12-09T00:00:00Z,TRUE,2026-12-11,2022-09-26,4,0,,
+TXS292-01-A,977,3-5 Year,Nicole,ECHO 2 Re-Consent,09/26/2022,3-5 Year,2024-02-01T00:00:00Z,2024-12-09T00:00:00Z,TRUE,2026-12-11,2022-09-26,4,0,,
+TXS292-01-A,977,3-5 Year,Nicole,ECHO 2 v3.01 Re-Consent,09/26/2022,3-5 Year,2024-02-01T00:00:00Z,2024-12-09T00:00:00Z,TRUE,2026-12-11,2022-09-26,4,0,,
+TXS292-01-A,977,3-5 Year,Nicole,ipa_scheduled,09/26/2022,3-5 Year,2024-02-01T00:00:00Z,2024-12-09T00:00:00Z,TRUE,2026-12-11,2022-09-26,4,1,Incomplete,0
 TYJ533-01-A,647,11-17 Year,Jo,caregiver_survey,01/28/2015,11-17 Year,2024-04-16T00:00:00Z,2025-02-25T00:00:00Z,TRUE,2026-03-24,2015-01-28,11,1,Complete,1
 TYJ533-01-A,647,11-17 Year,Jo,child_survey,01/28/2015,11-17 Year,2024-04-16T00:00:00Z,2025-02-25T00:00:00Z,TRUE,2026-03-24,2015-01-28,11,1,Complete,1
 TYJ533-01-A,647,11-17 Year,Jo,ECHO 2 Re-Consent,01/28/2015,11-17 Year,2024-04-16T00:00:00Z,2025-02-25T00:00:00Z,TRUE,2026-03-24,2015-01-28,11,0,,
@@ -5774,11 +5774,11 @@ VHR369-01-A,647,6-10 Year,Amy,child_survey,02/03/2019,6-10 Year,2024-02-08T00:00
 VHR369-01-A,647,6-10 Year,Amy,ECHO 2 Re-Consent,02/03/2019,6-10 Year,2024-02-08T00:00:00Z,2025-02-12T00:00:00Z,TRUE,2026-02-13,2019-02-03,7,0,,
 VHR369-01-A,647,6-10 Year,Amy,ECHO 2 v3.01 Re-Consent,02/03/2019,6-10 Year,2024-02-08T00:00:00Z,2025-02-12T00:00:00Z,TRUE,2026-02-13,2019-02-03,7,0,,
 VHR369-01-A,647,6-10 Year,Amy,ipa_scheduled,02/03/2019,6-10 Year,2024-02-08T00:00:00Z,2025-02-12T00:00:00Z,TRUE,2026-02-13,2019-02-03,7,1,Incomplete,0
-VJH812-01-A,152,Potential Participants,Nicole,caregiver_survey,08/31/2022,3-5 Year,,,FALSE,,2022-08-31,,1,Incomplete,0
-VJH812-01-A,152,Potential Participants,Nicole,child_survey,08/31/2022,3-5 Year,,,FALSE,,2022-08-31,,0,,
-VJH812-01-A,152,Potential Participants,Nicole,ECHO 2 Re-Consent,08/31/2022,3-5 Year,,,FALSE,,2022-08-31,,0,,
-VJH812-01-A,152,Potential Participants,Nicole,ECHO 2 v3.01 Re-Consent,08/31/2022,3-5 Year,,,FALSE,,2022-08-31,,0,,
-VJH812-01-A,152,Potential Participants,Nicole,ipa_scheduled,08/31/2022,3-5 Year,,,FALSE,,2022-08-31,,1,Incomplete,0
+VJH812-01-A,152,Potential Participants,Nicole,caregiver_survey,08/31/2022,3-5 Year,,2026-12-07T00:00:00Z,TRUE,2026-12-09,2022-08-31,4,1,Complete,1
+VJH812-01-A,152,Potential Participants,Nicole,child_survey,08/31/2022,3-5 Year,,2026-12-07T00:00:00Z,TRUE,2026-12-09,2022-08-31,4,0,,
+VJH812-01-A,152,Potential Participants,Nicole,ECHO 2 Re-Consent,08/31/2022,3-5 Year,,2026-12-07T00:00:00Z,TRUE,2026-12-09,2022-08-31,4,1,Complete,1
+VJH812-01-A,152,Potential Participants,Nicole,ECHO 2 v3.01 Re-Consent,08/31/2022,3-5 Year,,2026-12-07T00:00:00Z,TRUE,2026-12-09,2022-08-31,4,0,,
+VJH812-01-A,152,Potential Participants,Nicole,ipa_scheduled,08/31/2022,3-5 Year,,2026-12-07T00:00:00Z,TRUE,2026-12-09,2022-08-31,4,1,Incomplete,0
 VKF111-01-A,855,3-5 Year,Nicole,caregiver_survey,09/27/2022,3-5 Year,2024-01-24T00:00:00Z,2024-12-11T00:00:00Z,TRUE,2026-04-30,2022-09-27,3,1,Complete,1
 VKF111-01-A,855,3-5 Year,Nicole,child_survey,09/27/2022,3-5 Year,2024-01-24T00:00:00Z,2024-12-11T00:00:00Z,TRUE,2026-04-30,2022-09-27,3,0,,
 VKF111-01-A,855,3-5 Year,Nicole,ECHO 2 Re-Consent,09/27/2022,3-5 Year,2024-01-24T00:00:00Z,2024-12-11T00:00:00Z,TRUE,2026-04-30,2022-09-27,3,0,,
@@ -5798,7 +5798,7 @@ VKK299-01-A,581,Potential Participants,Amy,caregiver_survey,12/05/2018,6-10 Year
 VKK299-01-A,581,Potential Participants,Amy,child_survey,12/05/2018,6-10 Year,,2026-12-07T00:00:00Z,TRUE,2026-12-08,2018-12-05,8,1,Complete,1
 VKK299-01-A,581,Potential Participants,Amy,ECHO 2 Re-Consent,12/05/2018,6-10 Year,,2026-12-07T00:00:00Z,TRUE,2026-12-08,2018-12-05,8,1,Complete,1
 VKK299-01-A,581,Potential Participants,Amy,ECHO 2 v3.01 Re-Consent,12/05/2018,6-10 Year,,2026-12-07T00:00:00Z,TRUE,2026-12-08,2018-12-05,8,0,,
-VKK299-01-A,581,Potential Participants,Amy,ipa_scheduled,12/05/2018,6-10 Year,,2026-12-07T00:00:00Z,TRUE,2026-12-08,2018-12-05,8,1,Incomplete,0
+VKK299-01-A,581,Potential Participants,Amy,ipa_scheduled,12/05/2018,6-10 Year,,2026-12-07T00:00:00Z,TRUE,2026-12-08,2018-12-05,8,1,Complete,1
 VKK892-01-A,548,Potential Participants,Jody,caregiver_survey,10/22/2016,Potential Participants,,,,,2016-10-22,,1,,
 VKK892-01-A,548,Potential Participants,Jody,child_survey,10/22/2016,Potential Participants,,,,,2016-10-22,,0,,
 VKK892-01-A,548,Potential Participants,Jody,ECHO 2 Re-Consent,10/22/2016,Potential Participants,,,,,2016-10-22,,1,,
@@ -5844,11 +5844,11 @@ VMG428-01-A,317,6-10 Year,Jody,child_survey,08/07/2018,6-10 Year,,2024-05-20T00:
 VMG428-01-A,317,6-10 Year,Jody,ECHO 2 Re-Consent,08/07/2018,6-10 Year,,2024-05-20T00:00:00Z,TRUE,2026-11-19,2018-08-07,8,0,,
 VMG428-01-A,317,6-10 Year,Jody,ECHO 2 v3.01 Re-Consent,08/07/2018,6-10 Year,,2024-05-20T00:00:00Z,TRUE,2026-11-19,2018-08-07,8,0,,
 VMG428-01-A,317,6-10 Year,Jody,ipa_scheduled,08/07/2018,6-10 Year,,2024-05-20T00:00:00Z,TRUE,2026-11-19,2018-08-07,8,1,Incomplete,0
-VMT456-01-A,779,Potential Participants,Jo,caregiver_survey,10/25/2010,Potential Participants,,,,,2010-10-25,,1,,
-VMT456-01-A,779,Potential Participants,Jo,child_survey,10/25/2010,Potential Participants,,,,,2010-10-25,,0,,
-VMT456-01-A,779,Potential Participants,Jo,ECHO 2 Re-Consent,10/25/2010,Potential Participants,,,,,2010-10-25,,1,,
-VMT456-01-A,779,Potential Participants,Jo,ECHO 2 v3.01 Re-Consent,10/25/2010,Potential Participants,,,,,2010-10-25,,0,,
-VMT456-01-A,779,Potential Participants,Jo,ipa_scheduled,10/25/2010,Potential Participants,,,,,2010-10-25,,1,,
+VMT456-01-A,779,Potential Participants,Jo,caregiver_survey,10/25/2010,11-17 Year,,2026-12-09T00:00:00Z,TRUE,2026-12-11,2010-10-25,16,1,Complete,1
+VMT456-01-A,779,Potential Participants,Jo,child_survey,10/25/2010,11-17 Year,,2026-12-09T00:00:00Z,TRUE,2026-12-11,2010-10-25,16,1,Complete,1
+VMT456-01-A,779,Potential Participants,Jo,ECHO 2 Re-Consent,10/25/2010,11-17 Year,,2026-12-09T00:00:00Z,TRUE,2026-12-11,2010-10-25,16,1,Complete,1
+VMT456-01-A,779,Potential Participants,Jo,ECHO 2 v3.01 Re-Consent,10/25/2010,11-17 Year,,2026-12-09T00:00:00Z,TRUE,2026-12-11,2010-10-25,16,0,,
+VMT456-01-A,779,Potential Participants,Jo,ipa_scheduled,10/25/2010,11-17 Year,,2026-12-09T00:00:00Z,TRUE,2026-12-11,2010-10-25,16,1,Incomplete,0
 VNC365-01-A,218,3-5 Year,Nicole,caregiver_survey,06/18/2022,3-5 Year,2024-01-23T00:00:00Z,2024-09-09T00:00:00Z,TRUE,2026-04-13,2022-06-18,3,1,Complete,1
 VNC365-01-A,218,3-5 Year,Nicole,child_survey,06/18/2022,3-5 Year,2024-01-23T00:00:00Z,2024-09-09T00:00:00Z,TRUE,2026-04-13,2022-06-18,3,0,,
 VNC365-01-A,218,3-5 Year,Nicole,ECHO 2 Re-Consent,06/18/2022,3-5 Year,2024-01-23T00:00:00Z,2024-09-09T00:00:00Z,TRUE,2026-04-13,2022-06-18,3,0,,
@@ -6024,11 +6024,11 @@ VXC743-01-A,548,6-10 Year,Jody,child_survey,10/26/2016,6-10 Year,2024-02-13T00:0
 VXC743-01-A,548,6-10 Year,Jody,ECHO 2 Re-Consent,10/26/2016,6-10 Year,2024-02-13T00:00:00Z,2025-04-02T00:00:00Z,TRUE,2026-03-03,2016-10-26,9,0,,
 VXC743-01-A,548,6-10 Year,Jody,ECHO 2 v3.01 Re-Consent,10/26/2016,6-10 Year,2024-02-13T00:00:00Z,2025-04-02T00:00:00Z,TRUE,2026-03-03,2016-10-26,9,0,,
 VXC743-01-A,548,6-10 Year,Jody,ipa_scheduled,10/26/2016,6-10 Year,2024-02-13T00:00:00Z,2025-04-02T00:00:00Z,TRUE,2026-03-03,2016-10-26,9,1,Complete,1
-VXF127-01-A,515,6-10 Year,Toye,caregiver_survey,01/17/2020,6-10 Year,,2024-11-15T00:00:00Z,FALSE,,2020-01-17,,1,Incomplete,0
-VXF127-01-A,515,6-10 Year,Toye,child_survey,01/17/2020,6-10 Year,,2024-11-15T00:00:00Z,FALSE,,2020-01-17,,0,Incomplete,0
-VXF127-01-A,515,6-10 Year,Toye,ECHO 2 Re-Consent,01/17/2020,6-10 Year,,2024-11-15T00:00:00Z,FALSE,,2020-01-17,,0,,
-VXF127-01-A,515,6-10 Year,Toye,ECHO 2 v3.01 Re-Consent,01/17/2020,6-10 Year,,2024-11-15T00:00:00Z,FALSE,,2020-01-17,,0,,
-VXF127-01-A,515,6-10 Year,Toye,ipa_scheduled,01/17/2020,6-10 Year,,2024-11-15T00:00:00Z,FALSE,,2020-01-17,,1,Incomplete,0
+VXF127-01-A,515,6-10 Year,Toye,caregiver_survey,01/17/2020,6-10 Year,,2024-11-15T00:00:00Z,TRUE,2026-12-08,2020-01-17,6,1,Complete,1
+VXF127-01-A,515,6-10 Year,Toye,child_survey,01/17/2020,6-10 Year,,2024-11-15T00:00:00Z,TRUE,2026-12-08,2020-01-17,6,0,Ineligible,1
+VXF127-01-A,515,6-10 Year,Toye,ECHO 2 Re-Consent,01/17/2020,6-10 Year,,2024-11-15T00:00:00Z,TRUE,2026-12-08,2020-01-17,6,0,,
+VXF127-01-A,515,6-10 Year,Toye,ECHO 2 v3.01 Re-Consent,01/17/2020,6-10 Year,,2024-11-15T00:00:00Z,TRUE,2026-12-08,2020-01-17,6,0,,
+VXF127-01-A,515,6-10 Year,Toye,ipa_scheduled,01/17/2020,6-10 Year,,2024-11-15T00:00:00Z,TRUE,2026-12-08,2020-01-17,6,1,Incomplete,0
 VXN541-01-A,779,6-10 Year,Jody,caregiver_survey,07/14/2019,6-10 Year,2024-02-18T00:00:00Z,2026-05-29T00:00:00Z,TRUE,2026-02-17,2019-07-14,6,1,Complete,1
 VXN541-01-A,779,6-10 Year,Jody,child_survey,07/14/2019,6-10 Year,2024-02-18T00:00:00Z,2026-05-29T00:00:00Z,TRUE,2026-02-17,2019-07-14,6,0,Complete,1
 VXN541-01-A,779,6-10 Year,Jody,ECHO 2 Re-Consent,07/14/2019,6-10 Year,2024-02-18T00:00:00Z,2026-05-29T00:00:00Z,TRUE,2026-02-17,2019-07-14,6,0,,
@@ -6073,7 +6073,7 @@ WBH589-01-A,284,11-17 Year,Jo,caregiver_survey,11/02/2010,11-17 Year,,2024-09-22
 WBH589-01-A,284,11-17 Year,Jo,child_survey,11/02/2010,11-17 Year,,2024-09-22T00:00:00Z,TRUE,2026-08-10,2010-11-02,15,1,Complete,1
 WBH589-01-A,284,11-17 Year,Jo,ECHO 2 Re-Consent,11/02/2010,11-17 Year,,2024-09-22T00:00:00Z,TRUE,2026-08-10,2010-11-02,15,0,,
 WBH589-01-A,284,11-17 Year,Jo,ECHO 2 v3.01 Re-Consent,11/02/2010,11-17 Year,,2024-09-22T00:00:00Z,TRUE,2026-08-10,2010-11-02,15,0,,
-WBH589-01-A,284,11-17 Year,Jo,ipa_scheduled,11/02/2010,11-17 Year,,2024-09-22T00:00:00Z,TRUE,2026-08-10,2010-11-02,15,1,Complete,1
+WBH589-01-A,284,11-17 Year,Jo,ipa_scheduled,11/02/2010,11-17 Year,,2024-09-22T00:00:00Z,TRUE,2026-08-10,2010-11-02,15,1,Incomplete,0
 WCZ411-01-A,383,Potential Participants,Nicole,caregiver_survey,,,,,,,,,0,,
 WCZ411-01-A,383,Potential Participants,Nicole,child_survey,,,,,,,,,0,,
 WCZ411-01-A,383,Potential Participants,Nicole,ECHO 2 Re-Consent,,,,,,,,,0,,
@@ -6174,16 +6174,16 @@ WJD831-01-A,186,11-17 Year,Jo,child_survey,04/20/2013,11-17 Year,2024-11-07T00:0
 WJD831-01-A,186,11-17 Year,Jo,ECHO 2 Re-Consent,04/20/2013,11-17 Year,2024-11-07T00:00:00Z,2025-02-12T00:00:00Z,TRUE,2026-03-09,2013-04-20,12,0,,
 WJD831-01-A,186,11-17 Year,Jo,ECHO 2 v3.01 Re-Consent,04/20/2013,11-17 Year,2024-11-07T00:00:00Z,2025-02-12T00:00:00Z,TRUE,2026-03-09,2013-04-20,12,0,,
 WJD831-01-A,186,11-17 Year,Jo,ipa_scheduled,04/20/2013,11-17 Year,2024-11-07T00:00:00Z,2025-02-12T00:00:00Z,TRUE,2026-03-09,2013-04-20,12,1,Incomplete,0
-WJQ794-01-A,779,6-10 Year,Jody,caregiver_survey,06/28/2019,6-10 Year,2024-02-06T00:00:00Z,,FALSE,,2019-06-28,,1,Incomplete,0
-WJQ794-01-A,779,6-10 Year,Jody,child_survey,06/28/2019,6-10 Year,2024-02-06T00:00:00Z,,FALSE,,2019-06-28,,0,Incomplete,0
-WJQ794-01-A,779,6-10 Year,Jody,ECHO 2 Re-Consent,06/28/2019,6-10 Year,2024-02-06T00:00:00Z,,FALSE,,2019-06-28,,0,,
-WJQ794-01-A,779,6-10 Year,Jody,ECHO 2 v3.01 Re-Consent,06/28/2019,6-10 Year,2024-02-06T00:00:00Z,,FALSE,,2019-06-28,,1,Incomplete,0
-WJQ794-01-A,779,6-10 Year,Jody,ipa_scheduled,06/28/2019,6-10 Year,2024-02-06T00:00:00Z,,FALSE,,2019-06-28,,1,Incomplete,0
-WKB507-01-A,153,6-10 Year,Jody,caregiver_survey,11/22/2016,6-10 Year,,2025-04-18T00:00:00Z,FALSE,,2016-11-22,,1,Incomplete,0
-WKB507-01-A,153,6-10 Year,Jody,child_survey,11/22/2016,6-10 Year,,2025-04-18T00:00:00Z,FALSE,,2016-11-22,,0,Incomplete,0
-WKB507-01-A,153,6-10 Year,Jody,ECHO 2 Re-Consent,11/22/2016,6-10 Year,,2025-04-18T00:00:00Z,FALSE,,2016-11-22,,0,,
-WKB507-01-A,153,6-10 Year,Jody,ECHO 2 v3.01 Re-Consent,11/22/2016,6-10 Year,,2025-04-18T00:00:00Z,FALSE,,2016-11-22,,0,,
-WKB507-01-A,153,6-10 Year,Jody,ipa_scheduled,11/22/2016,6-10 Year,,2025-04-18T00:00:00Z,FALSE,,2016-11-22,,1,Complete,1
+WJQ794-01-A,779,6-10 Year,Jody,caregiver_survey,06/28/2019,6-10 Year,2024-02-06T00:00:00Z,2026-12-10T00:00:00Z,TRUE,2026-12-14,2019-06-28,7,1,Complete,1
+WJQ794-01-A,779,6-10 Year,Jody,child_survey,06/28/2019,6-10 Year,2024-02-06T00:00:00Z,2026-12-10T00:00:00Z,TRUE,2026-12-14,2019-06-28,7,0,Ineligible,1
+WJQ794-01-A,779,6-10 Year,Jody,ECHO 2 Re-Consent,06/28/2019,6-10 Year,2024-02-06T00:00:00Z,2026-12-10T00:00:00Z,TRUE,2026-12-14,2019-06-28,7,0,,
+WJQ794-01-A,779,6-10 Year,Jody,ECHO 2 v3.01 Re-Consent,06/28/2019,6-10 Year,2024-02-06T00:00:00Z,2026-12-10T00:00:00Z,TRUE,2026-12-14,2019-06-28,7,1,Complete,1
+WJQ794-01-A,779,6-10 Year,Jody,ipa_scheduled,06/28/2019,6-10 Year,2024-02-06T00:00:00Z,2026-12-10T00:00:00Z,TRUE,2026-12-14,2019-06-28,7,1,Incomplete,0
+WKB507-01-A,153,6-10 Year,Jody,caregiver_survey,11/22/2016,6-10 Year,,2025-04-18T00:00:00Z,TRUE,2026-12-09,2016-11-22,10,1,Complete,1
+WKB507-01-A,153,6-10 Year,Jody,child_survey,11/22/2016,6-10 Year,,2025-04-18T00:00:00Z,TRUE,2026-12-09,2016-11-22,10,1,Complete,1
+WKB507-01-A,153,6-10 Year,Jody,ECHO 2 Re-Consent,11/22/2016,6-10 Year,,2025-04-18T00:00:00Z,TRUE,2026-12-09,2016-11-22,10,0,,
+WKB507-01-A,153,6-10 Year,Jody,ECHO 2 v3.01 Re-Consent,11/22/2016,6-10 Year,,2025-04-18T00:00:00Z,TRUE,2026-12-09,2016-11-22,10,0,,
+WKB507-01-A,153,6-10 Year,Jody,ipa_scheduled,11/22/2016,6-10 Year,,2025-04-18T00:00:00Z,TRUE,2026-12-09,2016-11-22,10,1,Complete,1
 WKM224-01-A,284,6-10 Year,Toye,caregiver_survey,04/02/2020,6-10 Year,2024-02-12T00:00:00Z,2025-03-29T00:00:00Z,TRUE,2026-05-06,2020-04-02,6,1,Complete,1
 WKM224-01-A,284,6-10 Year,Toye,child_survey,04/02/2020,6-10 Year,2024-02-12T00:00:00Z,2025-03-29T00:00:00Z,TRUE,2026-05-06,2020-04-02,6,0,Ineligible,1
 WKM224-01-A,284,6-10 Year,Toye,ECHO 2 Re-Consent,04/02/2020,6-10 Year,2024-02-12T00:00:00Z,2025-03-29T00:00:00Z,TRUE,2026-05-06,2020-04-02,6,0,,
@@ -6194,11 +6194,11 @@ WKM586-01-A,647,11-17 Year,Jo,child_survey,10/31/2013,11-17 Year,,2024-11-04T00:
 WKM586-01-A,647,11-17 Year,Jo,ECHO 2 Re-Consent,10/31/2013,11-17 Year,,2024-11-04T00:00:00Z,TRUE,2026-04-28,2013-10-31,12,0,,
 WKM586-01-A,647,11-17 Year,Jo,ECHO 2 v3.01 Re-Consent,10/31/2013,11-17 Year,,2024-11-04T00:00:00Z,TRUE,2026-04-28,2013-10-31,12,0,,
 WKM586-01-A,647,11-17 Year,Jo,ipa_scheduled,10/31/2013,11-17 Year,,2024-11-04T00:00:00Z,TRUE,2026-04-28,2013-10-31,12,1,Complete,1
-WKR328-01-A,614,11-17 Year,Jo,caregiver_survey,02/09/2014,11-17 Year,,2026-03-06T00:00:00Z,TRUE,2026-03-06,2014-02-09,12,1,Complete,1
-WKR328-01-A,614,11-17 Year,Jo,child_survey,02/09/2014,11-17 Year,,2026-03-06T00:00:00Z,TRUE,2026-03-06,2014-02-09,12,1,Complete,1
-WKR328-01-A,614,11-17 Year,Jo,ECHO 2 Re-Consent,02/09/2014,11-17 Year,,2026-03-06T00:00:00Z,TRUE,2026-03-06,2014-02-09,12,1,Complete,1
-WKR328-01-A,614,11-17 Year,Jo,ECHO 2 v3.01 Re-Consent,02/09/2014,11-17 Year,,2026-03-06T00:00:00Z,TRUE,2026-03-06,2014-02-09,12,0,,
-WKR328-01-A,614,11-17 Year,Jo,ipa_scheduled,02/09/2014,11-17 Year,,2026-03-06T00:00:00Z,TRUE,2026-03-06,2014-02-09,12,1,Complete,1
+WKR328-01-A,614,11-17 Year,Jo,caregiver_survey,02/09/2014,11-17 Year,,2024-07-15T00:00:00Z,TRUE,2026-03-06,2014-02-09,12,1,Complete,1
+WKR328-01-A,614,11-17 Year,Jo,child_survey,02/09/2014,11-17 Year,,2024-07-15T00:00:00Z,TRUE,2026-03-06,2014-02-09,12,1,Complete,1
+WKR328-01-A,614,11-17 Year,Jo,ECHO 2 Re-Consent,02/09/2014,11-17 Year,,2024-07-15T00:00:00Z,TRUE,2026-03-06,2014-02-09,12,0,,
+WKR328-01-A,614,11-17 Year,Jo,ECHO 2 v3.01 Re-Consent,02/09/2014,11-17 Year,,2024-07-15T00:00:00Z,TRUE,2026-03-06,2014-02-09,12,0,,
+WKR328-01-A,614,11-17 Year,Jo,ipa_scheduled,02/09/2014,11-17 Year,,2024-07-15T00:00:00Z,TRUE,2026-03-06,2014-02-09,12,1,Complete,1
 WKW938-01-A,110,3-5 Year,Nicole,caregiver_survey,04/02/2022,3-5 Year,,2024-07-01T00:00:00Z,TRUE,2026-03-27,2022-04-02,3,1,Complete,1
 WKW938-01-A,110,3-5 Year,Nicole,child_survey,04/02/2022,3-5 Year,,2024-07-01T00:00:00Z,TRUE,2026-03-27,2022-04-02,3,0,,
 WKW938-01-A,110,3-5 Year,Nicole,ECHO 2 Re-Consent,04/02/2022,3-5 Year,,2024-07-01T00:00:00Z,TRUE,2026-03-27,2022-04-02,3,0,,
@@ -6244,21 +6244,21 @@ WPF867-01-A,647,Potential Participants,Jo,child_survey,03/23/2012,Potential Part
 WPF867-01-A,647,Potential Participants,Jo,ECHO 2 Re-Consent,03/23/2012,Potential Participants,,,,,2012-03-23,,1,,
 WPF867-01-A,647,Potential Participants,Jo,ECHO 2 v3.01 Re-Consent,03/23/2012,Potential Participants,,,,,2012-03-23,,0,,
 WPF867-01-A,647,Potential Participants,Jo,ipa_scheduled,03/23/2012,Potential Participants,,,,,2012-03-23,,1,,
-WPS748-01-A,110,Potential Participants,Amy,caregiver_survey,12/20/2018,Potential Participants,,,,,2018-12-20,,1,,
-WPS748-01-A,110,Potential Participants,Amy,child_survey,12/20/2018,Potential Participants,,,,,2018-12-20,,0,,
-WPS748-01-A,110,Potential Participants,Amy,ECHO 2 Re-Consent,12/20/2018,Potential Participants,,,,,2018-12-20,,1,,
-WPS748-01-A,110,Potential Participants,Amy,ECHO 2 v3.01 Re-Consent,12/20/2018,Potential Participants,,,,,2018-12-20,,0,,
-WPS748-01-A,110,Potential Participants,Amy,ipa_scheduled,12/20/2018,Potential Participants,,,,,2018-12-20,,1,,
+WPS748-01-A,110,Potential Participants,Amy,caregiver_survey,12/20/2018,ECHO 2 Refusal,,,,,2018-12-20,,0,,
+WPS748-01-A,110,Potential Participants,Amy,child_survey,12/20/2018,ECHO 2 Refusal,,,,,2018-12-20,,0,,
+WPS748-01-A,110,Potential Participants,Amy,ECHO 2 Re-Consent,12/20/2018,ECHO 2 Refusal,,,,,2018-12-20,,0,,
+WPS748-01-A,110,Potential Participants,Amy,ECHO 2 v3.01 Re-Consent,12/20/2018,ECHO 2 Refusal,,,,,2018-12-20,,0,,
+WPS748-01-A,110,Potential Participants,Amy,ipa_scheduled,12/20/2018,ECHO 2 Refusal,,,,,2018-12-20,,0,,
 WPX155-01-A,911,6-10 Year,Jody,caregiver_survey,08/13/2019,6-10 Year,,2024-11-02T00:00:00Z,TRUE,2026-10-23,2019-08-13,7,1,Complete,1
 WPX155-01-A,911,6-10 Year,Jody,child_survey,08/13/2019,6-10 Year,,2024-11-02T00:00:00Z,TRUE,2026-10-23,2019-08-13,7,0,Ineligible,1
 WPX155-01-A,911,6-10 Year,Jody,ECHO 2 Re-Consent,08/13/2019,6-10 Year,,2024-11-02T00:00:00Z,TRUE,2026-10-23,2019-08-13,7,0,,
 WPX155-01-A,911,6-10 Year,Jody,ECHO 2 v3.01 Re-Consent,08/13/2019,6-10 Year,,2024-11-02T00:00:00Z,TRUE,2026-10-23,2019-08-13,7,0,,
 WPX155-01-A,911,6-10 Year,Jody,ipa_scheduled,08/13/2019,6-10 Year,,2024-11-02T00:00:00Z,TRUE,2026-10-23,2019-08-13,7,1,Incomplete,0
-WQC189-01-A,482,6-10 Year,Amy,caregiver_survey,01/09/2019,6-10 Year,2024-03-03T00:00:00Z,2025-03-30T00:00:00Z,FALSE,,2019-01-09,,1,Incomplete,0
-WQC189-01-A,482,6-10 Year,Amy,child_survey,01/09/2019,6-10 Year,2024-03-03T00:00:00Z,2025-03-30T00:00:00Z,FALSE,,2019-01-09,,0,Incomplete,0
-WQC189-01-A,482,6-10 Year,Amy,ECHO 2 Re-Consent,01/09/2019,6-10 Year,2024-03-03T00:00:00Z,2025-03-30T00:00:00Z,FALSE,,2019-01-09,,0,,
-WQC189-01-A,482,6-10 Year,Amy,ECHO 2 v3.01 Re-Consent,01/09/2019,6-10 Year,2024-03-03T00:00:00Z,2025-03-30T00:00:00Z,FALSE,,2019-01-09,,0,,
-WQC189-01-A,482,6-10 Year,Amy,ipa_scheduled,01/09/2019,6-10 Year,2024-03-03T00:00:00Z,2025-03-30T00:00:00Z,FALSE,,2019-01-09,,1,Incomplete,0
+WQC189-01-A,482,6-10 Year,Amy,caregiver_survey,01/09/2019,6-10 Year,2024-03-03T00:00:00Z,2025-03-30T00:00:00Z,TRUE,2026-12-10,2019-01-09,7,1,Complete,1
+WQC189-01-A,482,6-10 Year,Amy,child_survey,01/09/2019,6-10 Year,2024-03-03T00:00:00Z,2025-03-30T00:00:00Z,TRUE,2026-12-10,2019-01-09,7,0,Ineligible,1
+WQC189-01-A,482,6-10 Year,Amy,ECHO 2 Re-Consent,01/09/2019,6-10 Year,2024-03-03T00:00:00Z,2025-03-30T00:00:00Z,TRUE,2026-12-10,2019-01-09,7,0,,
+WQC189-01-A,482,6-10 Year,Amy,ECHO 2 v3.01 Re-Consent,01/09/2019,6-10 Year,2024-03-03T00:00:00Z,2025-03-30T00:00:00Z,TRUE,2026-12-10,2019-01-09,7,0,,
+WQC189-01-A,482,6-10 Year,Amy,ipa_scheduled,01/09/2019,6-10 Year,2024-03-03T00:00:00Z,2025-03-30T00:00:00Z,TRUE,2026-12-10,2019-01-09,7,1,Incomplete,0
 WQL709-01-A,713,Potential Participants,Nicole,caregiver_survey,10/02/2021,Potential Participants,,,,,2021-10-02,,1,,
 WQL709-01-A,713,Potential Participants,Nicole,child_survey,10/02/2021,Potential Participants,,,,,2021-10-02,,0,,
 WQL709-01-A,713,Potential Participants,Nicole,ECHO 2 Re-Consent,10/02/2021,Potential Participants,,,,,2021-10-02,,1,,
@@ -6289,11 +6289,11 @@ WSP794-01-A,143,6-10 Year,Jody,child_survey,08/10/2018,6-10 Year,2024-04-23T00:0
 WSP794-01-A,143,6-10 Year,Jody,ECHO 2 Re-Consent,08/10/2018,6-10 Year,2024-04-23T00:00:00Z,2025-02-13T00:00:00Z,TRUE,2026-02-12,2018-08-10,7,0,,
 WSP794-01-A,143,6-10 Year,Jody,ECHO 2 v3.01 Re-Consent,08/10/2018,6-10 Year,2024-04-23T00:00:00Z,2025-02-13T00:00:00Z,TRUE,2026-02-12,2018-08-10,7,0,,
 WSP794-01-A,143,6-10 Year,Jody,ipa_scheduled,08/10/2018,6-10 Year,2024-04-23T00:00:00Z,2025-02-13T00:00:00Z,TRUE,2026-02-12,2018-08-10,7,1,Incomplete,0
-WSS749-01-A,142,6-10 Year,Toye,caregiver_survey,01/16/2020,6-10 Year,2024-03-12T00:00:00Z,2025-03-13T00:00:00Z,FALSE,,2020-01-16,,1,Incomplete,0
-WSS749-01-A,142,6-10 Year,Toye,child_survey,01/16/2020,6-10 Year,2024-03-12T00:00:00Z,2025-03-13T00:00:00Z,FALSE,,2020-01-16,,0,Incomplete,0
-WSS749-01-A,142,6-10 Year,Toye,ECHO 2 Re-Consent,01/16/2020,6-10 Year,2024-03-12T00:00:00Z,2025-03-13T00:00:00Z,FALSE,,2020-01-16,,0,,
-WSS749-01-A,142,6-10 Year,Toye,ECHO 2 v3.01 Re-Consent,01/16/2020,6-10 Year,2024-03-12T00:00:00Z,2025-03-13T00:00:00Z,FALSE,,2020-01-16,,0,,
-WSS749-01-A,142,6-10 Year,Toye,ipa_scheduled,01/16/2020,6-10 Year,2024-03-12T00:00:00Z,2025-03-13T00:00:00Z,FALSE,,2020-01-16,,1,Incomplete,0
+WSS749-01-A,142,6-10 Year,Toye,caregiver_survey,01/16/2020,6-10 Year,2024-03-12T00:00:00Z,2025-03-13T00:00:00Z,TRUE,2026-12-11,2020-01-16,6,1,Complete,1
+WSS749-01-A,142,6-10 Year,Toye,child_survey,01/16/2020,6-10 Year,2024-03-12T00:00:00Z,2025-03-13T00:00:00Z,TRUE,2026-12-11,2020-01-16,6,0,Ineligible,1
+WSS749-01-A,142,6-10 Year,Toye,ECHO 2 Re-Consent,01/16/2020,6-10 Year,2024-03-12T00:00:00Z,2025-03-13T00:00:00Z,TRUE,2026-12-11,2020-01-16,6,0,,
+WSS749-01-A,142,6-10 Year,Toye,ECHO 2 v3.01 Re-Consent,01/16/2020,6-10 Year,2024-03-12T00:00:00Z,2025-03-13T00:00:00Z,TRUE,2026-12-11,2020-01-16,6,0,,
+WSS749-01-A,142,6-10 Year,Toye,ipa_scheduled,01/16/2020,6-10 Year,2024-03-12T00:00:00Z,2025-03-13T00:00:00Z,TRUE,2026-12-11,2020-01-16,6,1,Incomplete,0
 WSX337-01-A,176,3-5 Year,Nicole,caregiver_survey,04/01/2022,3-5 Year,,2024-07-06T00:00:00Z,TRUE,2026-06-08,2022-04-01,4,1,Complete,1
 WSX337-01-A,176,3-5 Year,Nicole,child_survey,04/01/2022,3-5 Year,,2024-07-06T00:00:00Z,TRUE,2026-06-08,2022-04-01,4,0,,
 WSX337-01-A,176,3-5 Year,Nicole,ECHO 2 Re-Consent,04/01/2022,3-5 Year,,2024-07-06T00:00:00Z,TRUE,2026-06-08,2022-04-01,4,0,,
@@ -6329,11 +6329,11 @@ WWM392-01-A,878,Potential Participants,Jo,child_survey,06/28/2009,Potential Part
 WWM392-01-A,878,Potential Participants,Jo,ECHO 2 Re-Consent,06/28/2009,Potential Participants,,,,,2009-06-28,,1,,
 WWM392-01-A,878,Potential Participants,Jo,ECHO 2 v3.01 Re-Consent,06/28/2009,Potential Participants,,,,,2009-06-28,,0,,
 WWM392-01-A,878,Potential Participants,Jo,ipa_scheduled,06/28/2009,Potential Participants,,,,,2009-06-28,,1,,
-WWS790-01-A,142,Potential Participants,Nicole,caregiver_survey,07/27/2022,Potential Participants,,,,,2022-07-27,,1,,
-WWS790-01-A,142,Potential Participants,Nicole,child_survey,07/27/2022,Potential Participants,,,,,2022-07-27,,0,,
-WWS790-01-A,142,Potential Participants,Nicole,ECHO 2 Re-Consent,07/27/2022,Potential Participants,,,,,2022-07-27,,1,,
-WWS790-01-A,142,Potential Participants,Nicole,ECHO 2 v3.01 Re-Consent,07/27/2022,Potential Participants,,,,,2022-07-27,,0,,
-WWS790-01-A,142,Potential Participants,Nicole,ipa_scheduled,07/27/2022,Potential Participants,,,,,2022-07-27,,1,,
+WWS790-01-A,142,Potential Participants,Nicole,caregiver_survey,07/27/2022,3-5 Year,,2026-12-10T00:00:00Z,TRUE,2026-12-14,2022-07-27,4,1,Complete,1
+WWS790-01-A,142,Potential Participants,Nicole,child_survey,07/27/2022,3-5 Year,,2026-12-10T00:00:00Z,TRUE,2026-12-14,2022-07-27,4,0,,
+WWS790-01-A,142,Potential Participants,Nicole,ECHO 2 Re-Consent,07/27/2022,3-5 Year,,2026-12-10T00:00:00Z,TRUE,2026-12-14,2022-07-27,4,1,Complete,1
+WWS790-01-A,142,Potential Participants,Nicole,ECHO 2 v3.01 Re-Consent,07/27/2022,3-5 Year,,2026-12-10T00:00:00Z,TRUE,2026-12-14,2022-07-27,4,0,,
+WWS790-01-A,142,Potential Participants,Nicole,ipa_scheduled,07/27/2022,3-5 Year,,2026-12-10T00:00:00Z,TRUE,2026-12-14,2022-07-27,4,1,Incomplete,0
 WXD047-01-A,515,6-10 Year,Amy,caregiver_survey,11/16/2018,6-10 Year,2024-04-23T00:00:00Z,2025-03-26T00:00:00Z,TRUE,2026-07-24,2018-11-16,7,1,Complete,1
 WXD047-01-A,515,6-10 Year,Amy,child_survey,11/16/2018,6-10 Year,2024-04-23T00:00:00Z,2025-03-26T00:00:00Z,TRUE,2026-07-24,2018-11-16,7,0,Ineligible,1
 WXD047-01-A,515,6-10 Year,Amy,ECHO 2 Re-Consent,11/16/2018,6-10 Year,2024-04-23T00:00:00Z,2025-03-26T00:00:00Z,TRUE,2026-07-24,2018-11-16,7,0,,
@@ -6879,11 +6879,11 @@ YKX813-01-A,845,6-10 Year,Jody,child_survey,10/29/2016,6-10 Year,2024-02-06T00:0
 YKX813-01-A,845,6-10 Year,Jody,ECHO 2 Re-Consent,10/29/2016,6-10 Year,2024-02-06T00:00:00Z,2025-02-22T00:00:00Z,TRUE,2026-03-12,2016-10-29,9,0,,
 YKX813-01-A,845,6-10 Year,Jody,ECHO 2 v3.01 Re-Consent,10/29/2016,6-10 Year,2024-02-06T00:00:00Z,2025-02-22T00:00:00Z,TRUE,2026-03-12,2016-10-29,9,0,,
 YKX813-01-A,845,6-10 Year,Jody,ipa_scheduled,10/29/2016,6-10 Year,2024-02-06T00:00:00Z,2025-02-22T00:00:00Z,TRUE,2026-03-12,2016-10-29,9,1,Incomplete,0
-YLG694-01-A,548,11-17 Year,Jo,caregiver_survey,04/10/2014,11-17 Year,,2026-04-02T00:00:00Z,TRUE,2026-07-01,2014-04-10,12,1,Complete,1
-YLG694-01-A,548,11-17 Year,Jo,child_survey,04/10/2014,11-17 Year,,2026-04-02T00:00:00Z,TRUE,2026-07-01,2014-04-10,12,1,Complete,1
-YLG694-01-A,548,11-17 Year,Jo,ECHO 2 Re-Consent,04/10/2014,11-17 Year,,2026-04-02T00:00:00Z,TRUE,2026-07-01,2014-04-10,12,1,Complete,1
-YLG694-01-A,548,11-17 Year,Jo,ECHO 2 v3.01 Re-Consent,04/10/2014,11-17 Year,,2026-04-02T00:00:00Z,TRUE,2026-07-01,2014-04-10,12,0,,
-YLG694-01-A,548,11-17 Year,Jo,ipa_scheduled,04/10/2014,11-17 Year,,2026-04-02T00:00:00Z,TRUE,2026-07-01,2014-04-10,12,1,Complete,1
+YLG694-01-A,548,11-17 Year,Jo,caregiver_survey,04/10/2014,11-17 Year,,2024-05-13T00:00:00Z,TRUE,2026-07-01,2014-04-10,12,1,Complete,1
+YLG694-01-A,548,11-17 Year,Jo,child_survey,04/10/2014,11-17 Year,,2024-05-13T00:00:00Z,TRUE,2026-07-01,2014-04-10,12,1,Complete,1
+YLG694-01-A,548,11-17 Year,Jo,ECHO 2 Re-Consent,04/10/2014,11-17 Year,,2024-05-13T00:00:00Z,TRUE,2026-07-01,2014-04-10,12,0,,
+YLG694-01-A,548,11-17 Year,Jo,ECHO 2 v3.01 Re-Consent,04/10/2014,11-17 Year,,2024-05-13T00:00:00Z,TRUE,2026-07-01,2014-04-10,12,0,,
+YLG694-01-A,548,11-17 Year,Jo,ipa_scheduled,04/10/2014,11-17 Year,,2024-05-13T00:00:00Z,TRUE,2026-07-01,2014-04-10,12,1,Complete,1
 YLJ301-01-A,152,Potential Participants,Jody,caregiver_survey,02/12/2020,Potential Participants,,,,,2020-02-12,,1,,
 YLJ301-01-A,152,Potential Participants,Jody,child_survey,02/12/2020,Potential Participants,,,,,2020-02-12,,0,,
 YLJ301-01-A,152,Potential Participants,Jody,ECHO 2 Re-Consent,02/12/2020,Potential Participants,,,,,2020-02-12,,1,,
@@ -6954,11 +6954,11 @@ YQL844-01-A,779,3-5 Year,Nicole,child_survey,05/18/2022,3-5 Year,2024-02-11T00:0
 YQL844-01-A,779,3-5 Year,Nicole,ECHO 2 Re-Consent,05/18/2022,3-5 Year,2024-02-11T00:00:00Z,2024-11-04T00:00:00Z,TRUE,2026-10-26,2022-05-18,4,0,,
 YQL844-01-A,779,3-5 Year,Nicole,ECHO 2 v3.01 Re-Consent,05/18/2022,3-5 Year,2024-02-11T00:00:00Z,2024-11-04T00:00:00Z,TRUE,2026-10-26,2022-05-18,4,0,,
 YQL844-01-A,779,3-5 Year,Nicole,ipa_scheduled,05/18/2022,3-5 Year,2024-02-11T00:00:00Z,2024-11-04T00:00:00Z,TRUE,2026-10-26,2022-05-18,4,1,Incomplete,0
-YQY826-01-A,208,Potential Participants,Jo,caregiver_survey,07/22/2015,Potential Participants,,,,,2015-07-22,,1,,
-YQY826-01-A,208,Potential Participants,Jo,child_survey,07/22/2015,Potential Participants,,,,,2015-07-22,,0,,
-YQY826-01-A,208,Potential Participants,Jo,ECHO 2 Re-Consent,07/22/2015,Potential Participants,,,,,2015-07-22,,1,,
-YQY826-01-A,208,Potential Participants,Jo,ECHO 2 v3.01 Re-Consent,07/22/2015,Potential Participants,,,,,2015-07-22,,0,,
-YQY826-01-A,208,Potential Participants,Jo,ipa_scheduled,07/22/2015,Potential Participants,,,,,2015-07-22,,1,,
+YQY826-01-A,208,Potential Participants,Jo,caregiver_survey,07/22/2015,11-17 Year,,2026-12-10T00:00:00Z,FALSE,,2015-07-22,,1,Incomplete,0
+YQY826-01-A,208,Potential Participants,Jo,child_survey,07/22/2015,11-17 Year,,2026-12-10T00:00:00Z,FALSE,,2015-07-22,,0,Incomplete,0
+YQY826-01-A,208,Potential Participants,Jo,ECHO 2 Re-Consent,07/22/2015,11-17 Year,,2026-12-10T00:00:00Z,FALSE,,2015-07-22,,1,Complete,1
+YQY826-01-A,208,Potential Participants,Jo,ECHO 2 v3.01 Re-Consent,07/22/2015,11-17 Year,,2026-12-10T00:00:00Z,FALSE,,2015-07-22,,0,,
+YQY826-01-A,208,Potential Participants,Jo,ipa_scheduled,07/22/2015,11-17 Year,,2026-12-10T00:00:00Z,FALSE,,2015-07-22,,1,Incomplete,0
 YRF165-01-A,482,11-17 Year,Jo,caregiver_survey,05/03/2013,11-17 Year,,2025-02-04T00:00:00Z,TRUE,2026-07-01,2013-05-03,13,1,Complete,1
 YRF165-01-A,482,11-17 Year,Jo,child_survey,05/03/2013,11-17 Year,,2025-02-04T00:00:00Z,TRUE,2026-07-01,2013-05-03,13,1,Complete,1
 YRF165-01-A,482,11-17 Year,Jo,ECHO 2 Re-Consent,05/03/2013,11-17 Year,,2025-02-04T00:00:00Z,TRUE,2026-07-01,2013-05-03,13,0,,
@@ -6974,11 +6974,11 @@ YRN695-01-A,110,6-10 Year,Jody,child_survey,08/13/2019,6-10 Year,,2026-06-03T00:
 YRN695-01-A,110,6-10 Year,Jody,ECHO 2 Re-Consent,08/13/2019,6-10 Year,,2026-06-03T00:00:00Z,TRUE,2026-02-16,2019-08-13,6,1,Complete,1
 YRN695-01-A,110,6-10 Year,Jody,ECHO 2 v3.01 Re-Consent,08/13/2019,6-10 Year,,2026-06-03T00:00:00Z,TRUE,2026-02-16,2019-08-13,6,0,,
 YRN695-01-A,110,6-10 Year,Jody,ipa_scheduled,08/13/2019,6-10 Year,,2026-06-03T00:00:00Z,TRUE,2026-02-16,2019-08-13,6,1,Incomplete,0
-YRR036-01-A,779,6-10 Year,Toye,caregiver_survey,01/05/2020,6-10 Year,2024-04-30T00:00:00Z,2025-03-17T00:00:00Z,FALSE,,2020-01-05,,1,Incomplete,0
-YRR036-01-A,779,6-10 Year,Toye,child_survey,01/05/2020,6-10 Year,2024-04-30T00:00:00Z,2025-03-17T00:00:00Z,FALSE,,2020-01-05,,0,Incomplete,0
-YRR036-01-A,779,6-10 Year,Toye,ECHO 2 Re-Consent,01/05/2020,6-10 Year,2024-04-30T00:00:00Z,2025-03-17T00:00:00Z,FALSE,,2020-01-05,,0,,
-YRR036-01-A,779,6-10 Year,Toye,ECHO 2 v3.01 Re-Consent,01/05/2020,6-10 Year,2024-04-30T00:00:00Z,2025-03-17T00:00:00Z,FALSE,,2020-01-05,,0,,
-YRR036-01-A,779,6-10 Year,Toye,ipa_scheduled,01/05/2020,6-10 Year,2024-04-30T00:00:00Z,2025-03-17T00:00:00Z,FALSE,,2020-01-05,,1,Incomplete,0
+YRR036-01-A,779,6-10 Year,Toye,caregiver_survey,01/05/2020,6-10 Year,2024-04-30T00:00:00Z,2025-03-17T00:00:00Z,TRUE,2026-12-14,2020-01-05,6,1,Complete,1
+YRR036-01-A,779,6-10 Year,Toye,child_survey,01/05/2020,6-10 Year,2024-04-30T00:00:00Z,2025-03-17T00:00:00Z,TRUE,2026-12-14,2020-01-05,6,0,Ineligible,1
+YRR036-01-A,779,6-10 Year,Toye,ECHO 2 Re-Consent,01/05/2020,6-10 Year,2024-04-30T00:00:00Z,2025-03-17T00:00:00Z,TRUE,2026-12-14,2020-01-05,6,0,,
+YRR036-01-A,779,6-10 Year,Toye,ECHO 2 v3.01 Re-Consent,01/05/2020,6-10 Year,2024-04-30T00:00:00Z,2025-03-17T00:00:00Z,TRUE,2026-12-14,2020-01-05,6,0,,
+YRR036-01-A,779,6-10 Year,Toye,ipa_scheduled,01/05/2020,6-10 Year,2024-04-30T00:00:00Z,2025-03-17T00:00:00Z,TRUE,2026-12-14,2020-01-05,6,1,Incomplete,0
 YRR928-01-A,109,Potential Participants,Nicole,caregiver_survey,10/31/2021,Potential Participants,,,,,2021-10-31,,1,,
 YRR928-01-A,109,Potential Participants,Nicole,child_survey,10/31/2021,Potential Participants,,,,,2021-10-31,,0,,
 YRR928-01-A,109,Potential Participants,Nicole,ECHO 2 Re-Consent,10/31/2021,Potential Participants,,,,,2021-10-31,,1,,
@@ -7048,7 +7048,7 @@ YWL484-01-A,977,11-17 Year,Jo,caregiver_survey,11/22/2011,11-17 Year,,2024-08-04
 YWL484-01-A,977,11-17 Year,Jo,child_survey,11/22/2011,11-17 Year,,2024-08-04T00:00:00Z,TRUE,2026-09-21,2011-11-22,14,1,Complete,1
 YWL484-01-A,977,11-17 Year,Jo,ECHO 2 Re-Consent,11/22/2011,11-17 Year,,2024-08-04T00:00:00Z,TRUE,2026-09-21,2011-11-22,14,0,,
 YWL484-01-A,977,11-17 Year,Jo,ECHO 2 v3.01 Re-Consent,11/22/2011,11-17 Year,,2024-08-04T00:00:00Z,TRUE,2026-09-21,2011-11-22,14,0,,
-YWL484-01-A,977,11-17 Year,Jo,ipa_scheduled,11/22/2011,11-17 Year,,2024-08-04T00:00:00Z,TRUE,2026-09-21,2011-11-22,14,1,Complete,1
+YWL484-01-A,977,11-17 Year,Jo,ipa_scheduled,11/22/2011,11-17 Year,,2024-08-04T00:00:00Z,TRUE,2026-09-21,2011-11-22,14,1,Incomplete,0
 YWV134-01-A,143,6-10 Year,Jody,caregiver_survey,03/10/2018,6-10 Year,2024-03-25T00:00:00Z,2025-02-06T00:00:00Z,TRUE,2026-07-16,2018-03-10,8,1,Complete,1
 YWV134-01-A,143,6-10 Year,Jody,child_survey,03/10/2018,6-10 Year,2024-03-25T00:00:00Z,2025-02-06T00:00:00Z,TRUE,2026-07-16,2018-03-10,8,1,Complete,1
 YWV134-01-A,143,6-10 Year,Jody,ECHO 2 Re-Consent,03/10/2018,6-10 Year,2024-03-25T00:00:00Z,2025-02-06T00:00:00Z,TRUE,2026-07-16,2018-03-10,8,0,,
@@ -7324,11 +7324,11 @@ ZSD451-01-A,416,6-10 Year,Jody,child_survey,09/22/2020,6-10 Year,,2025-11-17T00:
 ZSD451-01-A,416,6-10 Year,Jody,ECHO 2 Re-Consent,09/22/2020,6-10 Year,,2025-11-17T00:00:00Z,TRUE,2026-09-22,2020-09-22,6,0,,
 ZSD451-01-A,416,6-10 Year,Jody,ECHO 2 v3.01 Re-Consent,09/22/2020,6-10 Year,,2025-11-17T00:00:00Z,TRUE,2026-09-22,2020-09-22,6,0,,
 ZSD451-01-A,416,6-10 Year,Jody,ipa_scheduled,09/22/2020,6-10 Year,,2025-11-17T00:00:00Z,TRUE,2026-09-22,2020-09-22,6,1,Incomplete,0
-ZSF135-01-A,449,6-10 Year,Jody,caregiver_survey,01/24/2017,6-10 Year,,2025-04-16T00:00:00Z,FALSE,,2017-01-24,,1,Incomplete,0
-ZSF135-01-A,449,6-10 Year,Jody,child_survey,01/24/2017,6-10 Year,,2025-04-16T00:00:00Z,FALSE,,2017-01-24,,0,Incomplete,0
-ZSF135-01-A,449,6-10 Year,Jody,ECHO 2 Re-Consent,01/24/2017,6-10 Year,,2025-04-16T00:00:00Z,FALSE,,2017-01-24,,0,,
-ZSF135-01-A,449,6-10 Year,Jody,ECHO 2 v3.01 Re-Consent,01/24/2017,6-10 Year,,2025-04-16T00:00:00Z,FALSE,,2017-01-24,,0,,
-ZSF135-01-A,449,6-10 Year,Jody,ipa_scheduled,01/24/2017,6-10 Year,,2025-04-16T00:00:00Z,FALSE,,2017-01-24,,1,Incomplete,0
+ZSF135-01-A,449,6-10 Year,Jody,caregiver_survey,01/24/2017,6-10 Year,,2025-04-16T00:00:00Z,TRUE,2026-12-11,2017-01-24,9,1,Complete,1
+ZSF135-01-A,449,6-10 Year,Jody,child_survey,01/24/2017,6-10 Year,,2025-04-16T00:00:00Z,TRUE,2026-12-11,2017-01-24,9,1,Complete,1
+ZSF135-01-A,449,6-10 Year,Jody,ECHO 2 Re-Consent,01/24/2017,6-10 Year,,2025-04-16T00:00:00Z,TRUE,2026-12-11,2017-01-24,9,0,,
+ZSF135-01-A,449,6-10 Year,Jody,ECHO 2 v3.01 Re-Consent,01/24/2017,6-10 Year,,2025-04-16T00:00:00Z,TRUE,2026-12-11,2017-01-24,9,0,,
+ZSF135-01-A,449,6-10 Year,Jody,ipa_scheduled,01/24/2017,6-10 Year,,2025-04-16T00:00:00Z,TRUE,2026-12-11,2017-01-24,9,1,Incomplete,0
 ZSX515-01-A,109,Potential Participants,Jo,caregiver_survey,06/23/2009,Potential Participants,,,,,2009-06-23,,1,,
 ZSX515-01-A,109,Potential Participants,Jo,child_survey,06/23/2009,Potential Participants,,,,,2009-06-23,,0,,
 ZSX515-01-A,109,Potential Participants,Jo,ECHO 2 Re-Consent,06/23/2009,Potential Participants,,,,,2009-06-23,,1,,
